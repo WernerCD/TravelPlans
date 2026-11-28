@@ -70,7 +70,8 @@
         }
       },
       "season": "Cold, -2 to 4 °C, grey; Carnival early Feb",
-      "route": "One stop each; PHC via Frankfurt"
+      "route": "One stop each; PHC via Frankfurt",
+      "chartNote": "NG Schengen visa, long wait"
     },
     {
       "id": "barbados",
@@ -137,7 +138,8 @@
         }
       },
       "season": "Dry season, 25 to 30 °C",
-      "route": "STL one stop; Air Peace Lagos-Barbados nonstop, monthly at best"
+      "route": "STL one stop; Air Peace Lagos-Barbados nonstop, monthly at best",
+      "chartNote": "Air Peace fare extra; few flights"
     },
     {
       "id": "japan",
@@ -210,7 +212,8 @@
         }
       },
       "season": "Cold and clear: Tokyo 2 to 10 °C, Hokkaido snow",
-      "route": "One stop from STL; PHC 24 h+ via the Gulf"
+      "route": "One stop from STL; PHC 24 h+ via the Gulf",
+      "chartNote": "NG visa ~2-3 weeks"
     },
     {
       "id": "thailand",
@@ -277,7 +280,8 @@
         }
       },
       "season": "Best season: dry, 25 to 32 °C",
-      "route": "PHC via Doha; STL one or two stops"
+      "route": "PHC via Doha; STL one or two stops",
+      "chartNote": "NG e-visa ~3 weeks"
     },
     {
       "id": "vietnam",
@@ -344,7 +348,8 @@
         }
       },
       "season": "North cool, south hot and dry; Tet about 6 Feb",
-      "route": "PHC via the Gulf or Addis; STL two stops"
+      "route": "PHC via the Gulf or Addis; STL two stops",
+      "chartNote": "same e-visa both; avoid Tet ~6 Feb"
     },
     {
       "id": "kenya",
@@ -414,7 +419,8 @@
         }
       },
       "season": "Dry season, ideal for safari",
-      "route": "Kenya Airways Lagos-Nairobi nonstop; STL two stops"
+      "route": "Kenya Airways Lagos-Nairobi nonstop; STL two stops",
+      "chartNote": "safari is most of the cost"
     },
     {
       "id": "srilanka",
@@ -476,7 +482,8 @@
         }
       },
       "season": "Best season for the south and west coasts",
-      "route": "PHC via Doha or Dubai; STL two stops"
+      "route": "PHC via Doha or Dubai; STL two stops",
+      "chartNote": "NG needs a sponsored visa"
     },
     {
       "id": "senegal",
@@ -536,7 +543,8 @@
         }
       },
       "season": "Dry, 24 to 30 °C; harmattan haze",
-      "route": "Lagos-Dakar direct; STL via New York"
+      "route": "Lagos-Dakar direct; STL via New York",
+      "chartNote": "no visa for either"
     },
     {
       "id": "capeverde",
@@ -605,7 +613,8 @@
         }
       },
       "season": "Dry, 22 to 26 °C, trade winds; Carnival 7 to 9 Feb",
-      "route": "Via Dakar for PHC; STL via Boston and Lisbon"
+      "route": "Via Dakar for PHC; STL via Boston and Lisbon",
+      "chartNote": "EASE tax both; NG flies via Dakar"
     },
     {
       "id": "malaysia",
@@ -680,7 +689,8 @@
         }
       },
       "season": "West coast driest; east-coast islands shut",
-      "route": "PHC via the Gulf or Istanbul; STL 27 h+"
+      "route": "PHC via the Gulf or Istanbul; STL 27 h+",
+      "chartNote": "NG eVisa; west coast dry"
     },
     {
       "id": "tanzania",
@@ -757,7 +767,8 @@
         }
       },
       "season": "Short dry season; calving; Zanzibar 30 °C",
-      "route": "Kenya Airways or Ethiopian from Lagos; STL into Kilimanjaro"
+      "route": "Kenya Airways or Ethiopian from Lagos; STL into Kilimanjaro",
+      "chartNote": "safari + Zanzibar; e-visa both"
     },
     {
       "id": "egypt",
@@ -832,7 +843,8 @@
         }
       },
       "season": "Best of the year: 20 to 26 °C",
-      "route": "EgyptAir Lagos-Cairo nonstop; STL one or two stops"
+      "route": "EgyptAir Lagos-Cairo nonstop; STL one or two stops",
+      "chartNote": "NG embassy visa; Nile cruise"
     },
     {
       "id": "italy",
@@ -901,7 +913,140 @@
         }
       },
       "season": "Cool and quiet: Rome 12 to 14 °C; Venice Carnival",
-      "route": "STL one stop to Rome; PHC via Istanbul or Brussels"
+      "route": "STL one stop to Rome; PHC via Istanbul or Brussels",
+      "chartNote": "NG Schengen visa; Venice Carnival"
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "more": "winter-2027.html#philippines",
+      "color": "#0b5fa5",
+      "flightUS": [
+        900,
+        1300
+      ],
+      "flightNG": [
+        1300,
+        2100
+      ],
+      "hotel": [
+        50,
+        120
+      ],
+      "daily": [
+        70,
+        110
+      ],
+      "extras": [
+        350,
+        750
+      ],
+      "package": null,
+      "visa": [
+        30,
+        80
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 2,
+        "travel": 1,
+        "variety": 5
+      },
+      "leadDays": 45,
+      "leadWhy": "Philippine visa for the Nigerian passport from the embassy in Abuja (or the e-Visa portal): police certificate authenticated by Nigeria's foreign ministry first, then about 2 weeks, longer if referred to Manila",
+      "events": [
+        {
+          "from": "2027-01-11",
+          "to": "2027-01-18",
+          "kind": "good",
+          "text": "Ati-Atihan in Kalibo, near Boracay (peak Sunday 17 Jan)"
+        },
+        {
+          "from": "2027-01-17",
+          "to": "2027-01-17",
+          "kind": "good",
+          "text": "Sinulog grand parade, Cebu City (Sunday 17 Jan): book Cebu early"
+        },
+        {
+          "from": "2027-01-22",
+          "to": "2027-01-24",
+          "kind": "good",
+          "text": "Dinagyang, Iloilo (about 22 to 24 Jan, estimate)"
+        },
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-06",
+          "kind": "good",
+          "text": "Chinese New Year in Binondo, Manila (6 Feb, public holiday)"
+        }
+      ],
+      "flags": [
+        "Nigerian visa can be referred to Manila: apply by mid-December",
+        "The embassy says not to confirm flights until the visa is issued"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 3,
+          "need": "No visa: 30 days (extendable). Free eTravel registration within 72 hours before arrival; return or onward ticket.",
+          "link": "https://www.etravel.gov.ph/",
+          "short": "No visa, 30 days; eTravel form"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 45,
+          "need": "9(a) tourist visa from the Philippine Embassy in Abuja (appointments online) or the e-Visa portal: police certificate authenticated by the Ministry of Foreign Affairs, 6 months of bank statements, employment certificate; about 2 weeks, longer if referred to Manila.",
+          "link": "https://evisa.gov.ph/",
+          "pack": "philippines",
+          "short": "Embassy visa or e-Visa; police certificate needed"
+        }
+      },
+      "season": "Cool dry season: Palawan, Boracay and Cebu at their best",
+      "route": "PHC via Addis Ababa (Ethiopian) or Doha; STL 1 to 2 stops",
+      "chartNote": "NG embassy visa; Palawan beaches",
+      "profile": {
+        "css": "ph",
+        "why": "Palawan's limestone lagoons, Bohol's Chocolate Hills and Cebu's Sinulog festival, in the best weather of the year, with low daily costs and English spoken everywhere. The catch is the Nigerian visa: plan it first.",
+        "extrasWhat": "Three domestic flights and the Cebu to Bohol ferry",
+        "route": [
+          "Manila, 2 nights: Intramuros and Binondo (Chinese New Year if the dates fit).",
+          "Fly to El Nido, 4 nights: island-hopping tours A and C.",
+          "Boat or van to Coron (or Puerto Princesa for the Underground River), 2 nights.",
+          "Fly to Cebu, 1 night (Sinulog on 17 Jan).",
+          "Ferry to Bohol (Panglao), 3 nights: Chocolate Hills, tarsiers, Loboc River.",
+          "Back to Cebu or Manila, 2 nights, then fly home. Boracay can replace Coron; skip Siargao (wet in Jan/Feb)."
+        ],
+        "sources": [
+          {
+            "label": "Philippine visa-free list (DFA eVisa policy)",
+            "url": "https://evisa.gov.ph/page/policy"
+          },
+          {
+            "label": "eTravel",
+            "url": "https://www.etravel.gov.ph/frequently-asked-questions"
+          },
+          {
+            "label": "Visa policy of the Philippines",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Philippines"
+          },
+          {
+            "label": "46 African countries visa-free, Nigeria not included (Legit.ng, Oct 2026)",
+            "url": "https://www.legit.ng/world/1734678-philippines-opens-visa-free-entry-citizens-46-african-countries-30-days/"
+          },
+          {
+            "label": "Lagos to Manila fares",
+            "url": "https://www.farecompare.com/flights/Lagos-LOS/Manila-MNL/market.html"
+          },
+          {
+            "label": "St. Louis to Manila fares",
+            "url": "https://momondo.com/flights/st-louis/manila"
+          },
+          {
+            "label": "Sinulog 2027",
+            "url": "https://cebudailynews.inquirer.net/tag/sinulog-2027"
+          }
+        ]
+      }
     }
   ],
   "visaChecked": "2026-11-27"

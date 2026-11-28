@@ -1,0 +1,658 @@
+{
+ "checked": "28 November 2026",
+ "note": "Order is the realism rank for a US + Nigerian passport couple, Jan/Feb 2027. Places with \"plan\" take their visas, season and total from winter-2027.json; the rest are screened (totals are rough estimates: both flights, mid-range hotel, daily costs, 14 nights).",
+ "places": [
+  {
+   "name": "Thailand",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "why": "Best weather of the year, huge variety, low costs; the Nigerian e-visa needs NDLEA and police clearances first",
+   "plan": "thailand",
+   "source": "https://abuja.thaiembassy.org/th/content/thailand-e-visa-application-requirements"
+  },
+  {
+   "name": "Senegal",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "why": "No visa for either passport and the shortest flight from Nigeria",
+   "plan": "senegal",
+   "source": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+  },
+  {
+   "name": "Malaysia",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "why": "Lowest total of the costed places; Nigerian eVisa online, no visa for the US passport",
+   "plan": "malaysia",
+   "source": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp"
+  },
+  {
+   "name": "Vietnam",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "why": "Same $25 e-visa for both passports; avoid the Tet week around 6 Feb",
+   "plan": "vietnam",
+   "source": "https://evisa.gov.vn/"
+  },
+  {
+   "name": "Maldives",
+   "region": "Indian Ocean",
+   "us": "Free visa on arrival, 30 days",
+   "ng": "Free visa on arrival, 30 days (IMUGA form within 96 h)",
+   "ngKind": "arrival",
+   "weather": "Peak dry season, about 30 °C",
+   "total": [
+    5800,
+    10500
+   ],
+   "verdict": "Strong",
+   "why": "Easiest beach entry for both passports; connect airside in Doha, Dubai or Addis Ababa",
+   "source": "https://imuga.immigration.gov.mv/"
+  },
+  {
+   "name": "Cape Verde",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "why": "ECOWAS keeps the Nigerian passport visa-free; islands, dry winter, Mindelo Carnival",
+   "plan": "capeverde",
+   "source": "https://www.ease.gov.cv/"
+  },
+  {
+   "name": "Cambodia",
+   "region": "Southeast Asia",
+   "us": "e-Visa or on arrival, about $30",
+   "ng": "e-Visa or on arrival, 30 days (some sites say arrival only)",
+   "ngKind": "arrival",
+   "weather": "Cool, dry peak season, about 30 °C",
+   "total": [
+    4000,
+    7000
+   ],
+   "verdict": "Strong",
+   "why": "Angkor plus the coast, cheap; confirm the Nigerian e-visa on the official portal",
+   "source": "https://www.evisa.gov.kh/"
+  },
+  {
+   "name": "Japan",
+   "region": "East Asia",
+   "verdict": "Strong",
+   "why": "Most to do and winter suits it; the Nigerian embassy visa takes about 2 to 3 weeks, which is workable",
+   "plan": "japan",
+   "source": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
+  },
+  {
+   "name": "Kenya",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "why": "No eTA for Nigerians, nonstop from Lagos, dry-season safari plus the coast",
+   "plan": "kenya",
+   "source": "https://www.etakenya.go.ke/"
+  },
+  {
+   "name": "Ethiopia",
+   "region": "East Africa",
+   "us": "e-Visa",
+   "ng": "e-Visa, 30 or 90 days",
+   "ngKind": "online",
+   "weather": "Dry and sunny; highlands 22 to 25 °C",
+   "total": [
+    4000,
+    7000
+   ],
+   "verdict": "Strong",
+   "why": "Ethiopian Airlines nonstop from Lagos; Timkat (about 19 Jan), Lalibela, the Simien Mountains",
+   "source": "https://www.evisa.gov.et/"
+  },
+  {
+   "name": "Tanzania and Zanzibar",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "why": "Safari plus a beach week in the best season; e-visa for both, the priciest choice",
+   "plan": "tanzania",
+   "source": "https://visa.immigration.go.tz/"
+  },
+  {
+   "name": "Côte d'Ivoire",
+   "region": "West Africa",
+   "us": "e-Visa (online pre-enrolment)",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry, harmattan haze, about 31 °C",
+   "total": [
+    3500,
+    6000
+   ],
+   "verdict": "Strong",
+   "why": "Abidjan, Grand-Bassam and Assinie beaches; a short nonstop flight",
+   "source": "https://www.snedai.com/"
+  },
+  {
+   "name": "Benin",
+   "region": "West Africa",
+   "us": "e-Visa",
+   "ng": "No visa (ECOWAS), 90 days",
+   "ngKind": "none",
+   "weather": "Dry, harmattan, about 32 °C",
+   "total": [
+    3200,
+    5800
+   ],
+   "verdict": "Strong",
+   "why": "Vodun Days in Ouidah (around 8 to 10 Jan 2027); close enough to drive from Lagos",
+   "source": "https://evisa.bj/"
+  },
+  {
+   "name": "The Gambia",
+   "region": "West Africa",
+   "us": "Sources conflict: visa-free or about $100 on arrival",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry peak season, about 30 °C, low humidity",
+   "total": [
+    3500,
+    6000
+   ],
+   "verdict": "Strong",
+   "why": "Classic winter beach and birding; fly via Accra or Dakar",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Gambia"
+  },
+  {
+   "name": "Uganda",
+   "region": "East Africa",
+   "us": "e-Visa",
+   "ng": "e-Visa before travel (not on the 2026 visa-free list)",
+   "ngKind": "online",
+   "weather": "Dry season, 25 to 28 °C",
+   "total": [
+    6500,
+    11000
+   ],
+   "verdict": "Strong",
+   "why": "Gorillas and safari, a short hop via Addis Ababa or Nairobi (total includes two gorilla permits)",
+   "source": "https://visas.immigration.go.ug/"
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "region": "Central Africa",
+   "us": "No visa, 15 days",
+   "ng": "e-Visa, 15-day limit (just covers 14 nights)",
+   "ngKind": "online",
+   "weather": "Short dry season, about 28 °C",
+   "total": [
+    5000,
+    9000
+   ],
+   "verdict": "Strong",
+   "why": "Quiet, unspoilt islands; fly via Lomé or Luanda; tight 15-day limit",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Philippines",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "philippines",
+   "why": "Palawan beaches, festivals and low costs in the dry season, but an embassy visa for the Nigerian passport (start by mid-December)",
+   "source": "https://evisa.gov.ph/page/policy"
+  },
+  {
+   "name": "Barbados",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "why": "No visa for either passport, but the only practical flight from Nigeria is monthly at best",
+   "plan": "barbados",
+   "source": "https://www.travelform.gov.bb/"
+  },
+  {
+   "name": "Egypt",
+   "region": "North Africa",
+   "verdict": "Possible",
+   "why": "Perfect winter weather and a nonstop from Lagos, but an embassy visa for the Nigerian passport",
+   "plan": "egypt",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt"
+  },
+  {
+   "name": "Qatar",
+   "region": "Middle East",
+   "us": "No visa, 30 days",
+   "ng": "e-Visa via Hayya; approval uncertain, hotel booking reportedly required",
+   "ngKind": "online",
+   "weather": "Mild, 18 to 24 °C",
+   "total": [
+    5000,
+    9000
+   ],
+   "verdict": "Possible",
+   "why": "Nonstop Lagos to Doha and good weather, but small for 14 nights",
+   "source": "https://www.hayya.qa/"
+  },
+  {
+   "name": "Togo",
+   "region": "West Africa",
+   "us": "e-Visa or on arrival",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry, about 31 °C",
+   "total": [
+    3000,
+    5500
+   ],
+   "verdict": "Possible",
+   "why": "Cheap and close; Kpalimé hills; beaches less polished",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Sierra Leone",
+   "region": "West Africa",
+   "us": "e-Visa or on arrival",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry, about 30 °C",
+   "total": [
+    3500,
+    6500
+   ],
+   "verdict": "Possible",
+   "why": "Freetown peninsula beaches and Tiwai Island; basic infrastructure",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Sri Lanka",
+   "region": "South Asia",
+   "verdict": "Possible",
+   "why": "Great value and weather, but the Nigerian passport needs a sponsor in Sri Lanka",
+   "plan": "srilanka",
+   "source": "https://www.eta.gov.lk/slvisa/"
+  },
+  {
+   "name": "Djibouti",
+   "region": "East Africa",
+   "us": "e-Visa",
+   "ng": "e-Visa, 31 days",
+   "ngKind": "online",
+   "weather": "Coolest months, 25 to 29 °C; whale sharks",
+   "total": [
+    5500,
+    9000
+   ],
+   "verdict": "Possible",
+   "why": "Unusual and striking, but pricey hotels and little tourism",
+   "source": "https://www.evisa.gouv.dj/"
+  },
+  {
+   "name": "Guinea-Bissau (Bijagós)",
+   "region": "West Africa",
+   "us": "e-Visa or on arrival",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry, about 30 °C",
+   "total": [
+    4500,
+    8000
+   ],
+   "verdict": "Possible",
+   "why": "Remote archipelago lodges; awkward logistics",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Mauritania",
+   "region": "North Africa",
+   "us": "e-Visa or on arrival",
+   "ng": "e-Visa (Nouakchott)",
+   "ngKind": "online",
+   "weather": "Ideal desert season, 20 to 30 °C",
+   "total": [
+    4500,
+    7500
+   ],
+   "verdict": "Possible",
+   "why": "Adrar and Chinguetti, rugged; check security advisory zones",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Cameroon (Kribi)",
+   "region": "Central Africa",
+   "us": "e-Visa",
+   "ng": "No visa, 90 days",
+   "ngKind": "none",
+   "weather": "Dry season, about 30 °C",
+   "total": [
+    3500,
+    6500
+   ],
+   "verdict": "Possible",
+   "why": "Kribi beaches; avoid the Anglophone regions",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Liberia",
+   "region": "West Africa",
+   "us": "Visa (pre-approved visa on arrival)",
+   "ng": "No visa (ECOWAS)",
+   "ngKind": "none",
+   "weather": "Dry, about 30 °C",
+   "total": [
+    3500,
+    6500
+   ],
+   "verdict": "Possible",
+   "why": "Robertsport surf; very basic tourism",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Germany",
+   "region": "Europe",
+   "verdict": "Possible",
+   "why": "Cheapest of the European options, but the Schengen waiting list makes Jan/Feb doubtful",
+   "plan": "germany",
+   "source": "https://nigeria.diplo.de/ng-en/service/visastart"
+  },
+  {
+   "name": "Italy",
+   "region": "Europe",
+   "verdict": "Possible",
+   "why": "Venice Carnival and art everywhere, but the Schengen visa needs about three months",
+   "plan": "italy",
+   "source": "https://conslagos.esteri.it/en/?p=3749"
+  },
+  {
+   "name": "Zambia (Victoria Falls)",
+   "region": "Southern Africa",
+   "us": "No visa",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Rainy season, hot; the falls rising",
+   "total": [
+    6000,
+    11000
+   ],
+   "verdict": "Possible",
+   "why": "Easy entry, but green-season rain",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Zambia"
+  },
+  {
+   "name": "Zimbabwe",
+   "region": "Southern Africa",
+   "us": "On arrival or KAZA visa, about $50",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Rainy, hot",
+   "total": [
+    6000,
+    10500
+   ],
+   "verdict": "Possible",
+   "why": "The Victoria Falls side; same rain caveat",
+   "source": "https://www.evisa.gov.zw/"
+  },
+  {
+   "name": "Botswana",
+   "region": "Southern Africa",
+   "us": "No visa",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Green-season rains",
+   "total": [
+    7000,
+    14000
+   ],
+   "verdict": "Possible",
+   "why": "Top safari, but lodges are costly and some camps close",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Botswana"
+  },
+  {
+   "name": "Namibia",
+   "region": "Southern Africa",
+   "us": "On arrival or e-Visa",
+   "ng": "e-Visa per secondary sites; dropped from the 2025/26 visa-on-arrival list",
+   "ngKind": "online",
+   "weather": "Hot summer, patchy storms",
+   "total": [
+    6000,
+    10000
+   ],
+   "verdict": "Possible",
+   "why": "Self-drive dunes; the Nigerian e-visa is unconfirmed",
+   "source": "https://www.legit.ng/people/1718248-namibia-releases-list-121-countries-territories-eligible-visa-arrival-nigeria-missing/"
+  },
+  {
+   "name": "Mozambique",
+   "region": "Southern Africa",
+   "us": "No visa, 30 days",
+   "ng": "e-Visa or on arrival, 30 days",
+   "ngKind": "online",
+   "weather": "Hot and wet, cyclone risk",
+   "total": [
+    5500,
+    9500
+   ],
+   "verdict": "Possible",
+   "why": "Bazaruto and Tofo beaches; a weather gamble",
+   "source": "https://www.evisa.gov.mz/"
+  },
+  {
+   "name": "Angola",
+   "region": "Central Africa",
+   "us": "No visa, 30 days",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Hot, some rain",
+   "total": [
+    5000,
+    8500
+   ],
+   "verdict": "Possible",
+   "why": "Easy for both passports, but costly with little tourism",
+   "source": "https://www.smevisa.gov.ao/"
+  },
+  {
+   "name": "Gabon",
+   "region": "Central Africa",
+   "us": "e-Visa",
+   "ng": "e-Visa (arrive Libreville)",
+   "ngKind": "online",
+   "weather": "Short dry season",
+   "total": [
+    6000,
+    11000
+   ],
+   "verdict": "Possible",
+   "why": "Loango wildlife; expensive and basic",
+   "source": "https://evisa.dgdi.ga/"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "region": "Central Africa",
+   "us": "No visa",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Bioko dry season",
+   "total": [
+    5000,
+    9000
+   ],
+   "verdict": "Possible",
+   "why": "Easy for both passports, but expensive with little tourism",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Madagascar",
+   "region": "Indian Ocean",
+   "us": "e-Visa or on arrival",
+   "ng": "e-Visa or on arrival, 90 days",
+   "ngKind": "arrival",
+   "weather": "Rainy and cyclone season",
+   "total": [
+    5000,
+    9000
+   ],
+   "verdict": "Possible",
+   "why": "Easy entry, but the worst season of the year",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Madagascar"
+  },
+  {
+   "name": "Bahrain",
+   "region": "Middle East",
+   "us": "e-Visa or on arrival",
+   "ng": "e-Visa (may need a sponsor; verify)",
+   "ngKind": "online",
+   "weather": "Mild, 15 to 21 °C",
+   "total": [
+    4500,
+    8000
+   ],
+   "verdict": "Possible",
+   "why": "Pleasant, but small for 14 nights",
+   "source": "https://www.evisa.gov.bh/"
+  },
+  {
+   "name": "Bhutan",
+   "region": "South Asia",
+   "us": "e-Visa plus $100 a person a night fee",
+   "ng": "e-Visa plus the same fee",
+   "ngKind": "online",
+   "weather": "Cold and clear, 0 to 15 °C",
+   "total": [
+    9000,
+    15000
+   ],
+   "verdict": "Possible",
+   "why": "Spectacular, but the daily fee makes it costly; fly in via Bangkok",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Bhutan"
+  },
+  {
+   "name": "Colombia",
+   "region": "South America",
+   "us": "No visa",
+   "ng": "e-Visa (discretionary, document-heavy)",
+   "ngKind": "online",
+   "weather": "Caribbean coast dry season, about 31 °C",
+   "total": [
+    4500,
+    8000
+   ],
+   "verdict": "Possible",
+   "why": "Cartagena and Medellín; the Nigerian route is via Istanbul",
+   "source": "https://www.cancilleria.gov.co/"
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "region": "Caribbean",
+   "us": "No visa",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Dry season; Carnival about 8 to 9 Feb 2027",
+   "total": [
+    5500,
+    9500
+   ],
+   "verdict": "Possible",
+   "why": "Carnival is a big draw, but routing from Nigeria is hard",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Trinidad_and_Tobago"
+  },
+  {
+   "name": "Dominica",
+   "region": "Caribbean",
+   "us": "No visa",
+   "ng": "No visa, 6 months",
+   "ngKind": "none",
+   "weather": "Dry season, about 28 °C",
+   "total": [
+    6000,
+    11000
+   ],
+   "verdict": "Possible",
+   "why": "Entry is trivial, but the same Caribbean routing problem as Barbados",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "St Kitts and Nevis",
+   "region": "Caribbean",
+   "us": "No visa",
+   "ng": "No visa, 3 months",
+   "ngKind": "none",
+   "weather": "Dry season, about 28 °C",
+   "total": [
+    6000,
+    11000
+   ],
+   "verdict": "Possible",
+   "why": "Same routing caveat as Dominica",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Palau",
+   "region": "Pacific",
+   "us": "No visa",
+   "ng": "Free visa on arrival, 30 days",
+   "ngKind": "arrival",
+   "weather": "Drier season, about 30 °C",
+   "total": [
+    8000,
+    13000
+   ],
+   "verdict": "Possible",
+   "why": "World-class diving, but far and costly from both sides",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Fiji",
+   "region": "Pacific",
+   "us": "No visa",
+   "ng": "No visa, 4 months",
+   "ngKind": "none",
+   "weather": "Wet and cyclone season, about 30 °C",
+   "total": [
+    6500,
+    11500
+   ],
+   "verdict": "Possible",
+   "why": "Easy entry, but a very long route from Nigeria in the rainy season",
+   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+  },
+  {
+   "name": "Albania",
+   "region": "Europe",
+   "us": "No visa",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Cool and wet, 8 to 14 °C on the coast",
+   "total": [
+    3400,
+    6200
+   ],
+   "verdict": "Possible",
+   "why": "Cheap, reachable via Istanbul airside, but off-season weather",
+   "source": "https://e-albania.al/"
+  },
+  {
+   "name": "Kazakhstan",
+   "region": "Central Asia",
+   "us": "No visa, 30 days",
+   "ng": "e-Visa",
+   "ngKind": "online",
+   "weather": "Around -10 °C; ski season",
+   "total": [
+    4000,
+    7000
+   ],
+   "verdict": "Possible",
+   "why": "Almaty skiing, only if a winter trip appeals",
+   "source": "https://www.vmp.gov.kz/"
+  },
+  {
+   "name": "Singapore",
+   "region": "Southeast Asia",
+   "us": "No visa, 90 days",
+   "ng": "Visa through an authorised agent with a local sponsor (weeks)",
+   "ngKind": "consulate",
+   "weather": "Showery monsoon, about 30 °C",
+   "total": [
+    6000,
+    10500
+   ],
+   "verdict": "Possible",
+   "why": "Only if an agent-filed visa comes through in 6 to 8 weeks",
+   "source": "https://www.ica.gov.sg/"
+  }
+ ]
+}

@@ -8,8 +8,8 @@ var CACHE = 'travelplans-' + BUILD;
 // Everything a reader needs offline. tools/check_site.py fails the deploy if any of these files is missing.
 var PRECACHE = [
   './', 'index.html', 'winter-2027.html', 'planner.html', 'when.html', 'paperwork.html', 'visa-pack.html', 'changes.html', '404.html',
-  'styles.css', 'theme.js', 'version.js', 'planner.js', 'glance.js', 'when.js', 'paperwork.js', 'visapack.js',
-  'data/winter-2027.json', 'data/visa-pack.json', 'icon.svg', 'icon-192.png', 'manifest.webmanifest'
+  'styles.css', 'theme.js', 'version.js', 'planner.js', 'glance.js', 'top50.js', 'when.js', 'paperwork.js', 'visapack.js',
+  'data/winter-2027.json', 'data/visa-pack.json', 'data/top-50.json', 'icon.svg', 'icon-192.png', 'manifest.webmanifest'
 ];
 
 self.addEventListener('install', function (e) {

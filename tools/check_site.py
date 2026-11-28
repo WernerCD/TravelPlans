@@ -53,90 +53,53 @@ for j in SITE.rglob("*.json"):
                 if e.get("pack"): pack_refs.append((d["id"], p, e["pack"]))
     except Exception as e: errors.append(f"{j.relative_to(SITE)}: bad JSON ({e})")
 
-# --- Numbers: the trip JSON is the one source of truth; every hand-copied figure must match it ---------
-# Checked copies: comparison tables (columns matched by their c-<xx> colour class), the "Total: about" and
-# flight lines in each route section, the chart alt text on every page, and the DATA rows in make_gif.py.
-NIGHTS, TOL = 14, 50          # the pages quote 14-night, mid-range totals; copies may round to the nearest $50
-CLASS_ID = {"c-de": "germany", "c-bb": "barbados", "c-jp": "japan", "c-th": "thailand",
-            "c-vn": "vietnam", "c-ke": "kenya", "c-lk": "srilanka",
-            "c-sn": "senegal", "c-cv": "capeverde", "c-my": "malaysia",
-            "c-tz": "tanzania", "c-eg": "egypt", "c-it": "italy"}
-RANGE = r"\$([\d,]+) to \$([\d,]+)"
+# --- Numbers: the JSON is the only place a figure is written. tools/build_pages.py fills every
+# <!--fig:id.key--> marker and the chart alt text from it; here we check (1) every page matches the builder's
+# output and (2) no cost figure is still hand-typed where a destination's numbers belong.
+sys.path.insert(0, str(SITE.parent / "tools"))
+import build_pages
+CLASS_ID = {"c-de": "germany", "c-bb": "barbados", "c-jp": "japan", "c-th": "thailand", "c-vn": "vietnam", "c-ke": "kenya",
+            "c-lk": "srilanka", "c-sn": "senegal", "c-cv": "capeverde", "c-my": "malaysia", "c-tz": "tanzania", "c-eg": "egypt",
+            "c-it": "italy", "c-ph": "philippines"}
+FIG_ROWS = ("Rough total for 2", "From St. Louis", "From Port Harcourt", "Hotel, 14 nights", "Food, transport, sights")
+RANGE = r"\$[\d,]+ to \$[\d,]+"
 
-def num(s): return int(s.replace(",", ""))
-
-def figures(d):
-    """Same arithmetic as planner.js cost() at mid-range, plus the per-row figures the tables show."""
-    paid = NIGHTS - (d["package"]["nights"] if d.get("package") else 0)
-    lo = hi = 0
-    for k in ("flightUS", "flightNG", "extras", "visa"):
-        if d.get(k): lo += d[k][0]; hi += d[k][1]
-    lo += (d["hotel"][0] + d["daily"][0]) * paid; hi += (d["hotel"][1] + d["daily"][1]) * paid
-    if d.get("package"): lo += d["package"]["cost"][0]; hi += d["package"]["cost"][1]
-    return {"total": (lo, hi), "flightUS": d.get("flightUS"), "flightNG": d.get("flightNG"),
-            "hotel": (d["hotel"][0] * NIGHTS, d["hotel"][1] * NIGHTS), "daily": (d["daily"][0] * NIGHTS, d["daily"][1] * NIGHTS)}
-
-def compare(where, what, got, want):
-    if want is None: errors.append(f"{where}: {what} quoted as ${got[0]:,}-${got[1]:,} but the JSON has none"); return
-    if abs(got[0] - want[0]) > TOL or abs(got[1] - want[1]) > TOL:
-        errors.append(f"{where}: {what} says ${got[0]:,} to ${got[1]:,}, JSON gives ${want[0]:,.0f} to ${want[1]:,.0f}")
-
-def check_numbers(trip_json):
-    doc = json.loads(trip_json.read_text(encoding="utf-8"))
-    figs = {d["id"]: figures(d) for d in doc["destinations"]}
-    names = {d["name"]: d["id"] for d in doc["destinations"]}
-    page = SITE / f"{doc['trip']}.html"
-    html = page.read_text(encoding="utf-8")
+def check_numbers():
+    import io, contextlib
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        rc = build_pages.main(check=True)
+    if rc: errors.extend(l for l in out.getvalue().splitlines() if l)
     seen = 0
-    # Tables: header classes give the column order; known row labels map to a figure
-    rows = {"Rough total for 2": "total", "From St. Louis": "flightUS", "From Port Harcourt": "flightNG",
-            "Hotel, 14 nights": "hotel", "Food, transport, sights": "daily"}
-    for table in re.findall(r"<table.*?</table>", html, re.S):
-        head = re.search(r"<thead>(.*?)</thead>", table, re.S)
-        if not head: continue
-        cols = [CLASS_ID.get(c) for c in re.findall(r'<th class="(c-[a-z]+)"', head.group(1))]
-        if not any(cols): continue
-        for tr in re.findall(r"<tr>(.*?)</tr>", table, re.S):
-            label = re.search(r"<th>([^<]+)</th>", tr)
-            if not label or label.group(1).strip() not in rows: continue
-            key = rows[label.group(1).strip()]
-            for did, td in zip(cols, re.findall(r"<td>(.*?)</td>", tr, re.S)):
-                b = re.search(r"<b>" + RANGE + r"</b>", td) or (re.search(RANGE, td) if key == "total" else None)
-                if did and b:
-                    compare(f"{page.name} table", f"{did} '{label.group(1).strip()}'", (num(b[1]), num(b[2])), figs[did][key]); seen += 1
-    # Route sections: <section id="<destination id>"> ... "Total: about $X to $Y" and the flight line
-    for did in figs:
-        sec = re.search(r'<section[^>]*id="%s".*?</section>' % did, html, re.S)
-        if not sec: continue
-        s = sec.group(0)
-        t = re.search(r"Total: about " + RANGE, s)
-        if t: compare(f"{page.name} #{did}", "route total", (num(t[1]), num(t[2])), figs[did]["total"]); seen += 1
-        f = re.search(r"St\. Louis about " + RANGE + r"; Port Harcourt[^$]*about " + RANGE, s)
-        if f:
-            compare(f"{page.name} #{did}", "St. Louis flight", (num(f[1]), num(f[2])), figs[did]["flightUS"])
-            compare(f"{page.name} #{did}", "Port Harcourt flight", (num(f[3]), num(f[4])), figs[did]["flightNG"]); seen += 2
-    # Chart alt text on every page that shows the chart
-    for p in sorted(SITE.glob("*.html")):
-        alt = re.search(r'<img src="winter-trip-costs\.gif"[^>]*alt="([^"]+)"', p.read_text(encoding="utf-8"))
-        if not alt: continue
-        found = dict((names.get(n.strip()), (num(a), num(b))) for n, a, b in re.findall(r"([A-Z][a-z]+(?: [A-Z][a-z]+)?) " + RANGE, alt.group(1)))
-        for did in figs:
-            if did not in found: errors.append(f"{p.name}: chart alt text has no figure for {did}"); continue
-            compare(f"{p.name} chart alt", did, found[did], figs[did]["total"]); seen += 1
-    # The chart itself: DATA rows in tools/make_gif.py, ("Name", lo, hi, ...)
-    gif = (SITE.parent / "tools" / "make_gif.py").read_text(encoding="utf-8")
-    data = dict((names.get(n), (int(a), int(b))) for n, a, b in re.findall(r'\("([^"]+)", (\d+), (\d+), \(', gif))
-    for did in figs:
-        if did not in data: errors.append(f"make_gif.py: no chart row for {did}"); continue
-        compare("make_gif.py DATA", did, data[did], figs[did]["total"]); seen += 1
+    for page in sorted(SITE.glob("*.html")):
+        html = page.read_text(encoding="utf-8")
+        seen += len(re.findall(r"<!--fig:[a-z]+\.", html))
+        bare = lambda t: re.findall(RANGE, re.sub(r"<!--fig:.*?<!--/fig-->", "", t, flags=re.S))
+        for table in re.findall(r"<table.*?</table>", html, re.S):
+            head = re.search(r"<thead>(.*?)</thead>", table, re.S)
+            if not head or not any(c in CLASS_ID for c in re.findall(r'<th class="(c-[a-z]+)"', head.group(1))): continue
+            for tr in re.findall(r"<tr>(.*?)</tr>", table, re.S):
+                lab = re.search(r"<th>([^<]+)</th>", tr)
+                if lab and lab.group(1).strip() in FIG_ROWS and bare(tr):
+                    errors.append(f"{page.name}: '{lab.group(1).strip()}' row has hand-typed figures {bare(tr)}; use <!--fig:...--> markers")
+        hand = re.sub(r"<!--gen:[a-z]+-->.*?<!--/gen-->", "", html, flags=re.S)  # generated blocks are fine
+        for m in re.finditer(r"Total: about (" + RANGE + ")", hand):
+            errors.append(f"{page.name}: route total {m.group(1)} is hand-typed; use <!--fig:<id>.total--> (build_pages.py)")
+        for img in re.findall(r'<img src="winter-trip-costs\.gif"[^>]*>', html):
+            if "<!--gen:chart-->" + img not in html: errors.append(f"{page.name}: chart image is outside <!--gen:chart--> so its alt text isn't generated")
     return seen
 
+def check_chart():
+    st = SITE.parent / "tools" / "chart.stamp"  # written by make_gif.py; no Pillow needed here
+    if not st.exists() or st.read_text(encoding="utf-8").strip() != build_pages.chart_stamp(build_pages.load()):
+        errors.append("winter-trip-costs.gif is out of date with the trip JSON: run python tools/make_gif.py")
+
+try: check_chart()
+except Exception as e: errors.append(f"chart check crashed ({e})")
 numbers_checked = 0
-for j in SITE.glob("data/*.json"):
-    if '"destinations"' not in j.read_text(encoding="utf-8"): continue  # only trip files carry cost figures
-    try: numbers_checked += check_numbers(j)
-    except Exception as e: errors.append(f"{j.name}: number check crashed ({e})")
-if numbers_checked < 20: errors.append(f"number check found only {numbers_checked} figures; a page layout probably changed")
+try: numbers_checked = check_numbers()
+except Exception as e: errors.append(f"number check crashed ({e})")
+if numbers_checked < 40: errors.append(f"only {numbers_checked} generated figures found; a page layout probably changed")
 
 # --- Visa pack: every checklist complete and sourced; every entry.<passport>.pack points at one -------------
 vp = SITE / "data" / "visa-pack.json"
@@ -154,6 +117,34 @@ if vp.exists():
         if ref not in ids: errors.append(f"winter-2027.json: {did} entry.{p}.pack '{ref}' is not in visa-pack.json")
 else:
     errors.append("data/visa-pack.json: missing")
+
+# --- Top 50: ranked shortlist; every place sourced, plan ids exist, every costed destination listed ----------
+t5 = SITE / "data" / "top-50.json"
+if t5.exists():
+    places = json.loads(t5.read_text(encoding="utf-8")).get("places", [])
+    trip_ids = {d["id"] for d in json.loads((SITE / "data" / "winter-2027.json").read_text(encoding="utf-8"))["destinations"]}
+    names = [p.get("name") for p in places]
+    if len(places) < 40: errors.append(f"top-50.json: only {len(places)} places (aim is about 50)")
+    if len(set(names)) != len(names): errors.append("top-50.json: duplicate place name")
+    planned = set()
+    for p in places:
+        n = p.get("name", "?")
+        for k in ("name", "region", "verdict", "why", "source"):
+            if not p.get(k): errors.append(f"top-50.json: {n} has no {k}")
+        if p.get("verdict") not in ("Strong", "Possible"): errors.append(f"top-50.json: {n} verdict must be Strong or Possible")
+        if not str(p.get("source", "")).startswith("https://"): errors.append(f"top-50.json: {n} source is not an https link")
+        if p.get("plan"):
+            if p["plan"] not in trip_ids: errors.append(f"top-50.json: {n} plan '{p['plan']}' is not in winter-2027.json")
+            planned.add(p["plan"])
+        else:
+            for k in ("us", "ng", "weather"):
+                if not p.get(k): errors.append(f"top-50.json: {n} has no {k}")
+            if p.get("ngKind") not in ("none", "arrival", "online", "consulate"): errors.append(f"top-50.json: {n} has bad ngKind")
+            t = p.get("total")
+            if not (isinstance(t, list) and len(t) == 2 and 0 < t[0] <= t[1]): errors.append(f"top-50.json: {n} needs total [low, high]")
+    for i in sorted(trip_ids - planned): errors.append(f"top-50.json: costed destination {i} is missing from the ranking")
+else:
+    errors.append("data/top-50.json: missing")
 
 # --- Offline: every file sw.js precaches must exist, and every page must link the manifest ------------------
 sw = (SITE / "sw.js").read_text(encoding="utf-8") if (SITE / "sw.js").exists() else ""
@@ -191,4 +182,4 @@ for p in pages: check_page(p)
 
 if errors:
     print("check_site FAILED:\n  " + "\n  ".join(errors)); sys.exit(1)
-print(f"check_site OK ({len(pages)} pages, {numbers_checked} figures match the trip data)")
+print(f"check_site OK ({len(pages)} pages, {numbers_checked} figures generated from the trip data, all pages up to date)")

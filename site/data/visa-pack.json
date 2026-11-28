@@ -3,8 +3,12 @@
   "note": "Checklists for the Nigerian passport (Port Harcourt resident, tourism, about 14 nights, US-citizen partner who may pay). Steps are in the order to gather them. (unconfirmed) marks items only secondary sources gave.",
   "packs": [
     {
-      "id": "both", "short": "Every trip", "title": "Before any trip: both travellers", "color": "#0f7f86",
-      "where": "At home, before booking", "startBy": "As soon as a destination is chosen",
+      "id": "both",
+      "short": "Every trip",
+      "title": "Before any trip: both travellers",
+      "color": "#0f7f86",
+      "where": "At home, before booking",
+      "startBy": "As soon as a destination is chosen",
       "steps": [
         "Check both passports are valid at least 6 months past the return date, with 2 or more blank pages.",
         "Nigerian traveller: find the original yellow fever certificate (Kenya, Senegal, Cape Verde, Tanzania, Thailand, Malaysia, Sri Lanka and Barbados may ask for it).",
@@ -15,12 +19,21 @@
         "In the last 72 hours: fill in the arrival form the destination uses (Visit Japan Web, TDAC, MDAC, EASE, Barbados travel form)."
       ],
       "sources": [
-        { "label": "ECOWAS free-movement protocol (health certificate)", "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf" },
-        { "label": "Paperwork deadlines", "url": "https://wernercd.github.io/TravelPlans/paperwork.html" }
+        {
+          "label": "ECOWAS free-movement protocol (health certificate)",
+          "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+        },
+        {
+          "label": "Paperwork deadlines",
+          "url": "https://wernercd.github.io/TravelPlans/paperwork.html"
+        }
       ]
     },
     {
-      "id": "thailand", "short": "Thailand", "title": "Thailand e-Visa (tourist)", "color": "#7e57c2",
+      "id": "thailand",
+      "short": "Thailand",
+      "title": "Thailand e-Visa (tourist)",
+      "color": "#7e57c2",
       "where": "Online at thaievisa.go.th, under the Royal Thai Embassy in Abuja (online only since 1 Jan 2025)",
       "fee": "About 1,000 THB (~$30 to $40), paid online, not refundable (unconfirmed: the embassy doesn't publish it)",
       "time": "Usually 15 business days; some cases 4 to 6 weeks",
@@ -38,13 +51,25 @@
         "After approval: print the e-Visa, and fill in the Thailand Digital Arrival Card within 3 days before arrival."
       ],
       "sources": [
-        { "label": "Royal Thai Embassy Abuja: e-Visa requirements", "url": "https://abuja.thaiembassy.org/th/content/thailand-e-visa-application-requirements" },
-        { "label": "Thai MFA tourist visa list", "url": "https://image.mfa.go.th/mfa/0/n3gTFT2TOE/Visa_Requirements/Tourist_Visa_-_List.pdf" },
-        { "label": "thaievisa.go.th", "url": "https://www.thaievisa.go.th/" }
+        {
+          "label": "Royal Thai Embassy Abuja: e-Visa requirements",
+          "url": "https://abuja.thaiembassy.org/th/content/thailand-e-visa-application-requirements"
+        },
+        {
+          "label": "Thai MFA tourist visa list",
+          "url": "https://image.mfa.go.th/mfa/0/n3gTFT2TOE/Visa_Requirements/Tourist_Visa_-_List.pdf"
+        },
+        {
+          "label": "thaievisa.go.th",
+          "url": "https://www.thaievisa.go.th/"
+        }
       ]
     },
     {
-      "id": "japan", "short": "Japan", "title": "Japan tourist visa", "color": "#b5363a",
+      "id": "japan",
+      "short": "Japan",
+      "title": "Japan tourist visa",
+      "color": "#b5363a",
       "where": "In person at the VFS Japan Visa Application Centre in Abuja or Lagos (Embassy of Japan in Nigeria)",
       "fee": "JPY 15,000 single entry since 1 July 2026 (the embassy's naira table may still show the old NGN 31,300; check at VFS), plus VFS service fee",
       "time": "At least 12 working days in Abuja, 14 in Lagos",
@@ -60,13 +85,25 @@
         "Submit in person at VFS Abuja or Lagos (closed weekends and Nigerian holidays)."
       ],
       "sources": [
-        { "label": "Embassy of Japan in Nigeria: visa", "url": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html" },
-        { "label": "VFS Japan Nigeria: required documents", "url": "https://visa.vfsglobal.com/one-pager/japan/nigeria/english/pdf/Guidance-for-Required-Documents.pdf" },
-        { "label": "MOFA: visa fees from July 2026", "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html" }
+        {
+          "label": "Embassy of Japan in Nigeria: visa",
+          "url": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
+        },
+        {
+          "label": "VFS Japan Nigeria: required documents",
+          "url": "https://visa.vfsglobal.com/one-pager/japan/nigeria/english/pdf/Guidance-for-Required-Documents.pdf"
+        },
+        {
+          "label": "MOFA: visa fees from July 2026",
+          "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html"
+        }
       ]
     },
     {
-      "id": "egypt", "short": "Egypt", "title": "Egypt tourist visa (embassy)", "color": "#8b5e3c",
+      "id": "egypt",
+      "short": "Egypt",
+      "title": "Egypt tourist visa (embassy)",
+      "color": "#8b5e3c",
       "where": "In person at the Egyptian embassy in Abuja or the consulate general in Lagos (no e-visa or visa on arrival for Nigerians)",
       "fee": "Ask the embassy; fees for Nigerians were revised in 2025 (unconfirmed)",
       "time": "1 to 3 weeks reported, plus a possible security-clearance wait (unconfirmed)",
@@ -82,12 +119,21 @@
         "Submit in person and allow several weeks for a security clearance (unconfirmed)."
       ],
       "sources": [
-        { "label": "Sahara Reporters: Egypt revises fees for Nigerians (2025)", "url": "https://saharareporters.com/2025/01/19/egypt-grants-visa-waivers-nigerian-diplomats-revises-fees-citizens" },
-        { "label": "Egypt visa policy (Timatic summary)", "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt" }
+        {
+          "label": "Sahara Reporters: Egypt revises fees for Nigerians (2025)",
+          "url": "https://saharareporters.com/2025/01/19/egypt-grants-visa-waivers-nigerian-diplomats-revises-fees-citizens"
+        },
+        {
+          "label": "Egypt visa policy (Timatic summary)",
+          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt"
+        }
       ]
     },
     {
-      "id": "schengen-de", "short": "Germany", "title": "Schengen visa for Germany", "color": "#3b4a63",
+      "id": "schengen-de",
+      "short": "Germany",
+      "title": "Schengen visa for Germany",
+      "color": "#3b4a63",
       "where": "German Consulate General in Lagos (Abuja only for special categories); appointments through an online waiting list",
       "fee": "EUR 90, paid in naira at the day's rate; not refundable",
       "time": "Up to 15 calendar days after the appointment; the waiting list comes first",
@@ -106,12 +152,21 @@
         "Sort the file exactly in the checklist's order: unsorted files are rejected."
       ],
       "sources": [
-        { "label": "German missions in Nigeria: tourist checklist (June 2026)", "url": "https://nigeria.diplo.de/resource/blob/2778082/beeb2f11b8f008f972f59288d995aef5/tourist-data.pdf" },
-        { "label": "Visa appointments", "url": "https://nigeria.diplo.de/ng-en/service/visastart" }
+        {
+          "label": "German missions in Nigeria: tourist checklist (June 2026)",
+          "url": "https://nigeria.diplo.de/resource/blob/2778082/beeb2f11b8f008f972f59288d995aef5/tourist-data.pdf"
+        },
+        {
+          "label": "Visa appointments",
+          "url": "https://nigeria.diplo.de/ng-en/service/visastart"
+        }
       ]
     },
     {
-      "id": "schengen-it", "short": "Italy", "title": "Schengen visa for Italy", "color": "#6a1b9a",
+      "id": "schengen-it",
+      "short": "Italy",
+      "title": "Schengen visa for Italy",
+      "color": "#6a1b9a",
       "where": "Apply at TLScontact Lagos (Ivie House, Victoria Island) or Abuja; the Italian Consulate General in Lagos decides",
       "fee": "EUR 90 plus the TLScontact service fee",
       "time": "About 15 days after the appointment (unconfirmed); slots fill fast",
@@ -128,12 +183,58 @@
         "Get bank statements for the last 3 months showing enough funds for the stay; if the partner pays, add their letter of support and statements (unconfirmed)."
       ],
       "sources": [
-        { "label": "Consolato Generale Lagos: tourism checklist (Italian)", "url": "https://conslagos.esteri.it/wp-content/uploads/2026/06/TURISMO.pdf" },
-        { "label": "TLScontact Lagos", "url": "https://conslagos.esteri.it/en/?p=3749" }
+        {
+          "label": "Consolato Generale Lagos: tourism checklist (Italian)",
+          "url": "https://conslagos.esteri.it/wp-content/uploads/2026/06/TURISMO.pdf"
+        },
+        {
+          "label": "TLScontact Lagos",
+          "url": "https://conslagos.esteri.it/en/?p=3749"
+        }
       ]
     },
     {
-      "id": "malaysia", "short": "Malaysia", "title": "Malaysia eVisa", "color": "#5c6b00",
+      "id": "philippines",
+      "short": "Philippines",
+      "title": "Philippine tourist visa (9a)",
+      "color": "#0b5fa5",
+      "where": "Philippine Embassy in Abuja, 34B Rhine Street, Maitama (appointments online, no walk-ins), or the e-Visa portal (unconfirmed which the embassy prefers)",
+      "fee": "About $30 to $40 single entry, paid in naira (unconfirmed: the embassy posts its fee table as an image)",
+      "time": "About 2 weeks (e-Visa 7 to 12 working days); longer if the file is referred to Manila",
+      "startBy": "About 6 weeks before the first night (by mid-December for January)",
+      "note": "Built from the embassy's published 9(a) list (2022 text, archived April 2025) and the e-Visa FAQ; ask the embassy before relying on the timeline.",
+      "steps": [
+        "Book an embassy appointment online (abujape.as.me), or open an account on the e-Visa portal.",
+        "Get a police certificate for travel abroad and have it authenticated by the Ministry of Foreign Affairs (start this first: it takes longest).",
+        "Check the passport is machine-readable and valid 6 months beyond the stay; copy the data page.",
+        "Get 6 months of bank statements; if the US partner pays, add their statement and a letter of support.",
+        "Get an employment certificate covering 6 months (business owners: company registration and tax evidence).",
+        "Print a return flight reservation (the embassy says not to confirm the ticket yet) and hotel bookings with names and addresses.",
+        "Write a day-by-day itinerary (Manila, El Nido, Coron, Cebu, Bohol).",
+        "Bring the original yellow fever card.",
+        "Submit and pay; be ready to send originals or attend an interview if asked.",
+        "After approval: register on eTravel within 72 hours before arrival."
+      ],
+      "sources": [
+        {
+          "label": "Philippine Embassy Abuja: visa page (archived)",
+          "url": "https://web.archive.org/web/20250430000000*/abujape.dfa.gov.ph/consular-services/visa"
+        },
+        {
+          "label": "Philippine e-Visa FAQ",
+          "url": "https://evisa.gov.ph/frequently-asked-questions"
+        },
+        {
+          "label": "eTravel",
+          "url": "https://www.etravel.gov.ph/"
+        }
+      ]
+    },
+    {
+      "id": "malaysia",
+      "short": "Malaysia",
+      "title": "Malaysia eVisa",
+      "color": "#5c6b00",
       "where": "Online at the Malaysian immigration eVisa portal",
       "fee": "RM105 processing plus a visa fee set by nationality, about $25 to $45 in total (unconfirmed)",
       "time": "3 to 10 business days (unconfirmed)",
@@ -148,13 +249,25 @@
         "Print the eVisa on A4 and carry it with the ticket; fill in the free MDAC within 3 days before arrival."
       ],
       "sources": [
-        { "label": "Malaysia eVisa portal", "url": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp" },
-        { "label": "Malaysia eVisa guide (embassy PDF)", "url": "https://malasia.embajada.gov.co/sites/default/files/evisa_about_malasia.pdf" },
-        { "label": "MDAC (official)", "url": "https://imigresen-online.imi.gov.my/mdac/main" }
+        {
+          "label": "Malaysia eVisa portal",
+          "url": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp"
+        },
+        {
+          "label": "Malaysia eVisa guide (embassy PDF)",
+          "url": "https://malasia.embajada.gov.co/sites/default/files/evisa_about_malasia.pdf"
+        },
+        {
+          "label": "MDAC (official)",
+          "url": "https://imigresen-online.imi.gov.my/mdac/main"
+        }
       ]
     },
     {
-      "id": "tanzania", "short": "Tanzania", "title": "Tanzania e-Visa", "color": "#00695c",
+      "id": "tanzania",
+      "short": "Tanzania",
+      "title": "Tanzania e-Visa",
+      "color": "#00695c",
       "where": "Online at visa.immigration.go.tz",
       "fee": "$50 ordinary single entry (unconfirmed), plus $44 compulsory insurance",
       "time": "About 10 working days; allow 2 to 3 weeks",
@@ -168,13 +281,25 @@
         "Print the e-Visa grant notice and the insurance certificate; carry the yellow fever card."
       ],
       "sources": [
-        { "label": "Tanzania High Commission: entry requirements", "url": "https://www.my.tzembassy.go.tz/services/visa-entry-requirements" },
-        { "label": "Tanzania e-Visa (official)", "url": "https://visa.immigration.go.tz/" },
-        { "label": "Mainland insurance rule", "url": "https://www.tanzaniainvest.com/tourism/mainland-mandatory-travel-insurance" }
+        {
+          "label": "Tanzania High Commission: entry requirements",
+          "url": "https://www.my.tzembassy.go.tz/services/visa-entry-requirements"
+        },
+        {
+          "label": "Tanzania e-Visa (official)",
+          "url": "https://visa.immigration.go.tz/"
+        },
+        {
+          "label": "Mainland insurance rule",
+          "url": "https://www.tanzaniainvest.com/tourism/mainland-mandatory-travel-insurance"
+        }
       ]
     },
     {
-      "id": "srilanka", "short": "Sri Lanka", "title": "Sri Lanka sponsored visa", "color": "#a15c1d",
+      "id": "srilanka",
+      "short": "Sri Lanka",
+      "title": "Sri Lanka sponsored visa",
+      "color": "#a15c1d",
       "where": "A sponsor in Sri Lanka applies in person at the Department of Immigration and Emigration, Battaramulla",
       "fee": "About $50 (unconfirmed)",
       "time": "Apply at least a month ahead",
@@ -191,14 +316,27 @@
         "Sponsor: lodge everything at Battaramulla; once approved, print and carry the ETA approval."
       ],
       "sources": [
-        { "label": "Sri Lanka ETA: restricted countries", "url": "https://www.eta.gov.lk/slvisa/" },
-        { "label": "Department of Immigration", "url": "https://www.immigration.gov.lk/" },
-        { "label": "Legit.ng: special process for Nigerians (Oct 2026)", "url": "https://www.legit.ng/people/1737436-sri-lanka-announces-special-eta-application-process-nigerians-4-countries/" }
+        {
+          "label": "Sri Lanka ETA: restricted countries",
+          "url": "https://www.eta.gov.lk/slvisa/"
+        },
+        {
+          "label": "Department of Immigration",
+          "url": "https://www.immigration.gov.lk/"
+        },
+        {
+          "label": "Legit.ng: special process for Nigerians (Oct 2026)",
+          "url": "https://www.legit.ng/people/1737436-sri-lanka-announces-special-eta-application-process-nigerians-4-countries/"
+        }
       ]
     },
     {
-      "id": "easy", "short": "Easy ones", "title": "Senegal, Cape Verde, Kenya, Vietnam, Barbados", "color": "#9a6a00",
-      "where": "No embassy visit for the Nigerian passport", "startBy": "See the Paperwork deadlines page (3 to 14 days)",
+      "id": "easy",
+      "short": "Easy ones",
+      "title": "Senegal, Cape Verde, Kenya, Vietnam, Barbados",
+      "color": "#9a6a00",
+      "where": "No embassy visit for the Nigerian passport",
+      "startBy": "See the Paperwork deadlines page (3 to 14 days)",
       "steps": [
         "Senegal: nothing to apply for (ECOWAS, 90 days). Carry the original yellow fever certificate and a return ticket.",
         "Cape Verde: register on EASE (ease.gov.cv) at least 5 days before arrival and pay the airport tax; carry the yellow fever card.",
@@ -207,11 +345,26 @@
         "Barbados: no visa; fill in the online immigration and customs form (opens 72 hours before arrival) and carry the yellow fever card."
       ],
       "sources": [
-        { "label": "GOV.UK: Senegal entry requirements", "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements" },
-        { "label": "Cape Verde EASE", "url": "https://www.ease.gov.cv/" },
-        { "label": "Kenya eTA", "url": "https://www.etakenya.go.ke/" },
-        { "label": "Vietnam e-visa", "url": "https://evisa.gov.vn/" },
-        { "label": "Barbados travel form", "url": "https://www.travelform.gov.bb/" }
+        {
+          "label": "GOV.UK: Senegal entry requirements",
+          "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+        },
+        {
+          "label": "Cape Verde EASE",
+          "url": "https://www.ease.gov.cv/"
+        },
+        {
+          "label": "Kenya eTA",
+          "url": "https://www.etakenya.go.ke/"
+        },
+        {
+          "label": "Vietnam e-visa",
+          "url": "https://evisa.gov.vn/"
+        },
+        {
+          "label": "Barbados travel form",
+          "url": "https://www.travelform.gov.bb/"
+        }
       ]
     }
   ]
