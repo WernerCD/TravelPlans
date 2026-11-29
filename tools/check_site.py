@@ -38,7 +38,7 @@ for j in SITE.rglob("*.json"):
     try:
         doc = json.loads(j.read_text(encoding="utf-8"))
         for d in doc.get("destinations", []):
-            for k in ("id", "name", "color", "hotel", "daily", "scores", "leadDays", "entry", "season", "route"):
+            for k in ("id", "name", "region", "more", "color", "hotel", "daily", "scores", "leadDays", "entry", "season", "route"):
                 if k not in d: errors.append(f"{j.name}: {d.get('id', '?')} has no {k}")
             # Per-passport entry rules feed paperwork.html; the planner's leadDays must cover the slowest one
             for p in ("us", "ng"):
@@ -122,7 +122,14 @@ else:
 t5 = SITE / "data" / "top-50.json"
 if t5.exists():
     places = json.loads(t5.read_text(encoding="utf-8")).get("places", [])
-    trip_ids = {d["id"] for d in json.loads((SITE / "data" / "winter-2027.json").read_text(encoding="utf-8"))["destinations"]}
+    _dests = json.loads((SITE / "data" / "winter-2027.json").read_text(encoding="utf-8"))["destinations"]
+    trip_ids = {d["id"] for d in _dests}
+    trip_region = {d["id"]: d.get("region") for d in _dests}
+    # every "more" link must land on a real anchor
+    for d in _dests:
+        page, _, frag = d.get("more", "").partition("#")
+        if not (SITE / page).exists() or (frag and f'id="{frag}"' not in (SITE / page).read_text(encoding="utf-8")):
+            errors.append(f"winter-2027.json: {d['id']} more link {d.get('more')} has no target")
     names = [p.get("name") for p in places]
     if len(places) < 40: errors.append(f"top-50.json: only {len(places)} places (aim is about 50)")
     if len(set(names)) != len(names): errors.append("top-50.json: duplicate place name")
@@ -133,15 +140,14 @@ if t5.exists():
             if not p.get(k): errors.append(f"top-50.json: {n} has no {k}")
         if p.get("verdict") not in ("Strong", "Possible"): errors.append(f"top-50.json: {n} verdict must be Strong or Possible")
         if not str(p.get("source", "")).startswith("https://"): errors.append(f"top-50.json: {n} source is not an https link")
-        if p.get("plan"):
-            if p["plan"] not in trip_ids: errors.append(f"top-50.json: {n} plan '{p['plan']}' is not in winter-2027.json")
-            planned.add(p["plan"])
+        # Every ranked place is fully costed in the trip data (since 2026-11-29), so the planner covers all of them
+        if not p.get("plan"): errors.append(f"top-50.json: {n} has no plan id (add it to winter-2027.json first)")
+        elif p["plan"] not in trip_ids: errors.append(f"top-50.json: {n} plan '{p['plan']}' is not in winter-2027.json")
         else:
-            for k in ("us", "ng", "weather"):
-                if not p.get(k): errors.append(f"top-50.json: {n} has no {k}")
-            if p.get("ngKind") not in ("none", "arrival", "online", "consulate"): errors.append(f"top-50.json: {n} has bad ngKind")
-            t = p.get("total")
-            if not (isinstance(t, list) and len(t) == 2 and 0 < t[0] <= t[1]): errors.append(f"top-50.json: {n} needs total [low, high]")
+            planned.add(p["plan"])
+            if trip_region.get(p["plan"]) != p.get("region"): errors.append(f"top-50.json: {n} region differs from winter-2027.json")
+        for k in ("us", "ng", "ngKind", "weather", "total"):
+            if k in p: errors.append(f"top-50.json: {n} still has screened field '{k}' (the trip data is the source now)")
     for i in sorted(trip_ids - planned): errors.append(f"top-50.json: costed destination {i} is missing from the ranking")
 else:
     errors.append("data/top-50.json: missing")

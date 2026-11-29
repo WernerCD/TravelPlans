@@ -331,6 +331,185 @@
       ]
     },
     {
+      "id": "cambodiaembassy",
+      "short": "Cambodia advance visa",
+      "title": "Cambodia tourist visa in advance for a Nigerian passport",
+      "color": "#b45309",
+      "where": "Cambodia's official e-Visa portal (evisa.gov.kh) first; if refused, a Cambodian embassy by post or via a visa agent (none found in Nigeria)",
+      "fee": "US$30 government fee for a 30-day tourist (T) visa; courier and agent costs extra if an embassy is needed",
+      "time": "About 3 working days online; 2-4 weeks or more through an embassy",
+      "startBy": "60 days before departure",
+      "note": "Cambodia's tourism site puts Nigeria among 10 nationalities that must get a visa in advance, while other sources say these nationals can use the e-Visa. Visa on arrival is NOT an option for this passport.",
+      "steps": [
+        "Check that the Nigerian passport is valid 6+ months past the return date and has a blank page.",
+        "Apply on evisa.gov.kh only (other sites are resellers): tourist visa, passport scan, photo, entry airport (Techo/Phnom Penh, Siem Reap or Sihanoukville).",
+        "If the portal refuses the nationality or rejects the application, contact the Cambodian embassy accredited to Nigeria and ask about postal applications or an approved agent.",
+        "Book a return ticket and the first hotel; carry printed copies along with the visa.",
+        "File the Cambodia e-Arrival Card on arrival.gov.kh within 7 days before the flight.",
+        "Carry the yellow fever certificate, since she will be arriving from Nigeria.",
+        "Confirm with the airline at booking that the visa type is accepted for check-in at Lagos."
+      ],
+      "sources": [
+        {
+          "label": "Tourism Cambodia: visa and passport (advance-visa nationalities)",
+          "url": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm"
+        },
+        {
+          "label": "Cambodia official e-Visa portal",
+          "url": "https://www.evisa.gov.kh/"
+        },
+        {
+          "label": "Cambodia e-Arrival Card",
+          "url": "https://arrival.gov.kh/"
+        },
+        {
+          "label": "Cambodia Ministry of Foreign Affairs",
+          "url": "https://www.mfaic.gov.kh/"
+        }
+      ]
+    },
+    {
+      "id": "namibiahc",
+      "short": "Namibia visa (Abuja)",
+      "title": "Namibia tourist visa for a Nigerian passport via the High Commission in Abuja",
+      "color": "#6a4c93",
+      "where": "High Commission of Namibia, Asokoro, Abuja (consular@namibiahc.com.ng per secondary listings; confirm the office is accepting applications)",
+      "fee": "About N$1,200 (about US$70) single entry, reported; confirm with the High Commission",
+      "time": "2-4 weeks reported",
+      "startBy": "45 days before departure",
+      "note": "Nigeria is not on Namibia's 2025/26 visa-on-arrival list. Online e-visa eligibility for Nigerians is unconfirmed, so plan on the embassy route and ask the High Commission whether the MHAISS e-services portal is open to you.",
+      "steps": [
+        "Get a yellow fever vaccination and the yellow card (needed for Namibia and the transit hubs).",
+        "Email or call the High Commission in Abuja to confirm current forms, fee and whether the e-services portal can be used instead.",
+        "Book refundable flights (round trip) and the 14 nights of lodging; print the confirmations.",
+        "Collect 3 months of bank statements, an employment or business letter and a cover letter stating the trip dates and purpose.",
+        "Complete the visa application form with passport (valid 6 months beyond the stay, 2 blank pages) and two passport photos.",
+        "Submit in person in Asokoro, pay the fee, and keep the receipt.",
+        "Collect the passport with visa and check the dates and entry type before travel."
+      ],
+      "sources": [
+        {
+          "label": "Namibia MHAISS e-services (official)",
+          "url": "https://eservices.mhaiss.gov.na"
+        },
+        {
+          "label": "Legit.ng 2026: Nigeria missing from visa-on-arrival list",
+          "url": "https://www.legit.ng/people/1718248-namibia-releases-list-121-countries-territories-eligible-visa-arrival-nigeria-missing/"
+        },
+        {
+          "label": "CIBT 2025: Namibia visa fees by nationality group",
+          "url": "https://cibtvisas.com/blog/nambia-new-online-visa-application"
+        }
+      ]
+    },
+    {
+      "id": "mozembassy",
+      "short": "Mozambique visa (embassy)",
+      "title": "Mozambique tourist visa for a Nigerian passport via a Mozambican embassy",
+      "color": "#2f6f4f",
+      "where": "The Mozambican mission accredited to Nigeria (Abuja; location unconfirmed, ask before applying)",
+      "fee": "Unconfirmed; budget up to about US$150",
+      "time": "Several weeks (London mission quotes up to 30 working days)",
+      "startBy": "45 days before departure",
+      "note": "The official evisa.gov.mz portal says Nigerian travellers cannot apply online and must request a visa at the nearest embassy. Old notes saying 'e-visa or on arrival' are out of date.",
+      "steps": [
+        "Get a yellow fever vaccination and the yellow card.",
+        "Confirm which Mozambican mission handles Nigerian applicants (Abuja, or the nearest alternative) and its current form and fee.",
+        "Book round-trip flights and all accommodation; print the confirmations.",
+        "Gather 3 months of bank statements, an employment letter and a cover letter with dates and itinerary.",
+        "Fill in the visa form; attach passport (valid 6 months, blank pages) and passport photos.",
+        "Submit in person, pay the fee and keep the receipt.",
+        "Collect the visa and check validity (tourist stays are normally up to 30 days)."
+      ],
+      "sources": [
+        {
+          "label": "Mozambique National Immigration Service e-visa (official): Nigeria via embassy",
+          "url": "https://evisa.gov.mz"
+        },
+        {
+          "label": "Mozambique High Commission London: visa section",
+          "url": "https://www.mozambiquehighcommission.org.uk/visa-section.html"
+        },
+        {
+          "label": "Legit.ng 2026: Nigeria not visa-exempt for Mozambique",
+          "url": "https://www.legit.ng/world/africa/1719618-mozambique-lists-19-african-countries-citizens-enter-territory-visa-2026/"
+        }
+      ]
+    },
+    {
+      "id": "sgagent",
+      "short": "Singapore visa",
+      "title": "Singapore entry visa for the Nigerian passport (authorised agent or local contact)",
+      "color": "#6a1b9a",
+      "where": "Online through ICA's e-Service, filed either by a Singapore citizen or PR local contact (21+, with Singpass) or by an authorised visa agent appointed by a Singapore Overseas Mission. ICA does not accept applications at the airport. Which mission's agents cover Nigeria is not stated on ICA's page: ask ICA or the agent.",
+      "fee": "S$30 (about US$23) visa fee, non-refundable, paid by Visa or Mastercard, plus the agent's service fee (often US$30-120, estimate).",
+      "time": "Usually 3 working days after submission, sometimes longer. Can only be submitted within 30 days before arrival.",
+      "startBy": "Find an agent or local contact and gather documents 45 days before departure; submit 30 days before arrival.",
+      "note": "Without a Singaporean friend or relative, the agent route is the only practical one. Book refundable flights until the e-visa is printed, and carry the yellow fever card: Singapore checks it for arrivals from Nigeria.",
+      "steps": [
+        "Pick the route: a Singapore citizen/PR local contact with Singpass, or an authorised visa agent appointed by a Singapore Overseas Mission (confirm the agent is on the mission's list).",
+        "Get Form V39A (letter of introduction) from the local contact or agent; the mission can issue one if there is no local contact.",
+        "Fill in and sign Form 14A; get a recent colour passport photo (taken within 3 months) and a copy of a passport valid 6 months beyond entry.",
+        "Collect supporting papers: bank statements, employment or business letter, refundable flight and hotel bookings; translate any non-English documents officially.",
+        "Within 30 days of arrival, the agent or local contact submits online and pays S$30 by card; answer any extra-document requests quickly.",
+        "When approved (usually 3 working days), print the e-visa and check names, dates and passport number.",
+        "Within 3 days of arrival, file the SG Arrival Card; carry the e-visa, return ticket, hotel booking and yellow fever card."
+      ],
+      "sources": [
+        {
+          "label": "ICA: Nigeria visa guideline",
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/nigeria"
+        },
+        {
+          "label": "ICA: apply for an entry visa",
+          "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/apply_for_visa"
+        },
+        {
+          "label": "ICA: SG Arrival Card",
+          "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card"
+        }
+      ]
+    },
+    {
+      "id": "colombiavisa",
+      "short": "Colombia visa",
+      "title": "Colombian Visitor (V) tourism visa for the Nigerian passport",
+      "color": "#a87400",
+      "where": "Online on the Cancillería visa portal (cancilleria.gov.co, Tramites y servicios > Visa). No embassy visit as a rule, but the consulate can ask for an interview or more documents.",
+      "fee": "USD 56 study fee paid on applying (non-refundable) + USD 52 tourism issuance fee if approved, about USD 108 (Resolution 3969 of 2026; stamp tax not included).",
+      "time": "Allow up to about 30 calendar days for a decision, plus time to answer any document request; pay each fee within the deadline the portal gives.",
+      "startBy": "About 60 days before departure: by 1 December 2026 for a late-January 2027 trip.",
+      "note": "Discretionary. Nigerian passports are not exempted by a US or Schengen visa, and changing planes inside Colombia needs a transit visa, so book Bogota (or Medellin/Cartagena) as the final stop of the international ticket.",
+      "steps": [
+        "Check the passport has at least 6 months left and two blank pages; scan the bio page and take a white-background photo (3x4 cm, under 300 KB).",
+        "Gather the last 3 to 6 months of bank statements, an employment or business letter (or CAC registration), and proof of ties to Nigeria.",
+        "Book refundable hotels for all 14 nights, and hold a return ticket that ends in Colombia (no Colombian connection on the way in).",
+        "Write a short day-by-day itinerary and, if staying with the US traveller, a letter explaining the trip with a copy of their passport.",
+        "Create an account on the Cancillería visa portal, choose Visitor (V) - Tourism, upload everything and pay the USD 56 study fee.",
+        "Watch the portal and email for requests for more documents or an interview, and answer them within the deadline.",
+        "If approved, pay the USD 52 issuance fee, download the electronic visa and print it.",
+        "Fill in Check-MIG 72 h to 1 h before flying and carry the visa printout, bank statement, hotel bookings, return ticket and yellow fever card."
+      ],
+      "sources": [
+        {
+          "label": "Cancillería fee resolution 3969 of 2026",
+          "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3969_2026.htm"
+        },
+        {
+          "label": "Cancillería tourist visa page",
+          "url": "https://www.cancilleria.gov.co/en/tourist-visa-0"
+        },
+        {
+          "label": "Migración Colombia Check-MIG",
+          "url": "https://apps.migracioncolombia.gov.co/pre-registro/"
+        },
+        {
+          "label": "Visa policy of Colombia (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Colombia"
+        }
+      ]
+    },
+    {
       "id": "easy",
       "short": "Easy ones",
       "title": "Senegal, Cape Verde, Kenya, Vietnam, Barbados",

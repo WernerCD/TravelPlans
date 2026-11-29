@@ -11,7 +11,7 @@
   var DAY = 86400000;
   var FIRST = Date.UTC(2027, 0, 4), LAST = Date.UTC(2027, 2, 29); // Mondays from 4 Jan to 29 Mar 2027
   var DEF = { start: '2027-01-18', nights: 14, tier: 'mid', w: { cost: 3, weather: 3, visa: 4, travel: 2, variety: 3 } };
-  var data = null, picked = null;
+  var data = null, picked = null, pager = null;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function utc(s) { var p = s.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
@@ -59,8 +59,9 @@
     });
     hr.appendChild(el('th', 'wh-earliest', 'Earliest safe start'));
     thead.appendChild(hr); table.appendChild(thead);
-    var tb = el('tbody');
-    data.destinations.forEach(function (d) {
+    var tb = el('tbody'), region = document.getElementById('whRegion').value;
+    var dests = data.destinations.filter(function (d) { return region === 'all' || d.region === region; });
+    pager.slice(dests).items.forEach(function (d) {
       var tr = el('tr'), th = el('th', 'wh-dest'); th.scope = 'row';
       if (d.more) { var a = el('a', null, d.name); a.href = d.more; th.appendChild(a); } else th.textContent = d.name;
       th.style.setProperty('--dest', d.color);
@@ -114,6 +115,10 @@
     var saved = utc(state().start), cols = weeks();
     // Preselect the week holding the saved start date, if it is in range
     cols.forEach(function (t) { if (saved >= t && saved < t + 7 * DAY) picked = t; });
+    pager = TravelPager(document.getElementById('whPager'), render, 'places');
+    var regSel = document.getElementById('whRegion');
+    TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });
+    regSel.addEventListener('change', function () { pager.first(); render(); });
     document.getElementById('whFallback').hidden = true;
     root.hidden = false;
     render();

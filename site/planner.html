@@ -67,6 +67,7 @@
               <option value="mid">Mid-range</option>
               <option value="upscale">Upscale (about 2x mid-range)</option>
             </select></label>
+          <label class="field" for="pRegion">Region<select id="pRegion"><option value="all">All regions</option></select></label>
         </fieldset>
         <fieldset id="pWeights">
           <legend>What matters (0 = ignore, 5 = most)</legend>
@@ -79,6 +80,7 @@
         <span class="small" id="pShareOut" role="status"></span>
       </div>
       <ol id="pickResults" class="pick-list" aria-live="polite"></ol>
+      <div id="pickPager"></div>
       <p class="small">Totals cover both travellers: round-trip flights from St. Louis and Port Harcourt, hotel, food and local transport, domestic legs, and visa fees. Estimates from the <a href="winter-2027.html">Winter 2027 research</a>, not quotes. Each name links to its full plan.</p>
     </div>
   </section>
@@ -101,6 +103,7 @@
   </div>
 </footer>
 <script src="theme.js?v=dev"></script>
+<script src="pager.js?v=dev"></script>
 <script src="planner.js?v=dev"></script>
 <script src="version.js?v=dev"></script>
 </body>

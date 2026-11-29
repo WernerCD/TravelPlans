@@ -173,8 +173,12 @@
       r.score = Math.max(0, r.score);
     });
     rows.sort(function (a, b) { return b.score - a.score || a.mid - b.mid; });
+    var region = document.getElementById('pRegion').value;
+    if (region !== 'all') rows = rows.filter(function (r) { return r.d.region === region; });
+    var pg = pager.slice(rows);
 
-    rows.forEach(function (r, i) {
+    pg.items.forEach(function (r, i) {
+      i += pg.offset;
       var d = r.d, li = el('li', 'pick');
       li.style.setProperty('--dest', d.color);
       var head = el('div', 'pick-head');
@@ -206,7 +210,7 @@
     document.getElementById('pickDates').textContent = fmt(start) + ' to ' + fmt(end) + ', ' + new Date(end).getUTCFullYear();
   }
 
-  var sliders = {};
+  var sliders = {}, pager = null;
   function sync() {
     var f = document.getElementById('pickForm');
     f.querySelector('#pStart').value = state.start;
@@ -217,6 +221,7 @@
       sliders[k].inp.value = state.w[k]; sliders[k].out.textContent = state.w[k];
       sliders[k].inp.setAttribute('aria-valuetext', state.w[k] + ' of 5');
     });
+    if (pager) pager.first();
   }
 
   function build() {
@@ -256,7 +261,12 @@
   }
 
   fetch('data/' + TRIP + '.json?v=dev').then(function (r) { return r.json(); }).then(function (j) {
-    data = j; root.hidden = false; document.getElementById('pickFallback').hidden = true; build(); render();
+    data = j; root.hidden = false; document.getElementById('pickFallback').hidden = true;
+    pager = TravelPager(document.getElementById('pickPager'), render, 'places');
+    var regSel = document.getElementById('pRegion');
+    TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });
+    regSel.addEventListener('change', function () { pager.first(); render(); });
+    build(); render();
   }).catch(function (err) {
     if (window.console) console.error('trip picker:', err);
     root.hidden = true; document.getElementById('pickFallback').hidden = false;

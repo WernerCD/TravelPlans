@@ -12,7 +12,7 @@
     costs: { label: 'Costs for 2', cols: ['From St. Louis', 'From Port Harcourt', 'Stay, 14 nights', 'Extras and visas', 'Rough total (estimate)'] },
     route: { label: 'Getting there', cols: ['Getting there', 'Start paperwork', 'In the dates', 'Watch out'] }
   };
-  var data = null, view = 'visas', sort = 'cost', hideEmbassy = false;
+  var data = null, view = 'visas', sort = 'cost', hideEmbassy = false, pager = null;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function round(v) { return v < 1000 ? Math.round(v / 10) * 10 : Math.round(v / 100) * 100; }
@@ -39,7 +39,8 @@
   function textCell(t, strong) { var td = el('td'); if (strong) td.appendChild(el('b', null, t)); else td.textContent = t; return td; }
 
   function rows() {
-    var list = data.destinations.filter(function (d) { return !hideEmbassy || (d.entry.us.kind !== 'consulate' && d.entry.ng.kind !== 'consulate'); });
+    var region = document.getElementById('glRegion').value;
+    var list = data.destinations.filter(function (d) { return (!hideEmbassy || (d.entry.us.kind !== 'consulate' && d.entry.ng.kind !== 'consulate')) && (region === 'all' || d.region === region); });
     return list.sort(function (a, b) {
       if (sort === 'name') return a.name.localeCompare(b.name);
       if (sort === 'visa') return ease(a) - ease(b) || costs(a).total[0] - costs(b).total[0];
@@ -55,7 +56,7 @@
     v.cols.forEach(function (c) { var th = el('th', null, c); th.scope = 'col'; hr.appendChild(th); });
     var thead = el('thead'); thead.appendChild(hr); table.appendChild(thead);
     var tb = el('tbody'), list = rows();
-    list.forEach(function (d) {
+    pager.slice(list).items.forEach(function (d) {
       var tr = el('tr'), th = el('th'); th.scope = 'row';
       th.style.setProperty('--dest', d.color);
       var a = el('a', null, d.name); a.href = d.more || '#'; th.appendChild(a);
@@ -87,8 +88,12 @@
       b.addEventListener('click', function () { view = k; render(); });
       views.appendChild(b);
     });
-    document.getElementById('glSort').addEventListener('change', function (e) { sort = e.target.value; render(); });
-    document.getElementById('glHide').addEventListener('change', function (e) { hideEmbassy = e.target.checked; render(); });
+    pager = TravelPager(document.getElementById('glPager'), render, 'destinations');
+    var regSel = document.getElementById('glRegion');
+    TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });
+    regSel.addEventListener('change', function () { pager.first(); render(); });
+    document.getElementById('glSort').addEventListener('change', function (e) { sort = e.target.value; pager.first(); render(); });
+    document.getElementById('glHide').addEventListener('change', function (e) { hideEmbassy = e.target.checked; pager.first(); render(); });
     document.getElementById('glFallback').hidden = true;
     root.hidden = false;
     render();

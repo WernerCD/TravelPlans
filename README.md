@@ -17,14 +17,16 @@ Trip research and comparisons, published at **https://wernercd.github.io/TravelP
 | File | Holds | Read by |
 |---|---|---|
 | `site/data/winter-2027.json` | every costed destination: fares, hotel and daily ranges, extras, visas (`entry.us` / `entry.ng`), season, route, events, flags, chart note, optional `profile` | planner, paperwork, when, at-a-glance (in the browser) and `tools/build_pages.py`, `tools/make_gif.py` |
-| `site/data/top-50.json` | the ranked shortlist; `plan` points at a costed destination, other places carry screened rules and an estimated total | `top50.js` |
+| `site/data/top-50.json` | the realism ranking (file order = rank): name, region, verdict, why, source and `plan`, the id of its entry in `winter-2027.json` (every place is fully costed) | `top50.js` |
 | `site/data/visa-pack.json` | Nigerian document checklists | `visapack.js` |
 
 Pages hold layout and prose only. Numbers inside prose are markers that `tools/build_pages.py` fills from the JSON:
 `<!--fig:japan.total-->...<!--/fig-->` (keys `total`, `flightUS`, `flightNG`, `extras`, `visa`, `package`, `hotel14`, `daily14`, `hotelN`, `dailyN`), `<!--fig:count-->` (how many costed destinations), `<!--gen:chart-->` (the chart image and its alt text) and `<!--gen:profiles-->` (a generated profile card for every destination with a `profile` object).
 
 **To change data:** edit the JSON, then run `python tools/build_pages.py` and `python tools/make_gif.py`. `check_site.py` (run by CI) fails if any page or the chart is out of date, or if a cost figure is typed by hand in a comparison table or route.
-**To add a destination:** add it to `winter-2027.json` (with a `profile` for an automatic detail card and a colour class `c-xx` in `styles.css` and `check_site.py`), add it to `top-50.json` with `"plan": "<id>"`, add a Visa pack checklist if the Nigerian passport needs one, then run both tools.
+**To add or re-research destinations:** research them in the shape `tools/research-brief.md` describes (one JSON array per batch), then `python tools/add_destinations.py batch.json --dry` to validate and without `--dry` to merge: it writes the `winter-2027.json` entry (with a `profile`, so a detail card is generated), the `top-50.json` row (at `top50.rank`) and any Nigerian visa pack. `--refresh` replaces places that already exist. Then run `build_pages.py`, `make_gif.py` and `check_site.py`. The `travel-planner` Claude skill walks through refresh, suggest and add.
+
+**Long lists are paged** by `site/pager.js` (10, 25 or all, remembered as `travel.pagesize`) with a region filter on every list; `profiles.js` pages the profile cards. The cost chart shows the cheapest 20 (`CHART_MAX` in `build_pages.py`).
 
 ## Data and copyright
 Prices are ranges taken from airline and fare-site listings on the research date, and entry rules come from public government and news sources. Each trip page lists its sources. Nothing here is a quote or legal advice; confirm with airlines and official sites before booking.
@@ -43,6 +45,8 @@ site/            the published site (GitHub Pages serves this folder)
   404.html
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
+  add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
+  research-brief.md    the research brief and entry shape used to cost a destination
   build_pages.py fills figures, counts, chart alt text and profiles in the pages from the JSON (--check for CI)
   check_site.py  page check run by CI before every deploy; also fails if any copied cost figure
                  (tables, route totals, flight lines, chart alt text, make_gif.py) drifts from the trip JSON

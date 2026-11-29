@@ -7,7 +7,7 @@
   if (!root) return;
   var TRIP = root.dataset.trip, NIGHTS = 14;
   var KIND = { none: ['g', '✓', 'No visa'], arrival: ['g', '✓', 'On arrival'], online: ['w', '⚠', 'Online'], consulate: ['b', '✕', 'Embassy visa'] };
-  var trip = null, top = null;
+  var trip = null, top = null, pager = null;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function round(v) { return v < 1000 ? Math.round(v / 10) * 10 : Math.round(v / 100) * 100; }
@@ -42,10 +42,9 @@
   function render() {
     var verdict = document.getElementById('t5Verdict').value, region = document.getElementById('t5Region').value;
     var sort = document.getElementById('t5Sort').value, noEmbassy = document.getElementById('t5NoEmbassy').checked;
-    var costedOnly = document.getElementById('t5Costed').checked;
     var list = merge().filter(function (r) {
       return (verdict === 'all' || r.verdict === verdict) && (region === 'all' || r.region === region) &&
-        (!noEmbassy || r.kind !== 'consulate') && (!costedOnly || r.costed);
+        (!noEmbassy || r.kind !== 'consulate');
     });
     list.sort(function (a, b) {
       if (sort === 'cost') return a.total[0] - b.total[0] || a.rank - b.rank;
@@ -56,12 +55,13 @@
     table.textContent = '';
     table.appendChild(el('caption', 'sr', 'Top 50 destinations ranked by how realistic they are for a US and a Nigerian passport'));
     var hr = el('tr');
-    ['#', 'Destination', 'Nigerian passport', 'US passport', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'].forEach(function (c) {
+    var COLS = ['#', 'Destination', 'Nigerian passport', 'US passport', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'];
+    COLS.forEach(function (c) {
       var th = el('th', null, c); th.scope = 'col'; hr.appendChild(th);
     });
     var thead = el('thead'); thead.appendChild(hr); table.appendChild(thead);
     var tb = el('tbody');
-    list.forEach(function (r) {
+    pager.slice(list).items.forEach(function (r) {
       var tr = el('tr');
       tr.appendChild(cell(String(r.rank), 't5-rank'));
       var th = el('th'); th.scope = 'row';
@@ -69,7 +69,7 @@
       var name = r.link ? el('a', null, r.name) : el('span', null, r.name);
       if (r.link) name.href = r.link;
       th.appendChild(name);
-      th.appendChild(el('span', 't5-region', r.region + (r.costed ? ' · fully costed' : '')));
+      th.appendChild(el('span', 't5-region', r.region));
       tr.appendChild(th);
       var ng = el('td'), k = KIND[r.kind] || KIND.online;
       var chip = el('span', 'chip ' + k[0], k[1]); chip.title = k[2]; chip.setAttribute('aria-label', k[2]);
@@ -83,10 +83,11 @@
       v.appendChild(el('span', 't5-why', r.why + ' '));
       if (r.source) { var a = el('a', null, 'Source'); a.href = r.source; a.rel = 'noopener'; v.appendChild(a); }
       tr.appendChild(v);
+      [].forEach.call(tr.children, function (c, i) { if (c.tagName === 'TD') c.setAttribute('data-label', COLS[i]); }); // phone layout labels
       tb.appendChild(tr);
     });
     table.appendChild(tb);
-    document.getElementById('t5Count').textContent = 'Showing ' + list.length + ' of ' + top.places.length + '.';
+    document.getElementById('t5Count').textContent = list.length + ' of ' + top.places.length + ' match.';
   }
 
   Promise.all([
@@ -98,8 +99,9 @@
     top.places.forEach(function (p) { if (regions.indexOf(p.region) < 0) regions.push(p.region); });
     var sel = document.getElementById('t5Region');
     regions.sort().forEach(function (g) { var o = el('option', null, g); o.value = g; sel.appendChild(o); });
-    ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy', 't5Costed'].forEach(function (id) {
-      document.getElementById(id).addEventListener('change', render);
+    pager = TravelPager(document.getElementById('t5Pager'), render, 'places');
+    ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy'].forEach(function (id) {
+      document.getElementById(id).addEventListener('change', function () { pager.first(); render(); });
     });
     document.getElementById('t5Checked').textContent = top.checked;
     document.getElementById('t5Fallback').hidden = true;

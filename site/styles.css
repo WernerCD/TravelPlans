@@ -236,3 +236,9 @@ table.t5 .t5-rank { color: var(--muted); font-variant-numeric: tabular-nums; wid
   table { min-width: 0; }
   body { background: #fff; color: #000; }
 }
+
+/* Pager (pager.js): shared paging for long destination lists */
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0; }
+.pager-info { min-width: 12em; text-align: center; }
+.pager .btn:disabled { opacity: .45; cursor: default; }
+.pager-size select { margin-left: 4px; }

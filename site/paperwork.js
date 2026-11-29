@@ -11,7 +11,7 @@
   var DEFAULT_START = '2027-01-18';
   var KIND = { none: ['g', 'Nothing before you fly'], arrival: ['g', 'At the airport'], online: ['w', 'Online'], consulate: ['b', 'Embassy or consulate'] };
   var WHO = { us: 'US passport (St. Louis)', ng: 'Nigerian passport (Port Harcourt)' };
-  var data = null;
+  var data = null, pager = null;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function utc(s) { var p = s.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
@@ -96,10 +96,9 @@
 
     var list = document.getElementById('pwList');
     list.textContent = '';
-    var shown = [];
-    rows.forEach(function (r) {
-      if (hide && r.worst.status === 'late') return;
-      shown.push(r);
+    var region = document.getElementById('pwRegion').value;
+    var shown = rows.filter(function (r) { return !(hide && r.worst.status === 'late') && (region === 'all' || r.d.region === region); });
+    pager.slice(shown).items.forEach(function (r) {
       var li = el('li', 'pick pw');
       li.style.setProperty('--dest', r.d.color);
       var head = el('div', 'pick-head');
@@ -127,7 +126,7 @@
       });
       list.appendChild(li);
     });
-    if (!shown.length) list.appendChild(el('li', 'small', 'Every destination is too late for these dates. Pick a later first night.'));
+    if (!shown.length) list.appendChild(el('li', 'small', region === 'all' ? 'Every destination is too late for these dates. Pick a later first night.' : 'No place in this region is still possible for these dates.'));
     var btn = document.getElementById('pwIcs');
     var open = shown.some(function (r) { return r.acts.some(function (a) { return a.status !== 'free'; }); });
     btn.disabled = !open;
@@ -145,8 +144,12 @@
     var input = document.getElementById('pwStart');
     input.value = fromHash() || saved().start || DEFAULT_START;
     if (data.visaChecked) document.getElementById('pwChecked').textContent = fmt(utc(data.visaChecked), true);
-    input.addEventListener('change', render);
-    document.getElementById('pwHide').addEventListener('change', render);
+    pager = TravelPager(document.getElementById('pwPager'), render, 'places');
+    var regSel = document.getElementById('pwRegion');
+    TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });
+    regSel.addEventListener('change', function () { pager.first(); render(); });
+    input.addEventListener('change', function () { pager.first(); render(); });
+    document.getElementById('pwHide').addEventListener('change', function () { pager.first(); render(); });
     document.getElementById('pwShare').addEventListener('click', function () {
       var url = location.href.split('#')[0] + '#d=' + input.value, out = document.getElementById('pwShareOut');
       try { history.replaceState(null, '', '#d=' + input.value); } catch (e) { /* file:// */ }

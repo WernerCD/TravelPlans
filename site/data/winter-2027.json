@@ -6,6 +6,7 @@
     {
       "id": "germany",
       "name": "Germany",
+      "region": "Europe",
       "more": "winter-2027.html#compare",
       "color": "#3b4a63",
       "flightUS": [
@@ -76,6 +77,7 @@
     {
       "id": "barbados",
       "name": "Barbados",
+      "region": "Caribbean",
       "more": "winter-2027.html#compare",
       "color": "#0f7f86",
       "flightUS": [
@@ -144,6 +146,7 @@
     {
       "id": "japan",
       "name": "Japan",
+      "region": "East Asia",
       "more": "winter-2027.html#japan",
       "color": "#b5363a",
       "flightUS": [
@@ -218,6 +221,7 @@
     {
       "id": "thailand",
       "name": "Thailand",
+      "region": "Southeast Asia",
       "more": "winter-2027.html#thailand",
       "color": "#7e57c2",
       "flightUS": [
@@ -286,6 +290,7 @@
     {
       "id": "vietnam",
       "name": "Vietnam",
+      "region": "Southeast Asia",
       "more": "winter-2027.html#vietnam",
       "color": "#a8326e",
       "flightUS": [
@@ -354,6 +359,7 @@
     {
       "id": "kenya",
       "name": "Kenya",
+      "region": "East Africa",
       "more": "winter-2027.html#alternatives",
       "color": "#407832",
       "flightUS": [
@@ -425,6 +431,7 @@
     {
       "id": "srilanka",
       "name": "Sri Lanka",
+      "region": "South Asia",
       "more": "winter-2027.html#alternatives",
       "color": "#a15c1d",
       "flightUS": [
@@ -488,6 +495,7 @@
     {
       "id": "senegal",
       "name": "Senegal",
+      "region": "West Africa",
       "more": "winter-2027.html#senegal",
       "color": "#9a6a00",
       "flightUS": [
@@ -549,6 +557,7 @@
     {
       "id": "capeverde",
       "name": "Cape Verde",
+      "region": "West Africa",
       "more": "winter-2027.html#capeverde",
       "color": "#1d5fa8",
       "flightUS": [
@@ -619,6 +628,7 @@
     {
       "id": "malaysia",
       "name": "Malaysia",
+      "region": "Southeast Asia",
       "more": "winter-2027.html#malaysia",
       "color": "#5c6b00",
       "flightUS": [
@@ -695,6 +705,7 @@
     {
       "id": "tanzania",
       "name": "Tanzania",
+      "region": "East Africa",
       "more": "winter-2027.html#tanzania",
       "color": "#00695c",
       "flightUS": [
@@ -773,6 +784,7 @@
     {
       "id": "egypt",
       "name": "Egypt",
+      "region": "North Africa",
       "more": "winter-2027.html#egypt",
       "color": "#8b5e3c",
       "flightUS": [
@@ -849,6 +861,7 @@
     {
       "id": "italy",
       "name": "Italy",
+      "region": "Europe",
       "more": "winter-2027.html#italy",
       "color": "#6a1b9a",
       "flightUS": [
@@ -919,6 +932,7 @@
     {
       "id": "philippines",
       "name": "Philippines",
+      "region": "Southeast Asia",
       "more": "winter-2027.html#philippines",
       "color": "#0b5fa5",
       "flightUS": [
@@ -1044,6 +1058,3977 @@
           {
             "label": "Sinulog 2027",
             "url": "https://cebudailynews.inquirer.net/tag/sinulog-2027"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "region": "Indian Ocean",
+      "more": "winter-2027.html#maldives",
+      "color": "#0e7490",
+      "flightUS": [
+        1300,
+        2000
+      ],
+      "flightNG": [
+        1100,
+        1800
+      ],
+      "hotel": [
+        120,
+        300
+      ],
+      "daily": [
+        80,
+        160
+      ],
+      "extras": [
+        450,
+        1200
+      ],
+      "package": null,
+      "visa": [
+        0,
+        0
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 5,
+        "travel": 3,
+        "variety": 2
+      },
+      "leadDays": 14,
+      "leadWhy": "Nothing to apply for; book the hotel and return tickets early because both are checked at arrival, and file IMUGA within 96 hours.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-03-09",
+          "kind": "bad",
+          "text": "Ramadan (estimate): daytime cafes closed on local islands; resorts unaffected"
+        }
+      ],
+      "flags": [
+        "Guesthouse island vs resort changes the cost a lot; seaplanes cost $500-1000 per person",
+        "Local islands are dry (no alcohol) and need modest dress off the bikini beaches",
+        "Green tax $6 (guesthouse) or $12 (resort) per person per night, often added at checkout"
+      ],
+      "entry": {
+        "us": {
+          "kind": "arrival",
+          "days": 4,
+          "need": "Free 30-day tourist visa on arrival for all nationalities. Bring a passport valid 6+ months, a confirmed hotel booking, a return or onward ticket and enough funds. File the free IMUGA Traveller Declaration online within 96 hours before arrival (and before departure). Yellow fever certificate only if arriving from a risk country.",
+          "link": "https://imuga.immigration.gov.mv/",
+          "short": "Free 30-day visa on arrival; IMUGA form within 96 h"
+        },
+        "ng": {
+          "kind": "arrival",
+          "days": 4,
+          "need": "Same free 30-day visa on arrival as every nationality: passport valid 6+ months, confirmed hotel booking, return ticket and funds, plus the free IMUGA declaration within 96 hours of arrival. Travelling from Nigeria, carry the yellow fever certificate (required from yellow-fever risk countries). Airlines out of Lagos check the hotel booking and return ticket at check-in.",
+          "link": "https://imuga.immigration.gov.mv/",
+          "short": "Free 30-day visa on arrival; IMUGA form; yellow fever card"
+        }
+      },
+      "season": "Peak dry northeast-monsoon season: sunny, 28-31 C, calm seas and good visibility.",
+      "route": "STL via Doha, Dubai or Istanbul (Qatar, Emirates, Turkish) to MLE; PHC via Lagos then Doha, Dubai or Addis to MLE.",
+      "chartNote": "Free entry; resort prices bite",
+      "profile": {
+        "why": "The easiest entry on the list for both passports: free visa on arrival and only an online declaration. The catch is cost: resorts and seaplane transfers add up fast, and there is little to do beyond sea and beach.",
+        "extrasWhat": "Speedboat or domestic transfers between atolls, green tax, snorkel and dive trips, a sandbank or manta excursion.",
+        "route": [
+          "Male and Hulhumale, 1 night: arrive, recover, city walk.",
+          "Maafushi or Thulusdhoo (guesthouse island), 5 nights: snorkel trips, sandbank picnic, surf at Thulusdhoo.",
+          "Ari Atoll local island (Dhigurah or Fenfushi), 4 nights: whale shark and manta trips.",
+          "Mid-range resort, 3 nights: overwater or beach villa splurge.",
+          "Hulhumale, 1 night: before the early flights out."
+        ],
+        "sources": [
+          {
+            "label": "Maldives Immigration: IMUGA traveller declaration",
+            "url": "https://imuga.immigration.gov.mv/"
+          },
+          {
+            "label": "Maldives Immigration",
+            "url": "https://immigration.gov.mv/"
+          },
+          {
+            "label": "UK FCDO: Maldives entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/maldives"
+          },
+          {
+            "label": "Visa policy of Maldives (summary)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Maldives"
+          },
+          {
+            "label": "Maldives 2027 holidays (Ramadan)",
+            "url": "https://www.timeanddate.com/holidays/maldives/2027"
+          },
+          {
+            "label": "KAYAK: STL to Male fares",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Male-MLE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cambodia",
+      "name": "Cambodia",
+      "region": "Southeast Asia",
+      "more": "winter-2027.html#cambodia",
+      "color": "#b45309",
+      "flightUS": [
+        1100,
+        1700
+      ],
+      "flightNG": [
+        1100,
+        1800
+      ],
+      "hotel": [
+        35,
+        90
+      ],
+      "daily": [
+        50,
+        100
+      ],
+      "extras": [
+        250,
+        600
+      ],
+      "package": null,
+      "visa": [
+        60,
+        200
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 2,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 60,
+      "leadWhy": "Nigeria is on Cambodia's list of nationalities that must get a visa before arrival, and there is no Cambodian embassy in Nigeria (unconfirmed), so start early.",
+      "events": [
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-08",
+          "kind": "good",
+          "text": "Lunar New Year: celebrations, but busier transport and some shops close"
+        }
+      ],
+      "flags": [
+        "Nigerian passport: advance visa needed; no visa on arrival",
+        "Thai-Cambodian border tension: Poipet and Cham Yeam crossings closed to e-Visa entry",
+        "e-Arrival Card required online within 7 days before flying in",
+        "Angkor pass $37 (1 day) / $62 (3 days) per person, cash or card at the official office"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 7,
+          "need": "Tourist e-Visa from evisa.gov.kh, US$30, single entry, 30 days, usually issued in about 3 working days; visa on arrival (US$30) also works at the main airports. Passport valid 6+ months, return or onward ticket, and the e-Arrival Card on arrival.gov.kh within 7 days before arrival.",
+          "link": "https://www.evisa.gov.kh/",
+          "short": "e-Visa $30, 30 days (or on arrival); e-Arrival Card"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 60,
+          "pack": "cambodiaembassy",
+          "need": "Nigeria is one of 10 nationalities Cambodia's tourism site says must get a visa in advance (no visa on arrival). Try the official e-Visa (US$30, 30 days) first, since some sources say these nationals are eligible, and use an embassy if refused. Passport valid 6+ months, return ticket, hotel booking, e-Arrival Card within 7 days before arrival, and the yellow fever certificate when coming from Nigeria.",
+          "link": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm",
+          "short": "Advance visa only (e-Visa or embassy); no visa on arrival"
+        }
+      },
+      "season": "Dry season: sunny, 25-33 C, low humidity by local standards; the best months of the year.",
+      "route": "STL via Seoul, Taipei or Tokyo then to PNH or Siem Reap (Korean, EVA, ANA); PHC via Lagos then Doha, Dubai or Addis to Bangkok/PNH.",
+      "chartNote": "Cheap on the ground",
+      "profile": {
+        "why": "Angkor, cheap living and perfect January weather make it very good value. The catch is the Nigerian passport: Cambodia lists Nigeria as advance-visa-only, so that visa must be sorted well before booking non-refundable flights.",
+        "extrasWhat": "Angkor 3-day passes, Phnom Penh-Siem Reap and Kampot buses or a domestic flight, ferries to Koh Rong, tuk-tuk day hires.",
+        "route": [
+          "Phnom Penh, 3 nights: Royal Palace, Tuol Sleng and the Killing Fields, riverside.",
+          "Siem Reap, 4 nights: Angkor 3-day pass, Banteay Srei, Tonle Sap floating village.",
+          "Battambang, 2 nights: bamboo train, countryside by bike.",
+          "Kampot and Kep, 2 nights: pepper farms, crab market.",
+          "Koh Rong Samloem, 3 nights: beaches before flying out of Sihanoukville or Phnom Penh."
+        ],
+        "sources": [
+          {
+            "label": "Cambodia official e-Visa portal",
+            "url": "https://www.evisa.gov.kh/"
+          },
+          {
+            "label": "Tourism Cambodia: visa rules and advance-visa nationalities",
+            "url": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm"
+          },
+          {
+            "label": "Cambodia e-Arrival Card",
+            "url": "https://arrival.gov.kh/"
+          },
+          {
+            "label": "Angkor Enterprise (Angkor passes)",
+            "url": "https://www.angkorenterprise.gov.kh/"
+          },
+          {
+            "label": "UK FCDO: Cambodia travel advice (border areas)",
+            "url": "https://www.gov.uk/foreign-travel-advice/cambodia"
+          },
+          {
+            "label": "Cambodia 2027 holidays",
+            "url": "https://www.timeanddate.com/holidays/cambodia/2027"
+          },
+          {
+            "label": "KAYAK: STL to Phnom Penh fares",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Phnom-Penh-PNH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "region": "East Africa",
+      "more": "winter-2027.html#ethiopia",
+      "color": "#15803d",
+      "flightUS": [
+        1100,
+        1700
+      ],
+      "flightNG": [
+        600,
+        1000
+      ],
+      "hotel": [
+        60,
+        140
+      ],
+      "daily": [
+        60,
+        120
+      ],
+      "extras": [
+        800,
+        1600
+      ],
+      "package": null,
+      "visa": [
+        124,
+        164
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 4,
+        "variety": 4
+      },
+      "leadDays": 21,
+      "leadWhy": "Both passports need the online e-Visa (Nigerians cannot get one on arrival); about 3 working days, so 3 weeks leaves room for a re-upload.",
+      "events": [
+        {
+          "from": "2027-01-07",
+          "to": "2027-01-07",
+          "kind": "good",
+          "text": "Genna (Ethiopian Christmas), Lalibela pilgrimage"
+        },
+        {
+          "from": "2027-01-18",
+          "to": "2027-01-19",
+          "kind": "good",
+          "text": "Timkat (Epiphany) processions, best in Gondar and Addis"
+        }
+      ],
+      "flags": [
+        "Amhara region (Lalibela, Gondar) has armed conflict: check advisories before booking",
+        "Tigray and some border areas off-limits per US/UK advice",
+        "Domestic Ethiopian Airlines fares are much cheaper if you fly in on Ethiopian",
+        "e-Visa fee reports conflict ($62 vs $82 for 30 days); budget for the higher one"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Tourist e-Visa from evisa.gov.et (Immigration and Citizenship Service) before travel; 30-day single entry, about US$62 after the 2024 cut (some pages still say US$82), processed in about 3 working days; entry via Addis Bole airport. Passport valid 6+ months. US citizens can also get a visa on arrival at Bole, but the e-Visa is safer.",
+          "link": "https://www.evisa.gov.et/",
+          "short": "e-Visa about $62, 30 days; apply online before flying"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 14,
+          "need": "Tourist e-Visa from evisa.gov.et before travel, same fee (about US$62, possibly US$82) and 30-day single entry, entry via Bole airport. Nigerians are excluded from Ethiopia's visa on arrival, so the e-Visa must be approved before boarding. Carry the yellow fever certificate (required from risk countries such as Nigeria) and the return ticket.",
+          "link": "https://www.evisa.gov.et/",
+          "short": "e-Visa about $62, 30 days; no visa on arrival; yellow fever card"
+        }
+      },
+      "season": "Dry season (bega): sunny days, 20-25 C in the highlands, cold nights; very hot in the Danakil.",
+      "route": "STL via Chicago or Washington on Ethiopian to ADD (or via Europe); PHC via Lagos on Ethiopian nonstop to ADD.",
+      "chartNote": "Timkat in January",
+      "profile": {
+        "why": "Ethiopian Airlines makes this the easiest place for the two of you to meet, and Timkat falls inside the trip. The catch is security: the Amhara conflict affects Lalibela and Gondar, so the classic northern circuit may need to change.",
+        "extrasWhat": "Domestic Ethiopian Airlines flights on the northern circuit, local guides, church and park fees, a Simien Mountains or Danakil tour.",
+        "route": [
+          "Addis Ababa, 3 nights: National Museum (Lucy), Merkato, Entoto, coffee ceremony.",
+          "Gondar, 3 nights: castles and Timkat at Fasilides' Bath (if advisories allow).",
+          "Simien Mountains, 2 nights: gelada baboons and escarpment hikes.",
+          "Lalibela or Axum, 3 nights: rock-hewn churches or obelisks, depending on security.",
+          "Bishoftu or Lake Langano, 3 nights: crater lakes and rest before flying home."
+        ],
+        "sources": [
+          {
+            "label": "Ethiopia official e-Visa portal",
+            "url": "https://www.evisa.gov.et/"
+          },
+          {
+            "label": "Ethiopian Embassy (US) visa service details",
+            "url": "https://consular.ethiopianembassy.org/service-details_visa"
+          },
+          {
+            "label": "Visa policy of Ethiopia (VOA exclusions incl. Nigeria)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Ethiopia"
+          },
+          {
+            "label": "UK FCDO: Ethiopia travel advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+          },
+          {
+            "label": "Ethiopia 2027 holidays (Genna, Timkat)",
+            "url": "https://www.timeanddate.com/holidays/ethiopia/2027"
+          },
+          {
+            "label": "KAYAK: Lagos to Addis Ababa fares",
+            "url": "https://www.kayak.com/flight-routes/Lagos-LOS/Addis-Ababa-Bole-ADD"
+          },
+          {
+            "label": "KAYAK: STL to Addis Ababa fares",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Addis-Ababa-Bole-ADD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "region": "East Africa",
+      "more": "winter-2027.html#uganda",
+      "color": "#7c3aed",
+      "flightUS": [
+        1300,
+        2000
+      ],
+      "flightNG": [
+        800,
+        1300
+      ],
+      "hotel": [
+        70,
+        160
+      ],
+      "daily": [
+        70,
+        130
+      ],
+      "extras": [
+        300,
+        800
+      ],
+      "package": {
+        "nights": 4,
+        "cost": [
+          3800,
+          6500
+        ],
+        "what": "4-night mid-range gorilla + Queen Elizabeth safari for two: 2 gorilla permits ($800 each), lodges, meals, driver-guide"
+      },
+      "visa": [
+        100,
+        110
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 3,
+        "variety": 5
+      },
+      "leadDays": 45,
+      "leadWhy": "The e-Visa is quick, but gorilla permits for January/February sell out, so book the permit and safari about 6 weeks or more ahead.",
+      "events": [],
+      "flags": [
+        "Gorilla permits $800 per person and sell out; book through UWA or an operator early",
+        "Nigeria is not on Uganda's 2026 visa-free list; both passports need the e-Visa",
+        "Yellow fever card dropped for entry Oct 2026 (reported); still carry it",
+        "US-Uganda visa tensions in 2026: check that US rules have not changed before booking"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Single-entry tourist e-Visa from visas.immigration.go.ug before travel (visa on arrival has ended): US$50 plus a small portal fee, up to 90 days, usually a few working days. The US is not on Uganda's March 2026 visa-free list. Passport valid 6+ months, return ticket. Uganda's immigration directorate dropped the yellow fever certificate for entry on 2 Oct 2026 (reported); the vaccine is still recommended.",
+          "link": "https://visas.immigration.go.ug/",
+          "short": "e-Visa $50, up to 90 days; apply before travel"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 14,
+          "need": "Same single-entry tourist e-Visa, US$50 plus portal fee, up to 90 days, approved online before travel; Nigeria is not on the 2026 visa-exemption list. Passport valid 6+ months, return ticket, hotel or safari booking. The yellow fever card is no longer required for entry (Oct 2026, reported), but carry it, since Nigeria and connecting airlines may still check it.",
+          "link": "https://visas.immigration.go.ug/",
+          "short": "e-Visa $50, up to 90 days; not visa-free; carry yellow fever card"
+        }
+      },
+      "season": "Short dry season: mostly sunny, 25-28 C, the best months for gorilla trekking and game drives.",
+      "route": "STL via Amsterdam, Brussels, Doha, Dubai or Addis to EBB; PHC via Lagos then Addis, Nairobi or Kigali to EBB.",
+      "chartNote": "Gorilla permits drive cost",
+      "profile": {
+        "why": "Gorillas, chimps, the Nile and classic savannah in one compact country, with the same simple e-Visa for both passports. The catch is the gorilla permit price ($800 each) and long road days between parks.",
+        "extrasWhat": "Chimp trekking permits, Murchison Falls park fees and boat trip, transfers between Entebbe, Jinja and the parks outside the package.",
+        "route": [
+          "Entebbe, 2 nights: botanical gardens, Ngamba chimp island, recover from flights.",
+          "Bwindi and Queen Elizabeth NP (package), 4 nights: gorilla trek, Kazinga Channel boat trip, game drives.",
+          "Lake Bunyonyi, 2 nights: canoeing and rest.",
+          "Kibale, 2 nights: chimpanzee trek, Bigodi swamp walk.",
+          "Murchison Falls, 2 nights: top of the falls, Nile launch, game drive.",
+          "Jinja, 2 nights: source of the Nile, rafting or kayaking, then Entebbe."
+        ],
+        "sources": [
+          {
+            "label": "Uganda official e-Visa portal",
+            "url": "https://visas.immigration.go.ug/"
+          },
+          {
+            "label": "Uganda Directorate of Citizenship and Immigration Control",
+            "url": "https://www.immigration.go.ug/"
+          },
+          {
+            "label": "Uganda 2026 visa-free list (Nigeria not on it)",
+            "url": "https://www.legit.ng/people/1719246-uganda-releases-official-list-african-countries-citizens-enter-a-visa-2026/"
+          },
+          {
+            "label": "Uganda drops yellow fever certificate requirement (Oct 2026)",
+            "url": "https://atta.travel/resource/uganda-removes-yellow-fever-certificate-requirement-for-entry.html"
+          },
+          {
+            "label": "Uganda Wildlife Authority (gorilla permits)",
+            "url": "https://ugandawildlife.org/"
+          },
+          {
+            "label": "UK FCDO: Uganda entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/uganda"
+          },
+          {
+            "label": "KAYAK: STL to Entebbe fares",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Entebbe-EBB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "djibouti",
+      "name": "Djibouti",
+      "region": "East Africa",
+      "more": "winter-2027.html#djibouti",
+      "color": "#be123c",
+      "flightUS": [
+        1400,
+        2200
+      ],
+      "flightNG": [
+        700,
+        1200
+      ],
+      "hotel": [
+        110,
+        250
+      ],
+      "daily": [
+        80,
+        150
+      ],
+      "extras": [
+        700,
+        1600
+      ],
+      "package": null,
+      "visa": [
+        46,
+        90
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 3,
+        "variety": 3
+      },
+      "leadDays": 21,
+      "leadWhy": "Both passports need the e-Visa (about 72 hours, more if documents are queried), and it needs a hotel booking and return ticket first.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "good",
+          "text": "Whale shark season in the Gulf of Tadjoura (runs about Nov-Feb, estimate)"
+        },
+        {
+          "from": "2027-02-08",
+          "to": "2027-03-09",
+          "kind": "bad",
+          "text": "Ramadan (estimate): daytime restaurants closed, shorter hours"
+        }
+      ],
+      "flags": [
+        "e-Visa valid only for arrival at Djibouti-Ambouli airport, not land or sea",
+        "Hotels are expensive for the region; few mid-range options",
+        "Lac Assal and Lac Abbe need a 4x4 and driver; little public transport",
+        "e-Visa fee and stay length vary by source ($23 vs $40; 31 vs 90 days)"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Tourist e-Visa from evisa.gouv.dj before travel, about US$23 government fee (resellers charge more), single entry, stay of 31 to 90 days depending on source, processed in about 72 hours; valid only for arrival at Djibouti-Ambouli airport. Upload a passport valid 6+ months, hotel booking and return ticket.",
+          "link": "https://www.evisa.gouv.dj/",
+          "short": "e-Visa about $23; airport entry only"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 14,
+          "need": "Same tourist e-Visa on evisa.gouv.dj (Nigerians are eligible; sources conflict on visa on arrival, so do not rely on it), about US$23, about 72 hours, airport entry only. Upload a passport valid 6+ months, hotel booking and return ticket; carry the yellow fever certificate when coming from Nigeria (unconfirmed for Djibouti, but likely checked).",
+          "link": "https://www.evisa.gouv.dj/",
+          "short": "e-Visa about $23; apply online; airport entry only"
+        }
+      },
+      "season": "Cool season: 25-30 C, dry and sunny; the only comfortable time of year.",
+      "route": "STL via Washington or Chicago then Addis on Ethiopian (or Istanbul/Dubai) to JIB; PHC via Lagos and Addis on Ethiopian to JIB.",
+      "chartNote": "Whale sharks, pricey hotels",
+      "profile": {
+        "why": "Swimming with whale sharks, the salt crust of Lac Assal and the chimneys of Lac Abbe are unlike anywhere else, and January is the right month. The catch is price and size: hotels are dear and two weeks is more than the country's sights need.",
+        "extrasWhat": "Whale shark boat trips, 4x4 and driver days to Lac Assal and Lac Abbe, a dhow trip to the Moucha islands or Tadjoura.",
+        "route": [
+          "Djibouti City, 3 nights: markets, the port, Moucha and Maskali islands by boat.",
+          "Gulf of Tadjoura, 3 nights: whale shark trips from Arta Beach, snorkelling.",
+          "Lac Assal and the Ghoubbet, 2 nights: salt lake, Devil's Island viewpoint.",
+          "Lac Abbe, 2 nights: limestone chimneys at sunrise, Afar camp.",
+          "Tadjoura and the Day Forest, 2 nights: old town and highland walk.",
+          "Djibouti City, 2 nights: rest before flying home."
+        ],
+        "sources": [
+          {
+            "label": "Djibouti official e-Visa portal",
+            "url": "https://www.evisa.gouv.dj/"
+          },
+          {
+            "label": "VisaVerge: Djibouti visa guide 2026 (fees, airport-only rule)",
+            "url": "https://www.visaverge.com/visa/guide-to-obtaining-a-visa-for-djibouti/"
+          },
+          {
+            "label": "Visa policy of Djibouti (summary)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Djibouti"
+          },
+          {
+            "label": "UK FCDO: Djibouti travel advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/djibouti"
+          },
+          {
+            "label": "Visit Djibouti (tourism office)",
+            "url": "https://www.visitdjibouti.dj/"
+          },
+          {
+            "label": "KAYAK: STL to Addis Ababa fares (JIB connections)",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Addis-Ababa-Bole-ADD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "region": "Indian Ocean",
+      "more": "winter-2027.html#madagascar",
+      "color": "#4d7c0f",
+      "flightUS": [
+        1600,
+        2500
+      ],
+      "flightNG": [
+        900,
+        1500
+      ],
+      "hotel": [
+        50,
+        120
+      ],
+      "daily": [
+        60,
+        110
+      ],
+      "extras": [
+        1200,
+        2500
+      ],
+      "package": null,
+      "visa": [
+        70,
+        82
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 4,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 21,
+      "leadWhy": "The e-Visa must be filed at least a week before departure (issued within 72 hours of validation); allow 3 weeks for problems.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Peak rainy and cyclone season: flooding, cancelled flights, closed roads"
+        }
+      ],
+      "flags": [
+        "Cyclone season: storms can strand you; buy flexible tickets and insurance",
+        "Tsingy de Bemaraha and much of the west are closed or unreachable in the rains",
+        "Military-led transitional government since Oct 2025; US advisory Level 2",
+        "A 15-day stay just fits the cheapest tier; buy the 16-30 day e-Visa to be safe"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 7,
+          "need": "Tourist e-Visa from the official portal (evisamada.gov.mg, which redirects to evisamada-mg.com), applied between 6 months and 1 week before departure: about EUR35 / US$41 for 16-30 days (the 1-15 day tier rose to EUR30 / US$35 in Feb 2026). The same visa can be bought at the airport e-Visa counters at the same price. Passport valid 6+ months, return ticket.",
+          "link": "https://www.evisamada-mg.com/",
+          "short": "e-Visa about $41 for 30 days (or same visa on arrival)"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 7,
+          "need": "Same tourist e-Visa (all nationalities eligible per the official portal), about EUR35 / US$41 for 16-30 days, applied at least a week ahead; an on-arrival purchase is possible but sources conflict for Nigerians, so get it online. Yellow fever certificate required when arriving from a risk country such as Nigeria (vaccinate at least 10 days before). Passport valid 6+ months, return ticket.",
+          "link": "https://www.evisamada-mg.com/",
+          "short": "e-Visa about $41 for 30 days; yellow fever card required"
+        }
+      },
+      "season": "Hot, wet cyclone season: heavy rain especially in the north and east, 25-32 C; the south-west stays drier.",
+      "route": "STL via Washington or Chicago then Addis on Ethiopian (or via Paris on Air France) to TNR; PHC via Lagos and Addis on Ethiopian to TNR.",
+      "chartNote": "Wrong season: cyclones",
+      "profile": {
+        "why": "Lemurs, baobabs and wildlife found nowhere else, and the e-Visa is easy for both passports. The catch is timing: January and February are the heart of the cyclone season, when the west and Tsingy close and domestic flights are unreliable.",
+        "extrasWhat": "Domestic flights (Tsaradia), a car and driver for the RN7, national park entry and mandatory local guides.",
+        "route": [
+          "Antananarivo, 2 nights: Rova, Lemurs' Park, recover from flights.",
+          "Andasibe-Mantadia, 3 nights: indri lemurs, night walks.",
+          "RN7 south via Antsirabe and Ranomafana, 4 nights: rainforest lemurs, craft towns.",
+          "Isalo, 2 nights: canyons and natural pools (drier south).",
+          "Ifaty or Anakao, 3 nights: beach and reef, then fly Toliara to Antananarivo."
+        ],
+        "sources": [
+          {
+            "label": "Madagascar official e-Visa portal",
+            "url": "https://www.evisamada-mg.com/"
+          },
+          {
+            "label": "Nairametrics: 15-day e-Visa fee raised to EUR30 (Feb 2026)",
+            "url": "https://nairametrics.com/2026/02/18/madagascar-increases-15%E2%80%91day-tourist-e%E2%80%91visa-fee-to-e30/"
+          },
+          {
+            "label": "Visa policy of Madagascar (summary)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Madagascar"
+          },
+          {
+            "label": "UK FCDO: Madagascar travel advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/madagascar"
+          },
+          {
+            "label": "CDC Travelers' Health: Madagascar",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+          },
+          {
+            "label": "KAYAK: STL to Antananarivo fares",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Antananarivo-Ivato-TNR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotedivoire",
+      "name": "Côte d'Ivoire",
+      "region": "West Africa",
+      "more": "winter-2027.html#cotedivoire",
+      "color": "#c0560f",
+      "flightUS": [
+        1300,
+        1900
+      ],
+      "flightNG": [
+        450,
+        800
+      ],
+      "hotel": [
+        80,
+        160
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        250,
+        550
+      ],
+      "package": null,
+      "visa": [
+        80,
+        90
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 3,
+        "variety": 4
+      },
+      "leadDays": 21,
+      "leadWhy": "The US traveller's SNEDAI e-visa pre-enrolment usually clears in 48 working hours but can take longer, so start three weeks out; the Nigerian needs nothing beyond a yellow fever card.",
+      "events": [],
+      "flags": [
+        "Yellow fever certificate checked at Abidjan airport for BOTH travellers",
+        "US e-visa is finished at the airport (biometrics); print approval and receipt",
+        "Only snedai.com is official; other 'Ivory Coast e-visa' sites are resellers"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 21,
+          "need": "Visa required. Pre-enrol online at snedai.com (passport page, round-trip booking, hotel booking or invitation letter), pay EUR 73 by card, and wait for the emailed approval with barcode (usually 48 working hours). On arrival at Abidjan (Port Bouet) airport go to 'Visa aeroport' for fingerprints and photo; the visa is printed on the spot (3 months, multiple entry). Bring the printed approval and receipt, a passport valid 6 months, and an international yellow fever vaccination certificate.",
+          "link": "https://snedai.com/e-visa/",
+          "short": "e-Visa EUR 73 (SNEDAI pre-enrolment), issued at Abidjan airport"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement lets Nigerian passport (or ECOWAS travel certificate) holders stay up to 90 days. Carry a yellow fever vaccination certificate (required by Côte d'Ivoire and checked on leaving Nigeria), a passport valid 6 months, and a return ticket and hotel booking in case the border officer asks.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Dry season: hot and humid on the coast (about 31 C), little rain; harmattan haze inland.",
+      "route": "STL via Paris (Air France), Brussels, Casablanca or New York to Abidjan; PHC via Lagos on Air Côte d'Ivoire/Air Peace or ASKY via Lomé.",
+      "chartNote": "Abidjan hotels push it up",
+      "profile": {
+        "why": "Abidjan is West Africa's most polished city, with Grand-Bassam's colonial quarter and Assinie's lagoon beaches close by, and the Nigerian traveller needs no visa. The catch: Abidjan prices are high for the region and the US e-visa still needs an airport biometric stop.",
+        "extrasWhat": "Car and driver or buses to Grand-Bassam, Assinie and Yamoussoukro, lagoon boat trips, Banco/Tai park entry and a guide.",
+        "route": [
+          "Abidjan, 4 nights: Plateau, Cocody, Treichville market, Banco National Park.",
+          "Grand-Bassam, 2 nights: UNESCO colonial quarter, beach, artisans.",
+          "Assinie, 3 nights: lagoon-and-ocean beach stay, boat trips.",
+          "Yamoussoukro, 2 nights: Basilica of Our Lady of Peace, presidential crocodile lake.",
+          "Abidjan, 3 nights: Ebrie lagoon, food scene, shopping before flights."
+        ],
+        "sources": [
+          {
+            "label": "SNEDAI official e-visa (Côte d'Ivoire)",
+            "url": "https://snedai.com/e-visa/"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "UK FCDO entry requirements, Côte d'Ivoire",
+            "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+          },
+          {
+            "label": "CDC traveller health, Côte d'Ivoire (yellow fever)",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ivory-coast"
+          },
+          {
+            "label": "Expedia STL-ABJ fares (estimate)",
+            "url": "https://www.expedia.com/lp/flights/stl/abj/st-louis-to-abidjan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "benin",
+      "name": "Benin",
+      "region": "West Africa",
+      "more": "winter-2027.html#benin",
+      "color": "#1e7a46",
+      "flightUS": [
+        1400,
+        2100
+      ],
+      "flightNG": [
+        150,
+        400
+      ],
+      "hotel": [
+        50,
+        110
+      ],
+      "daily": [
+        50,
+        90
+      ],
+      "extras": [
+        400,
+        900
+      ],
+      "package": null,
+      "visa": [
+        55,
+        60
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 4,
+        "variety": 4
+      },
+      "leadDays": 14,
+      "leadWhy": "The US e-visa takes about 3 working days (apply at least 4 working days before arrival); two weeks leaves room, and both need a yellow fever card.",
+      "events": [
+        {
+          "from": "2027-01-02",
+          "to": "2027-01-09",
+          "kind": "good",
+          "text": "Vodun Days, Ouidah (extended to 8 days in 2027); public holiday Jan 7-8"
+        }
+      ],
+      "flags": [
+        "Yellow fever certificate required for BOTH travellers",
+        "Book early around Vodun Days (Jan 2-9); Ouidah/Cotonou rooms fill",
+        "Far north (Pendjari/W parks) has jihadist attacks; check advisories first"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Visa required; no visa on arrival. Apply at the official portal evisa.bj at least 4 working days before arrival (processing about 3 working days): 30-day single entry EUR 50, 30-day multiple EUR 75, 90-day multiple EUR 100. The e-visa is emailed; print it. Passport valid 6 months and a yellow fever vaccination certificate are required.",
+          "link": "https://evisa.bj/",
+          "short": "e-Visa EUR 50 (30 days) at evisa.bj, about 3 working days"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement, up to 90 days with a Nigerian passport or ECOWAS travel certificate. A yellow fever vaccination certificate is required. The Seme-Krake land border from Lagos is the cheap route but is slow and has informal 'fees'; flying Lagos-Cotonou avoids that.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Dry season with harmattan dust and haze in January; hot (31-33 C), almost no rain.",
+      "route": "STL via Paris (Air France), Brussels, Istanbul or Addis Ababa (Ethiopian) to Cotonou; PHC fly to Lagos then road via Seme (about 3-4 h) or a short hop to Cotonou.",
+      "chartNote": "Cheap; NG can go by road",
+      "profile": {
+        "why": "The Vodun Days in Ouidah fall right in the window, Benin is cheap, and the Nigerian traveller can reach it by road from Lagos without a visa. The catch: harmattan haze, a yellow fever card for both, and the northern parks now carry a security risk.",
+        "extrasWhat": "Car and driver for Ouidah, Ganvie, Abomey and Grand-Popo, the Ganvie pirogue, palace and museum fees, and (only if advisories allow) a Pendjari safari.",
+        "route": [
+          "Cotonou, 3 nights: Dantokpa market, Fondation Zinsou, Amazon statue.",
+          "Ouidah, 3 nights: Vodun Days or Python Temple, Route des Esclaves, Door of No Return.",
+          "Ganvie and Porto-Novo, 2 nights: stilt village by pirogue, Porto-Novo museums.",
+          "Abomey, 2 nights: Royal Palaces (UNESCO).",
+          "Grand-Popo, 4 nights: beach, Mono river mouth, rest before flights."
+        ],
+        "sources": [
+          {
+            "label": "Benin official e-visa portal",
+            "url": "https://evisa.bj/"
+          },
+          {
+            "label": "evisa.bj: costs of entry visas",
+            "url": "https://evisa.bj/articles/costs-of-entry-visas-to-benin/8c948600-ca08-443e-bac9-33aae6583b54"
+          },
+          {
+            "label": "UK FCDO entry requirements, Benin",
+            "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "CDC traveller health, Benin",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin"
+          },
+          {
+            "label": "Vodun Days 2027 extended (Benin Web TV)",
+            "url": "https://beninwebtv.bj/en/benin-the-beninese-government-clarifies-the-reasons-for-the-extension-of-the-vodun-days-2027-in-ouidah/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "thegambia",
+      "name": "The Gambia",
+      "region": "West Africa",
+      "more": "winter-2027.html#thegambia",
+      "color": "#1f5fa8",
+      "flightUS": [
+        1300,
+        2000
+      ],
+      "flightNG": [
+        600,
+        1000
+      ],
+      "hotel": [
+        50,
+        120
+      ],
+      "daily": [
+        50,
+        90
+      ],
+      "extras": [
+        280,
+        600
+      ],
+      "package": null,
+      "visa": [
+        100,
+        105
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 3,
+        "variety": 3
+      },
+      "leadDays": 14,
+      "leadWhy": "The US visa can be bought on arrival, so the lead time is just getting cash dollars, the yellow fever card for the Nigerian and the bookings in place.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Ramadan begins about Feb 8 (estimate); quieter days, some daytime closures"
+        },
+        {
+          "from": "2027-02-18",
+          "to": "2027-02-18",
+          "kind": "good",
+          "text": "Independence Day celebrations, Banjul"
+        }
+      ],
+      "flags": [
+        "US visa: about $100-105 CASH on arrival (State Dept); UK says UK nationals are visa-free",
+        "USD 20 airport security fee per person on arrival AND departure",
+        "Presidential election Dec 2026; check for post-election tension",
+        "Nigerian traveller needs a yellow fever card (arriving from a risk country)"
+      ],
+      "entry": {
+        "us": {
+          "kind": "arrival",
+          "days": 7,
+          "need": "Sources conflict: some list US citizens as visa-free, but the US State Department (Jan 2026) says a visa is required, obtainable in advance from the Gambian embassy or on arrival for about USD 100-105, cash only (USD or dalasi). Use the stricter rule: bring USD 105 in clean notes. Passport valid 6 months, onward ticket. Also pay a USD 20 airport security fee on arrival and on departure. Yellow fever card needed only if arriving from a risk country.",
+          "link": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements",
+          "short": "Visa on arrival about $100-105 cash (sources conflict)"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement, up to 90 days with a Nigerian passport or ECOWAS travel certificate. Arriving from Nigeria (a yellow fever risk country) a yellow fever vaccination certificate is required. USD 20 airport security fee on arrival and on departure.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Peak dry season: sunny, 30-32 C, low humidity, essentially no rain; the best beach weather in West Africa.",
+      "route": "STL via Brussels (Brussels Airlines), New York-Dakar or Casablanca to Banjul; PHC via Lagos on Air Peace or ASKY/Air Senegal via Accra, Freetown or Dakar.",
+      "chartNote": "Best dry-season beaches",
+      "profile": {
+        "why": "Reliable winter sun, easy beaches, river birding and a compact country make The Gambia a relaxed meeting point, and the Nigerian traveller is visa-free. The catch: conflicting US visa information (plan for USD 100-105 cash), indirect flights for both, and less variety than bigger neighbours.",
+        "extrasWhat": "Airport security fees (USD 20 x 2 x 2), River Gambia boat trip to Janjanbureh, Kunta Kinteh Island, Abuko and Makasutu entry, and car hire or bush taxis upcountry.",
+        "route": [
+          "Kololi / Senegambia, 4 nights: beaches, Bijilo monkey park, Kachikally crocodile pool.",
+          "Banjul and Kunta Kinteh Island, 2 nights: Albert Market, Arch 22, Juffureh river trip.",
+          "Makasutu, 2 nights: forest eco-lodge, mangrove pirogue.",
+          "Janjanbureh, 2 nights: River Gambia, chimpanzee island boat tour, Wassu stone circles.",
+          "Sanyang / Kartong, 4 nights: quiet southern beaches and the Kartong bird reserve."
+        ],
+        "sources": [
+          {
+            "label": "UK FCDO entry requirements, The Gambia",
+            "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements"
+          },
+          {
+            "label": "US State Dept travel advisory, The Gambia",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "CDC traveller health, The Gambia",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/the-gambia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "togo",
+      "name": "Togo",
+      "region": "West Africa",
+      "more": "winter-2027.html#togo",
+      "color": "#8a6d08",
+      "flightUS": [
+        1400,
+        2000
+      ],
+      "flightNG": [
+        200,
+        500
+      ],
+      "hotel": [
+        45,
+        100
+      ],
+      "daily": [
+        45,
+        80
+      ],
+      "extras": [
+        200,
+        500
+      ],
+      "package": null,
+      "visa": [
+        45,
+        85
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 4,
+        "variety": 3
+      },
+      "leadDays": 14,
+      "leadWhy": "The US e-visa must be filed at least 5 working days before arrival; two weeks covers that plus the yellow fever card.",
+      "events": [
+        {
+          "from": "2027-01-13",
+          "to": "2027-01-13",
+          "kind": "good",
+          "text": "Liberation Day public holiday"
+        }
+      ],
+      "flags": [
+        "No visa on arrival for Americans: e-visa first",
+        "15-day visa is tight for 14 nights; buy the 16-30 day one",
+        "Yellow fever certificate required for BOTH travellers",
+        "Far north (Savanes) has jihadist attacks; stay south of Kara"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Visa required; no visa on arrival. Apply on the official Togo Voyage portal (voyage.gouv.tg) at least 5 working days before arrival. Official fees: 1-15 days single entry 25,000 FCFA (about USD 45), 1-15 days multiple 35,000, 16-30 days multiple 45,000 FCFA (about USD 80); for 14 nights choose the 16-30 day visa. Yellow fever vaccination certificate required; passport valid 6 months.",
+          "link": "https://voyage.gouv.tg/",
+          "short": "e-Visa 25,000-45,000 FCFA at voyage.gouv.tg, 5 working days"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement, up to 90 days with a Nigerian passport or ECOWAS travel certificate. Check the Togo Voyage portal for any travel declaration. Yellow fever vaccination certificate required.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Dry season with harmattan haze; hot on the coast (about 31 C), cooler and greener in the Kpalime hills.",
+      "route": "STL via Paris (Air France), Brussels, Istanbul or Addis Ababa (Ethiopian/ASKY hub in Lome); PHC via Lagos on ASKY or Air Peace to Lome, or road Lagos-Cotonou-Lome.",
+      "chartNote": "Cheapest; ASKY hub",
+      "profile": {
+        "why": "Togo is small, cheap and easy to reach (Lome is the ASKY hub, one short hop from Lagos), with hill walks around Kpalime and the Koutammakou villages. The catch: limited sights for 14 nights, harmattan haze, and a yellow fever card for both.",
+        "extrasWhat": "Car and driver or bush taxis to Kpalime, Lake Togo and Koutammakou, guides and village fees, and a pirogue to Togoville.",
+        "route": [
+          "Lome, 3 nights: Grand Marche, fetish market, beach road.",
+          "Lake Togo and Togoville, 2 nights: pirogue crossing, cathedral, lagoon.",
+          "Kpalime, 4 nights: Mount Agou, waterfalls, butterfly forest, artisans.",
+          "Atakpame / Kara and Koutammakou, 3 nights: Batammariba tower houses (UNESCO).",
+          "Lome, 2 nights: Aneho day trip, rest before flights."
+        ],
+        "sources": [
+          {
+            "label": "Togo Voyage official e-visa portal",
+            "url": "https://voyage.gouv.tg/"
+          },
+          {
+            "label": "UK FCDO entry requirements, Togo",
+            "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "CDC traveller health, Togo",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sierraleone",
+      "name": "Sierra Leone",
+      "region": "West Africa",
+      "more": "winter-2027.html#sierraleone",
+      "color": "#6c3483",
+      "flightUS": [
+        1500,
+        2300
+      ],
+      "flightNG": [
+        500,
+        900
+      ],
+      "hotel": [
+        70,
+        150
+      ],
+      "daily": [
+        60,
+        110
+      ],
+      "extras": [
+        350,
+        800
+      ],
+      "package": null,
+      "visa": [
+        80,
+        85
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 14,
+      "leadWhy": "The US traveller should get the e-visa (or carry USD 80 cash for arrival) and file the health portal declaration within 72 hours; both need a yellow fever card.",
+      "events": [],
+      "flags": [
+        "Yellow fever certificate required for BOTH travellers",
+        "Health Travel Portal declaration within 72 h of flying",
+        "Lungi airport is across the estuary: water taxi or long road trip to Freetown",
+        "Freetown hotels are pricey for the comfort level"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Visa required. Apply online at evisa.sl before travel or buy a visa on arrival for USD 80 cash (US dollars); single entry is valid 90 days for stays up to 30 days. Passport valid 6 months after application, yellow fever vaccination certificate required, and the Sierra Leone Health Travel Portal declaration must be completed within 72 hours before travel.",
+          "link": "https://www.evisa.sl/",
+          "short": "e-Visa or visa on arrival, USD 80; 30-day stay"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement, up to 90 days with a Nigerian passport or ECOWAS travel certificate. Yellow fever vaccination certificate required, and complete the Health Travel Portal declaration within 72 hours before travel.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Peak dry season: sunny, 30 C, humid but almost rainless; ideal for the Peninsula beaches.",
+      "route": "STL via Brussels (Brussels Airlines), Paris (Air France), Casablanca or Istanbul to Freetown-Lungi; PHC via Lagos on Air Peace (direct Lagos-Freetown) or via Accra.",
+      "chartNote": "Great beaches, costly hotels",
+      "profile": {
+        "why": "The Freetown Peninsula has some of West Africa's finest beaches, plus Tacugama chimpanzees and the Banana Islands, in perfect dry-season weather; the Nigerian traveller is visa-free and Air Peace flies Lagos-Freetown. The catch: long, pricey US routings, the Lungi airport transfer, and Freetown hotel prices.",
+        "extrasWhat": "Lungi-Freetown water taxi (about USD 45 per person each way), boats to the Banana Islands, Tacugama sanctuary, Tiwai Island trip with driver, and park fees.",
+        "route": [
+          "Freetown, 3 nights: Cotton Tree area, National Museum, Tacugama chimpanzee sanctuary.",
+          "River No. 2 and Tokeh beaches, 3 nights: Peninsula beaches.",
+          "Banana Islands, 2 nights: snorkelling, fishing villages, old ruins.",
+          "Tiwai Island, 2 nights: pygmy hippos and primates (long drive).",
+          "Bureh Beach / Lakka, 4 nights: surf, seafood, rest before flights."
+        ],
+        "sources": [
+          {
+            "label": "Sierra Leone Immigration e-visa",
+            "url": "https://www.evisa.sl/"
+          },
+          {
+            "label": "UK FCDO entry requirements, Sierra Leone",
+            "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "CDC traveller health, Sierra Leone",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "region": "West Africa",
+      "more": "winter-2027.html#liberia",
+      "color": "#a93226",
+      "flightUS": [
+        1500,
+        2300
+      ],
+      "flightNG": [
+        500,
+        900
+      ],
+      "hotel": [
+        90,
+        180
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        300,
+        800
+      ],
+      "package": null,
+      "visa": [
+        160,
+        200
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 3,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 35,
+      "leadWhy": "The official visa-on-arrival portal tells applicants from countries with a Liberian embassy (the US) to apply there, so the US traveller should allow about 5 weeks for a mail-in embassy visa.",
+      "events": [
+        {
+          "from": "2027-02-11",
+          "to": "2027-02-11",
+          "kind": "good",
+          "text": "Armed Forces Day public holiday and parade, Monrovia"
+        }
+      ],
+      "flags": [
+        "US: embassy visa safer than the e-VoA portal, which excludes embassy countries",
+        "Yellow fever certificate required for BOTH travellers",
+        "Monrovia hotels are expensive; tourism infrastructure is thin",
+        "Roads outside Monrovia are rough; allow long drive times"
+      ],
+      "entry": {
+        "us": {
+          "kind": "consulate",
+          "days": 35,
+          "need": "Visa required before travel. Liberia's official e-visa-on-arrival portal (visaonarrival.lis.gov.lr, USD 102.50, approval QR presented at Roberts airport, 30 or 90 days) says applicants from countries with a Liberian embassy must apply at the embassy, so the safer rule is the Embassy of Liberia in Washington: online form plus mailed passport, the multiple-entry visa for US citizens (about USD 160-180; fee unconfirmed for 2026), paid by money order or cashier's check, roughly 10 business days plus mail. Yellow fever vaccination certificate required; passport valid 6 months.",
+          "link": "https://liberianembassyus.org/page/visa",
+          "short": "Embassy visa about $160-180 (e-VoA $102.50 may not apply)"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS free movement, up to 90 days with a Nigerian passport or ECOWAS travel certificate. A yellow fever vaccination certificate is required; carry a return ticket and hotel booking.",
+          "link": "https://www.ecowas.int/",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card required"
+        }
+      },
+      "season": "Dry season: hot (about 30 C), humid, mostly sunny with occasional showers; the best time to visit.",
+      "route": "STL via Brussels (Brussels Airlines), Casablanca (Royal Air Maroc) or Paris to Monrovia-Roberts; PHC via Lagos on Air Peace or ASKY via Accra/Lome.",
+      "chartNote": "Visa and hotels cost most",
+      "profile": {
+        "why": "Liberia offers empty surf beaches at Robertsport, rainforest at Sapo and a deep US-linked history, all with the Nigerian traveller visa-free. The catch: the US traveller likely needs an embassy visa, hotels are expensive for what they are, and travel outside Monrovia is slow.",
+        "extrasWhat": "4x4 with driver to Robertsport, Kpatawee and Sapo/East Nimba, guides and park fees, and fuel for long road days.",
+        "route": [
+          "Monrovia, 4 nights: Providence Island, National Museum, Ducor hill, beaches.",
+          "Robertsport, 4 nights: surf beaches and Lake Piso.",
+          "Firestone / Kpatawee Falls, 2 nights: plantation history and waterfalls.",
+          "Sapo or East Nimba, 2 nights: rainforest walk with a guide (logistics permitting).",
+          "Monrovia, 2 nights: CeCe Beach, markets before flights."
+        ],
+        "sources": [
+          {
+            "label": "Liberia Immigration Service e-visa on arrival",
+            "url": "https://visaonarrival.lis.gov.lr/"
+          },
+          {
+            "label": "Embassy of Liberia (Washington) visa page",
+            "url": "https://liberianembassyus.org/page/visa"
+          },
+          {
+            "label": "UK FCDO entry requirements, Liberia",
+            "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+          },
+          {
+            "label": "ECOWAS (free movement of persons)",
+            "url": "https://www.ecowas.int/"
+          },
+          {
+            "label": "CDC traveller health, Liberia",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/liberia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saotomeandprincipe",
+      "name": "São Tomé and Príncipe",
+      "region": "Central Africa",
+      "more": "winter-2027.html#saotomeandprincipe",
+      "color": "#1f7a4d",
+      "flightUS": [
+        1500,
+        2400
+      ],
+      "flightNG": [
+        700,
+        1300
+      ],
+      "hotel": [
+        90,
+        180
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        600,
+        1000
+      ],
+      "package": null,
+      "visa": [
+        20,
+        50
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 21,
+      "leadWhy": "The Nigerian e-visa takes up to 7 working days and needs a booked return ticket and hotel, so start 3 weeks out.",
+      "events": [
+        {
+          "from": "2027-02-03",
+          "to": "2027-02-03",
+          "kind": "good",
+          "text": "Martyrs' Day (Batepá massacre remembrance), national holiday with commemorations"
+        }
+      ],
+      "flags": [
+        "US advisory raised to Level 3 (Reconsider Travel) in April 2026: unrest and health risks",
+        "US visa-free limit is 15 days: 14 nights fits exactly, no slack for a delayed flight",
+        "No US embassy in the country (covered from Luanda); medevac insurance strongly advised",
+        "Few flights: TAP via Lisbon, TAAG via Luanda, ASKY/Afrijet regional links; check days",
+        "Proof of yellow fever vaccination expected on arrival"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa for tourist stays of 15 days or less (US State Department); a stay over 15 days needs an e-visa in advance. Passport valid for the whole stay (the e-visa portal asks 3 months beyond departure). Carry a yellow fever certificate, a return ticket and about 20 euros cash in case the arrival fee reported by GOV.UK is charged.",
+          "link": "https://www.smf.st/evisa/index.php",
+          "short": "No visa, 15 days (14 nights just fits); yellow fever card"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 21,
+          "need": "e-Visa required before travel via the Migration and Borders Service (SMF) portal: upload passport scan, return ticket and hotel booking; answer within 7 working days. Application is free; about 20 euros (tourist, single entry, 30 days) is paid in cash at São Tomé airport. Passport valid 3 months beyond departure; border may ask for proof of funds (100 euros/day) and a yellow fever certificate.",
+          "link": "https://www.smf.st/evisa/index.php",
+          "short": "e-Visa (SMF portal), ~20 euros cash on arrival, up to 7 working days"
+        }
+      },
+      "season": "Small dry season (gravanito): hot and humid, around 30 C, short showers; good beach and hiking weather.",
+      "route": "STL-US hub-Lisbon-São Tomé on TAP (2-3 weekly); PHC-Lagos-Lomé (ASKY) or via Luanda/Libreville to São Tomé.",
+      "chartNote": "Island hop: Príncipe flight extra",
+      "profile": {
+        "why": "Two quiet volcanic islands with empty beaches, cocoa plantation houses (roças), rainforest hikes and Príncipe's UNESCO biosphere. The catch: few, pricey flights, a hard 15-day limit for the US passport and a US Level 3 advisory since April 2026.",
+        "extrasWhat": "Return São Tomé-Príncipe flights for two (STP Airways), airport and roça transfers, a boat to Ilhéu das Rolas and guided hikes (Pico Cão Grande, Obô park).",
+        "route": [
+          "São Tomé city, 3 nights: colonial town, fort museum, Monte Café roça and Bom Sucesso botanical garden.",
+          "Príncipe, 5 nights: fly over; Banana Beach, Roça Sundy, boat trip round the island, Pico do Príncipe forest walk.",
+          "South São Tomé and Ilhéu das Rolas, 3 nights: Pico Cão Grande viewpoint, equator monument, Praia Jalé turtle beach.",
+          "East coast and interior, 3 nights: Roça São João dos Angolares cooking, Boca do Inferno, Obô park waterfalls, back to the airport."
+        ],
+        "sources": [
+          {
+            "label": "SMF e-visa portal (official)",
+            "url": "https://www.smf.st/evisa/index.php"
+          },
+          {
+            "label": "GOV.UK entry requirements (15 days, entry fee)",
+            "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements"
+          },
+          {
+            "label": "US Embassy: Travel Advisory April 2026 (Level 3)",
+            "url": "https://ao.usembassy.gov/travel-advisory-sao-tome-and-principe-april-2026/"
+          },
+          {
+            "label": "US State Dept advisory (no visa 15 days, yellow fever)",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/sao-tome-and-principe.html"
+          },
+          {
+            "label": "Visa policy summary",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+          },
+          {
+            "label": "Lagos-São Tomé routes (Skyscanner)",
+            "url": "https://www.skyscanner.co.nz/routes/los/tms/lagos-to-sao-tome-is.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guineabissau",
+      "name": "Guinea-Bissau (Bijagós)",
+      "region": "West Africa",
+      "more": "winter-2027.html#guineabissau",
+      "color": "#b5651d",
+      "flightUS": [
+        1400,
+        2200
+      ],
+      "flightNG": [
+        600,
+        1100
+      ],
+      "hotel": [
+        60,
+        120
+      ],
+      "daily": [
+        50,
+        90
+      ],
+      "extras": [
+        300,
+        700
+      ],
+      "package": {
+        "nights": 7,
+        "cost": [
+          2500,
+          5000
+        ],
+        "what": "7 nights at a Bijagós island lodge, full board with boat transfers and excursions (estimate)"
+      },
+      "visa": [
+        60,
+        100
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 14,
+      "leadWhy": "Nothing to file for either passport; the US traveller needs time for a yellow fever shot (10 days before entry) and euro cash.",
+      "events": [
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Bissau Carnival, masks and parades before Ash Wednesday (estimate: Carnival Tuesday is 9 Feb)"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Aftermath of the 6 Dec 2026 elections after the Nov 2025 coup; possible unrest (unconfirmed)"
+        }
+      ],
+      "flags": [
+        "Military rule since the 26 Nov 2025 coup; elections set for 6 Dec 2026",
+        "US advisory Level 3 (Reconsider Travel); no US embassy in the country",
+        "e-visa service suspended: US visa is bought on arrival, cash euros only",
+        "Yellow fever certificate required for all arrivals over 1 year old",
+        "Boats to the outer islands are slow and weather-dependent; book lodge transfers"
+      ],
+      "entry": {
+        "us": {
+          "kind": "arrival",
+          "days": 14,
+          "need": "Visa required. Get a visa on arrival at Osvaldo Vieira airport, Bissau (State Department), or from a Guinea-Bissau embassy in advance; the e-visa service is reported suspended. Fee is usually about 55 euros (30-day single entry) to 85 euros, paid in cash (euros or CFA). Bring a yellow fever certificate (required), printed onward ticket and hotel booking; passport valid 6 months.",
+          "link": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements",
+          "short": "Visa on arrival at Bissau airport, ~55-85 euros cash; yellow fever card"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: ECOWAS citizens enter visa-free (up to 90 days under the ECOWAS protocol). Carry a valid passport (or ECOWAS travel document), the yellow fever certificate (required) and a return ticket.",
+          "link": "https://en.wikipedia.org/wiki/Visa_policy_of_Guinea-Bissau",
+          "short": "No visa (ECOWAS), 90 days; yellow fever card"
+        }
+      },
+      "season": "Peak dry season: sunny, 28-32 C, dusty harmattan haze at times, calm seas for island boats.",
+      "route": "STL-Lisbon-Bissau on TAP, or via Casablanca on Royal Air Maroc; PHC-Lagos-Lomé-Bissau on ASKY, or via Dakar.",
+      "chartNote": "Island lodge package dominates",
+      "profile": {
+        "why": "The Bijagós archipelago is one of West Africa's wildest coasts: saltwater hippos on Orango, nesting turtles, matriarchal island villages and excellent fishing, in the best weather of the year. The catch: military rule since the 2025 coup, a Level 3 US advisory and thin flights and services.",
+        "extrasWhat": "Public ferry or chartered boat Bissau-Bubaque, inter-island boat trips, park entry for Orango/João Vieira, guides and airport transfers.",
+        "route": [
+          "Bissau, 2 nights: old Bissau Velho, Pidjiguiti port, market; buy boat tickets and cash.",
+          "Bubaque, 3 nights: ferry over; beaches at Bruce, cycling, village visits.",
+          "Orango or João Vieira island lodge, 7 nights: saltwater hippo walk, turtle beaches, fishing and boat excursions (package).",
+          "Bissau, 2 nights: back by boat; Carnival parades if the dates line up, then fly out."
+        ],
+        "sources": [
+          {
+            "label": "GOV.UK entry requirements (visa, yellow fever)",
+            "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements"
+          },
+          {
+            "label": "US State Dept advisory (visa on arrival, Level 3)",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/guinea-bissau.html"
+          },
+          {
+            "label": "Visa policy (ECOWAS exempt, e-visa suspended)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Guinea-Bissau"
+          },
+          {
+            "label": "Canada travel advice (security, airport crime)",
+            "url": "https://travel.gc.ca/destinations/guinea-bissau"
+          },
+          {
+            "label": "TAP flights to Bissau",
+            "url": "https://www.flytap.com/en_us/flights-to-bissau"
+          },
+          {
+            "label": "Elections and transition (Slovenian MFA)",
+            "url": "https://www.gov.si/drzave/gvineja-bissau/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mauritania",
+      "name": "Mauritania",
+      "region": "North Africa",
+      "more": "winter-2027.html#mauritania",
+      "color": "#9a6a00",
+      "flightUS": [
+        1200,
+        1900
+      ],
+      "flightNG": [
+        700,
+        1300
+      ],
+      "hotel": [
+        60,
+        130
+      ],
+      "daily": [
+        50,
+        90
+      ],
+      "extras": [
+        300,
+        700
+      ],
+      "package": {
+        "nights": 6,
+        "cost": [
+          1200,
+          2400
+        ],
+        "what": "6-night Adrar 4x4 tour with driver-guide, auberges and meals (estimate)"
+      },
+      "visa": [
+        115,
+        140
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 3,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "Both passports need the online e-visa pre-registration (reported 7-14 days) before boarding; no visa on arrival since January 2025.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Ramadan begins about 8 Feb 2027 (estimate): daytime cafés closed, slower services"
+        }
+      ],
+      "flags": [
+        "US advisory Level 3 (Reconsider Travel): terrorism; avoid eastern and border zones",
+        "No visa on arrival since Jan 2025: e-visa first, pay exact cash euros/USD on arrival",
+        "Desert travel only with a licensed driver-guide; police checkpoints want passport copies",
+        "Alcohol banned; conservative dress expected",
+        "Ramadan likely starts about 8 Feb 2027: plan the trip for January"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 30,
+          "need": "e-Visa required: pre-register on the ANRPTS portal before travel (no visa on arrival since 5 January 2025), print the approval, and pay the fee (about 55 euros, single entry, up to 30 days) in exact cash euros or US dollars on arrival; no change given. Passport valid 6 months; yellow fever certificate if arriving from a risk country (the US Embassy lists it as required, so carry one).",
+          "link": "https://anrpts.gov.mr/visa/requestvisa",
+          "short": "e-Visa online first, ~55 euros cash on arrival, 30 days"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "e-Visa required: apply on the ANRPTS portal before boarding (Nigeria is not visa-exempt), print the approval and pay about 55 euros in exact cash on arrival at Nouakchott. Stay up to 30 days. Yellow fever certificate required (arriving from Nigeria, a risk country); passport valid 6 months; hotel booking and return ticket.",
+          "link": "https://anrpts.gov.mr/visa/requestvisa",
+          "short": "e-Visa online first, ~55 euros cash on arrival; yellow fever card"
+        }
+      },
+      "season": "Best desert season: warm sunny days 25-30 C, cold Sahara nights near 10 C, little rain.",
+      "route": "STL-Paris-Nouakchott (Air France) or via Casablanca (Royal Air Maroc) or Istanbul; PHC-Lagos-Casablanca or Dakar-Nouakchott.",
+      "chartNote": "Desert 4x4 tour is the big cost",
+      "profile": {
+        "why": "Sahara dunes, the ancient caravan towns of Chinguetti and Ouadane, oases like Terjit and the bird-filled Banc d'Arguin, at the only time of year it is pleasant. The catch: Level 3 US advisory, e-visas for both with cash fees, and Ramadan arriving in February.",
+        "extrasWhat": "Banc d'Arguin park fee and boat (lanche) trip, Nouakchott-Nouadhibou road transfer or domestic flight, guides and a night on the iron-ore train if wanted.",
+        "route": [
+          "Nouakchott, 2 nights: fish market at sunset, Grand Mosque, recover from flights and change cash.",
+          "Adrar by 4x4, 6 nights: Atar, Terjit oasis, Chinguetti libraries, Ouadane ruins, dune camp (package).",
+          "Banc d'Arguin National Park, 3 nights: Iwik camp, sailing lanche to see flamingos and pelicans.",
+          "Nouadhibou, 2 nights: Cap Blanc, ship graveyard, iron-ore train viewpoint.",
+          "Nouakchott, 1 night: last market visit and fly out."
+        ],
+        "sources": [
+          {
+            "label": "ANRPTS e-visa portal (official)",
+            "url": "https://anrpts.gov.mr/visa/requestvisa"
+          },
+          {
+            "label": "GOV.UK entry requirements (no visa on arrival, cash fee)",
+            "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+          },
+          {
+            "label": "US Trade.gov business travel (e-visa for US citizens)",
+            "url": "https://www.trade.gov/country-commercial-guides/mauritania-business-travel"
+          },
+          {
+            "label": "US State Dept advisory (Level 3)",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/mauritania.html"
+          },
+          {
+            "label": "Visa policy (e-visa from January 2025)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Mauritania"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cameroonkribi",
+      "name": "Cameroon (Kribi)",
+      "region": "Central Africa",
+      "more": "winter-2027.html#cameroonkribi",
+      "color": "#2e7d32",
+      "flightUS": [
+        1300,
+        2000
+      ],
+      "flightNG": [
+        400,
+        900
+      ],
+      "hotel": [
+        60,
+        120
+      ],
+      "daily": [
+        50,
+        90
+      ],
+      "extras": [
+        250,
+        600
+      ],
+      "package": null,
+      "visa": [
+        160,
+        260
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 3,
+        "travel": 3,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "The US e-visa (evisacam.cm) should be filed at least 10 days ahead and the portal has technical problems, so start a month out.",
+      "events": [
+        {
+          "from": "2027-02-11",
+          "to": "2027-02-11",
+          "kind": "good",
+          "text": "National Youth Day, parades in every town"
+        }
+      ],
+      "flags": [
+        "Avoid the Northwest, Southwest (incl. Limbe/Buea) and Far North regions: armed conflict",
+        "US e-visa only works at Douala/Yaoundé airports, not at land or sea borders",
+        "Nigerian visa-free entry is fairly new: carry a printout, some officers may not know it",
+        "Yellow fever certificate required for everyone",
+        "Douala-Kribi is about 3 hours by road; avoid driving after dark"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 30,
+          "need": "e-Visa required (no visa-free entry, no visa on arrival without approval): apply on evisacam.cm at least 10 days before travel, upload passport, hotel booking and return ticket, pay online (reported about 150-170 USD for a short-stay tourist visa; check the portal), then print the approval; the visa is finalised at Douala or Yaoundé airport. Valid only for air arrival. Yellow fever certificate required; passport valid 6 months.",
+          "link": "https://www.evisacam.cm/",
+          "short": "e-Visa online (evisacam.cm), ~150-170 USD, airports only"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa for Nigerian ordinary passport holders for up to 90 days (Cameroon lists Nigeria among its visa-exempt countries). Carry a passport valid 6 months, yellow fever certificate (required) and return ticket; print the exemption notice in case an officer queries it.",
+          "link": "https://www.legit.ng/world/africa/1719874-cameroon-lists-african-countries-citizens-visit-visa/",
+          "short": "No visa, 90 days (ordinary passport); yellow fever card"
+        }
+      },
+      "season": "Coastal dry season: hot and humid, 28-32 C, mostly sunny with the odd storm; best beach months.",
+      "route": "STL-Paris-Douala (Air France) or Brussels/Istanbul/Addis; PHC-Lagos-Douala via Lomé (ASKY) or Addis, or a short regional hop.",
+      "chartNote": "Cheap for NG; US e-visa cost",
+      "profile": {
+        "why": "Kribi has long palm beaches, the Lobé waterfalls dropping straight into the sea, fresh seafood and turtle beaches at Ebodjé, and it is close for the Nigerian traveller with no visa. The catch: the US passport pays a stiff e-visa and both must avoid the conflict regions.",
+        "extrasWhat": "Douala-Kribi road transfers, pirogue trip up the Lobé, Ebodjé turtle eco-tourism stay and guides, a Yaoundé bus or car day.",
+        "route": [
+          "Douala, 2 nights: arrive, Bonanjo district, Marché des Fleurs, rest after flights.",
+          "Kribi, 6 nights: beaches, Lobé falls, pirogue to a Bagyeli village, grilled fish at the port.",
+          "Ebodjé and Campo, 2 nights: community turtle project, forest walk near Campo Ma'an.",
+          "Kribi or Grand Batanga, 2 nights: quiet beach days.",
+          "Douala, 2 nights: back by road, markets and fly out."
+        ],
+        "sources": [
+          {
+            "label": "Cameroon e-visa portal (official)",
+            "url": "https://www.evisacam.cm/"
+          },
+          {
+            "label": "GOV.UK entry requirements (e-visa, airports only, yellow fever)",
+            "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+          },
+          {
+            "label": "Visa policy (Nigeria exempt 90 days, fees)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Cameroon"
+          },
+          {
+            "label": "Cameroon lists visa-free African countries (2026)",
+            "url": "https://www.legit.ng/world/africa/1719874-cameroon-lists-african-countries-citizens-visit-visa/"
+          },
+          {
+            "label": "US State Dept advisory",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/cameroon.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gabon",
+      "name": "Gabon",
+      "region": "Central Africa",
+      "more": "winter-2027.html#gabon",
+      "color": "#00695c",
+      "flightUS": [
+        1500,
+        2400
+      ],
+      "flightNG": [
+        600,
+        1100
+      ],
+      "hotel": [
+        120,
+        220
+      ],
+      "daily": [
+        80,
+        140
+      ],
+      "extras": [
+        300,
+        800
+      ],
+      "package": {
+        "nights": 5,
+        "cost": [
+          3500,
+          6500
+        ],
+        "what": "5-night Loango National Park package: lodge, full board, game walks and boat trips, park fees, transfers (estimate)"
+      },
+      "visa": [
+        95,
+        300
+      ],
+      "scores": {
+        "weather": 3,
+        "visa": 1,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 60,
+      "leadWhy": "Gabon suspended visas for US citizens from 1 January 2026; the US traveller must confirm with the embassy two months out before anything is booked.",
+      "events": [],
+      "flags": [
+        "BLOCKER: Gabon suspended visa issuance to US citizens from 1 Jan 2026 (reciprocity)",
+        "No sign the suspension was lifted as of Nov 2026: confirm with the Gabon embassy",
+        "e-visa is only valid for arrival at Libreville airport",
+        "Libreville is one of Africa's most expensive cities",
+        "Yellow fever certificate required for entry"
+      ],
+      "entry": {
+        "us": {
+          "kind": "consulate",
+          "days": 60,
+          "need": "Visa required, but Gabon suspended visa issuance to US citizens from 1 January 2026 in reciprocity for US restrictions on Gabonese travellers; the State Department says to check with the nearest Gabon embassy. Normally the e-visa (70 euros + 15 euro fee, 1-3 months) would apply. Do not book until the embassy confirms a visa can be issued. Yellow fever certificate required.",
+          "link": "https://evisa.dgdi.ga/",
+          "short": "Visas suspended for US citizens since 1 Jan 2026; ask embassy"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 21,
+          "need": "e-Visa required (Nigeria is not on Gabon's 2026 exempt list): apply on the DGDI portal with passport, hotel booking and return ticket; single entry 1-3 months, 70 euros (45,000 XAF) plus 15 euro processing, issued in about 72 hours. Valid only for arrival at Léon Mba airport, Libreville; a sticker may be issued on arrival. Yellow fever certificate required; passport valid 6 months.",
+          "link": "https://evisa.dgdi.ga/",
+          "short": "e-Visa, ~85 euros, 72 hours; arrive Libreville airport only"
+        }
+      },
+      "season": "Short dry spell December-January, then rains build in February; hot and humid, 27-31 C.",
+      "route": "STL-Paris-Libreville (Air France) or via Addis/Istanbul; PHC-Lagos-Libreville via Afrijet, ASKY (Lomé) or Ethiopian.",
+      "chartNote": "US visas suspended",
+      "profile": {
+        "why": "Gabon has some of Africa's best rainforest wildlife: forest elephants and hippos on Loango's beaches, gorillas and mandrills in Lopé, and empty coast near Libreville. The catch is decisive for now: Gabon stopped issuing visas to US citizens in January 2026, and it is costly.",
+        "extrasWhat": "Transgabonais train to Lopé, Lopé park fees and guides, Pointe-Denis ferry and beach stay, Libreville taxis and airport transfers.",
+        "route": [
+          "Libreville, 3 nights: Akanda mangroves, Mont-Bouët market, Arboretum de Raponda Walker.",
+          "Loango National Park, 5 nights: lodge package with forest elephants, hippos, lagoon boat trips (package).",
+          "Lopé National Park, 3 nights: Transgabonais train, savanna and forest walks, mandrill tracking.",
+          "Pointe-Denis, 2 nights: ferry across the estuary, beach and Pongara turtle beaches.",
+          "Libreville, 1 night: fly out."
+        ],
+        "sources": [
+          {
+            "label": "Gabon DGDI e-visa portal (official)",
+            "url": "https://evisa.dgdi.ga/"
+          },
+          {
+            "label": "GOV.UK entry requirements (visa, yellow fever)",
+            "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+          },
+          {
+            "label": "US State Dept Gabon advisory (US visa suspension)",
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/gabon.html"
+          },
+          {
+            "label": "Visa policy (fees, US suspension 1 Jan 2026)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Gabon"
+          },
+          {
+            "label": "Gabonreview: Gabon's reciprocity response (Dec 2025)",
+            "url": "https://www.gabonreview.com/visas-americains-libreville-refuse-la-mise-a-lindex-et-riposte-par-la-reciprocite/"
+          },
+          {
+            "label": "Gabon 2026 visa-free list (Nigeria not exempt)",
+            "url": "https://www.legit.ng/people/1719375-gabon-releases-updated-visa-free-list-names-african-countries-exempted-entry-visas/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "equatorialguinea",
+      "name": "Equatorial Guinea",
+      "region": "Central Africa",
+      "more": "winter-2027.html#equatorialguinea",
+      "color": "#1565c0",
+      "flightUS": [
+        1500,
+        2400
+      ],
+      "flightNG": [
+        800,
+        1400
+      ],
+      "hotel": [
+        120,
+        220
+      ],
+      "daily": [
+        80,
+        140
+      ],
+      "extras": [
+        500,
+        1100
+      ],
+      "package": null,
+      "visa": [
+        150,
+        300
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 2,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 45,
+      "leadWhy": "Both need an e-visa (72 hours on paper), but the US State Dept/OSAC advise starting with the embassy well ahead and tourism permits for Bioko take time.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "good",
+          "text": "Sea turtle nesting season on Bioko's southern beaches around Ureca (Nov-Feb)"
+        }
+      ],
+      "flags": [
+        "US visa-free entry ended: US citizens need an e-visa approved before arrival",
+        "Travel outside Malabo/Bata may need a tourism permit; frequent police checkpoints",
+        "Photography of public buildings banned; carry passport copies at all times",
+        "Malabo is very expensive and tourist services are thin",
+        "Yellow fever certificate required for entry"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 45,
+          "need": "e-Visa required: the State Department (Oct 2025) says US citizens must complete the e-visa application, get approval before arrival and carry a printed approval; visa-free entry is suspended. Apply on the government's authorised e-visa portal (VFS); fee reported about 75 USD, processing about 72 hours, short-term visa valid 90 days; the visa is stamped on arrival. Yellow fever certificate required; passport valid 6 months.",
+          "link": "https://equatorialguinea-evisa.com/",
+          "short": "e-Visa before arrival (~75 USD, 72 hours); print approval"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "e-Visa required (Nigeria is not visa-exempt; no visa on arrival): apply on the authorised e-visa portal with passport, hotel booking and return ticket; fee reported about 75 USD, about 72 hours, short-term visa valid 90 days, stamped on arrival from the printed letter. Yellow fever certificate required; passport valid 6 months.",
+          "link": "https://equatorialguinea-evisa.com/",
+          "short": "e-Visa before arrival (~75 USD, 72 hours); yellow fever card"
+        }
+      },
+      "season": "Dry season on Bioko: hot and humid around 30 C, fewer storms; good for turtle beaches and Pico Basilé.",
+      "route": "STL-Madrid-Malabo (Iberia) or via Paris/Istanbul/Addis; PHC-Lagos-Malabo on Ethiopian, ASKY or Air Peace with a stop.",
+      "chartNote": "Pricey city; turtle season",
+      "profile": {
+        "why": "Bioko island has volcanic peaks, primate-rich rainforest and black-sand turtle beaches at their nesting peak in January-February, plus the mainland's Monte Alén forest. The catch: e-visas for both, one of Africa's most expensive capitals and a lot of police control.",
+        "extrasWhat": "Return Malabo-Bata flights for two, 4x4 with driver to Ureca and Moca, turtle-watch guides, Monte Alén park entry and tourism permits.",
+        "route": [
+          "Malabo, 4 nights: Spanish colonial centre, cathedral, Pico Basilé viewpoint drive, Arena Blanca beach.",
+          "South Bioko (Ureca and Moca), 3 nights: turtle nesting beaches at night, Moca crater lakes and waterfalls.",
+          "Bata, 3 nights: fly to the mainland, seafront promenade, beaches south of the city.",
+          "Monte Alén National Park, 3 nights: rainforest trails, river camp, primates.",
+          "Malabo, 1 night: fly back and depart."
+        ],
+        "sources": [
+          {
+            "label": "Equatorial Guinea e-visa portal (authorised by government)",
+            "url": "https://equatorialguinea-evisa.com/"
+          },
+          {
+            "label": "GOV.UK entry requirements (visa, 72h, yellow fever)",
+            "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements"
+          },
+          {
+            "label": "US State Dept country page (e-visa for US citizens)",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/EquatorialGuinea.html"
+          },
+          {
+            "label": "Visa policy summary",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Equatorial_Guinea"
+          },
+          {
+            "label": "Lagos-Malabo fares (Skyscanner)",
+            "url": "https://www.skyscanner.com/routes/los/ssg/lagos-to-malabo.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia (Victoria Falls)",
+      "region": "Southern Africa",
+      "more": "winter-2027.html#zambia",
+      "color": "#1f7a3a",
+      "flightUS": [
+        1500,
+        2600
+      ],
+      "flightNG": [
+        900,
+        1500
+      ],
+      "hotel": [
+        80,
+        190
+      ],
+      "daily": [
+        80,
+        130
+      ],
+      "extras": [
+        700,
+        1600
+      ],
+      "package": null,
+      "visa": [
+        50,
+        130
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 4,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 30,
+      "leadWhy": "The Nigerian e-visa takes about 3-7 working days but can slip at peak times, and the yellow fever card must be in hand first.",
+      "events": [],
+      "flags": [
+        "Rainy season: hot, humid, afternoon storms; some bush roads impassable",
+        "Many South Luangwa and Lower Zambezi camps close Nov-Mar; check before booking",
+        "Visa fees doubled 1 Jan 2026 (single entry now US$50)",
+        "Nigerian passport cannot use the KAZA UniVisa; Zimbabwe side needs its own e-visa",
+        "Malaria zone; recurring cholera outbreaks in the rains"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "US citizens are visa-exempt for tourism, normally 30 days per entry (extendable up to 90). Bring a return ticket. A yellow fever certificate is only asked for if arriving from, or transiting more than 12 hours through, a yellow fever country (for example via Addis Ababa or Nairobi). Crossing to Victoria Falls town needs a Zimbabwe visa (on arrival, or the US$50 KAZA UniVisa).",
+          "link": "https://www.zambiaimmigration.gov.zm",
+          "short": "No visa, 30 days; KAZA UniVisa US$50 if visiting the Zimbabwe side"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Nigerians need a visa issued before travel through Zambia's online e-visa system (not on the visa-free or visa-on-arrival lists). Single entry costs US$50 from 1 January 2026 (Statutory Instrument 99 of 2025; was US$25), valid 90 days from issue. Upload passport bio page, photo, a cover letter to the Director General of Immigration, return ticket and hotel booking; processing is typically 3-7 working days. A yellow fever certificate is required because Nigeria is a yellow fever country. Nigerians are not eligible for the KAZA UniVisa.",
+          "link": "https://www.zambiaimmigration.gov.zm",
+          "short": "e-Visa before travel, US$50 single entry; yellow fever card"
+        }
+      },
+      "season": "Rainy season: hot (28-32C), humid, heavy afternoon storms; very green, falls rising toward peak flow from Feb.",
+      "route": "STL via a US hub to Johannesburg (Delta/United/SAA) then Airlink to Livingstone; PHC-Lagos, then Ethiopian via Addis to Lusaka or Airlink via Johannesburg.",
+      "chartNote": "Falls rising, green season",
+      "profile": {
+        "why": "Victoria Falls from the Zambian side, Zambezi activities and an easy Chobe day trip, with the US passport visa-free and a simple e-visa for the Nigerian. The catch is the rainy season: many of the best bush camps close and game viewing is harder.",
+        "extrasWhat": "Mosi-oa-Tunya / falls park fees, a Chobe day safari, a Zambezi sunset cruise, Lusaka-Mfuwe return flights for two and park fees in South Luangwa, and transfers.",
+        "route": [
+          "Livingstone, 5 nights: Victoria Falls (Zambian side), Zambezi sunset cruise, Chobe day trip into Botswana.",
+          "Lusaka, 1 night: connect to Mfuwe; markets and Lilayi.",
+          "South Luangwa (Mfuwe), 4 nights: green-season game drives at a camp that stays open year-round.",
+          "Lake Kariba (Siavonga), 3 nights: lake views, boat trips, rest.",
+          "Lusaka, 1 night: before flying home."
+        ],
+        "sources": [
+          {
+            "label": "Zambia Department of Immigration (official)",
+            "url": "https://www.zambiaimmigration.gov.zm"
+          },
+          {
+            "label": "Zambia Tourism: new visa fees from 1 Jan 2026",
+            "url": "https://www.zambiatourism.com/?p=28687"
+          },
+          {
+            "label": "Legit.ng 2026: Zambia's visa-free African list (Nigeria not on it)",
+            "url": "https://www.legit.ng/world/africa/1719448-list-african-countries-citizens-dont-visa-visit-zambia/"
+          },
+          {
+            "label": "Zambia e-visa steps for Nigerians (agency guide)",
+            "url": "https://www.flydestinations.com.ng/visa-requirement/zambia-evisa-requirements-for-nigerians/"
+          },
+          {
+            "label": "Expedia: STL to Victoria Falls fares",
+            "url": "https://www.expedia.com/lp/flights/stl/vfa/st-louis-to-victoria-falls"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "region": "Southern Africa",
+      "more": "winter-2027.html#zimbabwe",
+      "color": "#8a6d1f",
+      "flightUS": [
+        1600,
+        2800
+      ],
+      "flightNG": [
+        950,
+        1600
+      ],
+      "hotel": [
+        90,
+        210
+      ],
+      "daily": [
+        90,
+        140
+      ],
+      "extras": [
+        800,
+        1700
+      ],
+      "package": null,
+      "visa": [
+        60,
+        130
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 4,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 30,
+      "leadWhy": "Zimbabwe's e-visa for the Nigerian (Category C) averages seven working days and must be approved before boarding.",
+      "events": [],
+      "flags": [
+        "Rainy season: storms, some Hwange/Mana Pools roads and camps closed",
+        "Nigerian passport is Category C: e-visa must be approved before travel",
+        "Carry clean small US dollar notes; cash is king",
+        "Malaria zone; cholera outbreaks recur in the rains",
+        "Visa fee per nationality is shown only in the approval; amounts unconfirmed"
+      ],
+      "entry": {
+        "us": {
+          "kind": "arrival",
+          "days": 0,
+          "need": "US citizens are Category B: visa on arrival (single entry about US$30, or the KAZA UniVisa US$50 covering Zimbabwe and Zambia plus day trips to Botswana), paid in US dollar cash or card. An e-visa can be applied for in advance at evisa.gov.zw. Passport valid 6 months with 2+ blank pages; yellow fever certificate only if arriving from a yellow fever country.",
+          "link": "https://www.evisa.gov.zw",
+          "short": "Visa on arrival about US$30, or KAZA UniVisa US$50"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Nigerians are Category C: a visa must be obtained before travel, through the e-visa portal (or a Zimbabwe embassy). Processing averages seven working days; single entry is valid 3 months from issue, and the fee (secondary sources say US$30-55) is stated in the approval letter. Not eligible for KAZA UniVisa. Yellow fever certificate required (arriving from Nigeria). Show return ticket and accommodation.",
+          "link": "https://www.evisa.gov.zw",
+          "short": "e-Visa before travel (Category C), fee about US$30-55; yellow fever card"
+        }
+      },
+      "season": "Rainy season: hot and humid with afternoon thunderstorms; lush, falls building, wildlife dispersed.",
+      "route": "STL via a US hub and Johannesburg on Airlink/SAA to Victoria Falls; PHC-Lagos then Ethiopian via Addis to Harare/Victoria Falls, or via Johannesburg.",
+      "chartNote": "Falls + Hwange, wet season",
+      "profile": {
+        "why": "Victoria Falls from the classic Zimbabwean side, Hwange's elephants, Matobo's rhino and rock art and the Great Zimbabwe ruins make a varied two weeks. The catch is the wet season and that the Nigerian visa must be approved in advance.",
+        "extrasWhat": "Victoria Falls park fee (about US$50 each), Hwange park fees and game drives, Matobo rhino walk, Great Zimbabwe entry, road transfers or a Bulawayo-Harare hop.",
+        "route": [
+          "Victoria Falls, 4 nights: falls rainforest walk, Zambezi cruise, gorge activities.",
+          "Hwange National Park, 3 nights: game drives in green season.",
+          "Bulawayo and Matobo Hills, 3 nights: rhino tracking, San rock art, Rhodes' grave.",
+          "Masvingo / Great Zimbabwe, 2 nights: the stone city ruins, Lake Mutirikwi.",
+          "Harare, 2 nights: Mbare market, National Gallery, fly out."
+        ],
+        "sources": [
+          {
+            "label": "Zimbabwe e-visa portal (official)",
+            "url": "https://www.evisa.gov.zw"
+          },
+          {
+            "label": "Zimbabwe e-visa FAQ: categories A/B/C, processing",
+            "url": "https://www.evisa.gov.zw/faq.html"
+          },
+          {
+            "label": "ATTA: Zimbabwe e-visa update, Apr 2025",
+            "url": "https://atta.travel/resource/zimbabwe-e-visa-regulations-update.html"
+          },
+          {
+            "label": "Expedia: STL to Victoria Falls fares",
+            "url": "https://www.expedia.com/lp/flights/stl/vfa/st-louis-to-victoria-falls"
+          }
+        ]
+      }
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "region": "Southern Africa",
+      "more": "winter-2027.html#botswana",
+      "color": "#5b4a9e",
+      "flightUS": [
+        1700,
+        2900
+      ],
+      "flightNG": [
+        900,
+        1600
+      ],
+      "hotel": [
+        100,
+        220
+      ],
+      "daily": [
+        80,
+        140
+      ],
+      "extras": [
+        600,
+        1400
+      ],
+      "package": {
+        "nights": 5,
+        "cost": [
+          3500,
+          9000
+        ],
+        "what": "5-night Okavango Delta/Chobe safari at green-season rates: lodging, meals, activities, park fees (estimate)"
+      },
+      "visa": [
+        20,
+        45
+      ],
+      "scores": {
+        "weather": 3,
+        "visa": 4,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "The Nigerian e-visa must be approved before travel and the portal was suspended for weeks in 2025, so allow a buffer.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "good",
+          "text": "Zebra migration to Makgadikgadi / Nxai Pan (seasonal, estimate)"
+        }
+      ],
+      "flags": [
+        "Safari costs dominate; green-season lodge rates are lower but still high",
+        "Afternoon storms; some sand roads flood; Delta water is low this season",
+        "e-visa portal went down for about a month in 2025; apply early",
+        "Malaria in the north (Okavango, Chobe)"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "US citizens are visa-exempt for tourism, up to 90 days in a 12-month period. Passport valid 6 months with blank pages; return ticket. Yellow fever certificate only if arriving from a yellow fever country.",
+          "link": "https://evisa.gov.bw",
+          "short": "No visa, up to 90 days"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Nigerians need a visa before travel, applied for on Botswana's e-visa portal. Single-entry visitor visa BWP 300 (about US$22) for up to 3 months, multiple entry BWP 500 (government figures; confirm on the portal). Supply passport, photo, return ticket, accommodation and proof of funds. Yellow fever certificate required (arriving from Nigeria).",
+          "link": "https://evisa.gov.bw",
+          "short": "e-Visa before travel, about BWP 300 (US$22); yellow fever card"
+        }
+      },
+      "season": "Green season: hot (30C+), short heavy afternoon storms, lush landscapes, baby animals and superb birding; game more dispersed.",
+      "route": "STL via a US hub to Johannesburg, then Airlink to Maun or Kasane; PHC-Lagos, then via Johannesburg (SAA/Airlink) to Maun or Kasane.",
+      "chartNote": "Safari, green-season rates",
+      "profile": {
+        "why": "Botswana is Africa's best-managed wilderness: the Okavango Delta, Chobe's elephants and the Makgadikgadi zebra migration in exactly this season. The catch is cost, as safari lodges dominate the budget, and the weather is stormy.",
+        "extrasWhat": "Kasane-Maun flight or transfers, Chobe river cruise and drive, Makgadikgadi/Nxai Pan park fees and guided drives, scenic Delta flight.",
+        "route": [
+          "Kasane, 3 nights: Chobe river cruise and game drives, elephants.",
+          "Okavango Delta, 5 nights: lodge or mobile safari, mokoro and walks (package).",
+          "Makgadikgadi / Nxai Pan, 3 nights: zebra migration, salt pans, meerkats.",
+          "Maun, 3 nights: scenic Delta flight, rest, fly out."
+        ],
+        "sources": [
+          {
+            "label": "Botswana e-visa portal (official)",
+            "url": "https://evisa.gov.bw"
+          },
+          {
+            "label": "Lonely Planet: Botswana visa rules and fees",
+            "url": "https://www.lonelyplanet.com/articles/visa-requirements-for-botswana"
+          },
+          {
+            "label": "VisasNews: Botswana e-visa restored, BWP 300 fee",
+            "url": "https://visasnews.com/en/botswana-electronic-visa-application-system-restored/"
+          },
+          {
+            "label": "Legit.ng 2026: Botswana visa-free list (Nigeria not on it)",
+            "url": "https://www.legit.ng/people/1719553-botswana-announces-full-list-african-countries-enter-a-visa/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "namibia",
+      "name": "Namibia",
+      "region": "Southern Africa",
+      "more": "winter-2027.html#namibia",
+      "color": "#b0452f",
+      "flightUS": [
+        1500,
+        2600
+      ],
+      "flightNG": [
+        900,
+        1600
+      ],
+      "hotel": [
+        90,
+        200
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        1800,
+        3500
+      ],
+      "package": null,
+      "visa": [
+        150,
+        220
+      ],
+      "scores": {
+        "weather": 3,
+        "visa": 2,
+        "travel": 2,
+        "variety": 5
+      },
+      "leadDays": 45,
+      "leadWhy": "The Nigerian visa goes through the Namibian High Commission in Abuja (2-4 weeks reported) and needs funds and bookings first.",
+      "events": [],
+      "flags": [
+        "US citizens need a visa since 1 Apr 2025 (N$1,600, about US$90)",
+        "Nigeria is not on the visa-on-arrival list: apply at the High Commission in Abuja",
+        "Long gravel drives; a 4x4 rental is the main extra cost",
+        "Hot desert days; storms in Etosha and the north; malaria in the far north"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 14,
+          "need": "Since 1 April 2025 US citizens need a visa: a visa on arrival at Hosea Kutako/Walvis Bay airports and main borders, or apply in advance online for the visa on arrival (recommended to avoid queues). Fee N$1,600 (about US$90) per adult, stay up to 90 days. Passport valid 6 months with blank pages; return ticket; yellow fever certificate only if arriving from a yellow fever country.",
+          "link": "https://eservices.mhaiss.gov.na",
+          "short": "Visa needed since 2025: online or on arrival, N$1,600 (about US$90)"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 45,
+          "need": "Nigeria is not on Namibia's visa-on-arrival list (2025/26), so a visa must be issued before travel; the safe route is the Namibian High Commission in Abuja (online e-visa eligibility for Nigerians is unconfirmed). Reported fee about N$1,200 (about US$70) single entry, processing 2-4 weeks. Needs passport valid 6 months, photos, itinerary, return ticket, hotel bookings, bank statements and a cover letter; yellow fever certificate required.",
+          "link": "https://eservices.mhaiss.gov.na",
+          "short": "Embassy visa via Abuja High Commission, about N$1,200; yellow fever card",
+          "pack": "namibiahc"
+        }
+      },
+      "season": "Summer: hot desert days (30-38C inland), cool foggy coast, short storms in the north; Etosha green and quieter.",
+      "route": "STL via a US hub to Johannesburg (or Frankfurt on Discover/Condor) to Windhoek; PHC-Lagos then via Johannesburg (Airlink/SAA) or Addis (Ethiopian) to Windhoek.",
+      "chartNote": "Desert road trip, 4x4",
+      "profile": {
+        "why": "A spectacular self-drive: Sossusvlei's dunes, Swakopmund's coast, Damaraland and Etosha, with good roads and lodges. The catch is that both passports now need a visa and the Nigerian one goes through the Abuja High Commission.",
+        "extrasWhat": "14-day 4x4 rental with insurance, fuel, Etosha and Sossusvlei park fees, a Swakopmund activity (sandwich harbour, kayak).",
+        "route": [
+          "Windhoek, 2 nights: collect the 4x4, city and Christuskirche.",
+          "Sossusvlei / Sesriem, 3 nights: dunes at sunrise, Deadvlei, Sesriem canyon.",
+          "Swakopmund, 3 nights: Sandwich Harbour, Walvis Bay lagoon, kayaking with seals.",
+          "Damaraland, 2 nights: Twyfelfontein rock art, desert elephants.",
+          "Etosha National Park, 3 nights: waterholes and game drives.",
+          "Windhoek, 1 night: return the car and fly out."
+        ],
+        "sources": [
+          {
+            "label": "Namibia MHAISS e-services (official)",
+            "url": "https://eservices.mhaiss.gov.na"
+          },
+          {
+            "label": "CIBT 2025: Namibia online visa, fees N$1,600 / N$1,200",
+            "url": "https://cibtvisas.com/blog/nambia-new-online-visa-application"
+          },
+          {
+            "label": "Legit.ng 2026: Nigeria missing from visa-on-arrival list",
+            "url": "https://www.legit.ng/people/1718248-namibia-releases-list-121-countries-territories-eligible-visa-arrival-nigeria-missing/"
+          },
+          {
+            "label": "Fragomen: Namibia online visa on arrival launched",
+            "url": "https://www.fragomen.com/insights/namibia-new-online-visa-on-arrival-launched.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mozambique",
+      "name": "Mozambique",
+      "region": "Southern Africa",
+      "more": "winter-2027.html#mozambique",
+      "color": "#0f7f7a",
+      "flightUS": [
+        1400,
+        2400
+      ],
+      "flightNG": [
+        900,
+        1500
+      ],
+      "hotel": [
+        70,
+        160
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        700,
+        1500
+      ],
+      "package": null,
+      "visa": [
+        100,
+        250
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 2,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 45,
+      "leadWhy": "Nigerians cannot use Mozambique's e-visa portal and must apply at an embassy, which can take weeks.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Cyclone season peaks Jan-Mar along the coast"
+        },
+        {
+          "from": "2027-02-02",
+          "to": "2027-02-02",
+          "kind": "good",
+          "text": "Gwaza Muthini ceremony, Marracuene near Maputo (estimate)"
+        }
+      ],
+      "flags": [
+        "Cyclone season: storms can close the coast and cancel flights",
+        "Nigerians cannot use the e-visa portal; embassy visa needed",
+        "Avoid Cabo Delgado (insurgency) in the far north",
+        "Malaria everywhere; hot and humid"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 7,
+          "need": "US citizens are visa-exempt for tourism or business, 30 days. Visa-exempt travellers must register online (ETA / pre-travel registration) on evisa.gov.mz at least 48 hours before travel; the fee reported is MZN 650 (about US$10), and the 2025 rule was briefly suspended, so check the current status. Yellow fever certificate only if arriving from a yellow fever country.",
+          "link": "https://evisa.gov.mz",
+          "short": "No visa, 30 days; online pre-travel registration about US$10"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 45,
+          "need": "Nigeria is not visa-exempt, and the official evisa.gov.mz portal says Nigerian travellers cannot apply there and must request a visa at the nearest Mozambican embassy. Fee and processing are unconfirmed (third-party sites conflict; budget up to about US$150 and several weeks). Expect passport valid 6 months, return ticket, hotel bookings, bank statement and a yellow fever certificate. Tourist stay normally up to 30 days.",
+          "link": "https://evisa.gov.mz",
+          "short": "Embassy visa only (not eligible for e-visa); yellow fever card",
+          "pack": "mozembassy"
+        }
+      },
+      "season": "Hot, humid wet season (30C+) with heavy rain and cyclone risk; warm sea, whale sharks and mantas at Tofo.",
+      "route": "STL via a US hub and Johannesburg (or Doha/Istanbul) to Maputo; PHC-Lagos then via Johannesburg (SAA/Airlink) or Addis (Ethiopian) to Maputo.",
+      "chartNote": "Beaches, cyclone season",
+      "profile": {
+        "why": "Indian Ocean beaches, whale sharks at Tofo and the Bazaruto islands at good value. The catches are cyclone season and that the Nigerian passport needs an embassy visa.",
+        "extrasWhat": "Maputo-Vilanculos flights or the long road transfer, Tofo ocean safari, Bazaruto dhow trip and park fee, Inhambane transfers.",
+        "route": [
+          "Maputo, 3 nights: Baixa, FEIMA market, seafood, Inhaca day trip.",
+          "Tofo, 4 nights: whale-shark ocean safari, diving with mantas.",
+          "Vilanculos / Bazaruto, 5 nights: dhow trip to the islands, snorkelling.",
+          "Maputo, 2 nights: Catembe, fly out."
+        ],
+        "sources": [
+          {
+            "label": "Mozambique National Immigration Service e-visa / ETA (official)",
+            "url": "https://evisa.gov.mz"
+          },
+          {
+            "label": "Mozambique High Commission London: visa section",
+            "url": "https://www.mozambiquehighcommission.org.uk/visa-section.html"
+          },
+          {
+            "label": "Fragomen: pre-travel registration suspension (2025)",
+            "url": "https://www.fragomen.com/insights/mozambique-pre-travel-authorization-for-visa-exempt-travelers-temporarily-suspended.html"
+          },
+          {
+            "label": "Legit.ng 2026: Nigeria not visa-exempt for Mozambique",
+            "url": "https://www.legit.ng/world/africa/1719618-mozambique-lists-19-african-countries-citizens-enter-territory-visa-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "region": "Central Africa",
+      "more": "winter-2027.html#angola",
+      "color": "#9e1b32",
+      "flightUS": [
+        1400,
+        2400
+      ],
+      "flightNG": [
+        700,
+        1150
+      ],
+      "hotel": [
+        110,
+        240
+      ],
+      "daily": [
+        90,
+        150
+      ],
+      "extras": [
+        800,
+        1800
+      ],
+      "package": null,
+      "visa": [
+        100,
+        160
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 4,
+        "travel": 3,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "Both need a yellow fever vaccine at least 10 days before arrival, and the Nigerian e-visa needs bookings and proof of funds.",
+      "events": [
+        {
+          "from": "2027-02-07",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Luanda Carnival parades on the Marginal (Carnival Tuesday 9 Feb)"
+        }
+      ],
+      "flags": [
+        "Yellow fever certificate required for EVERY traveller, including the US citizen",
+        "Rainy season in Luanda and the south; hot and humid",
+        "Luanda is expensive; few mid-range hotels",
+        "New e-visa portal (evisa.ao) since 2026; payment not widely tested"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "US citizens are visa-exempt for tourism: up to 30 days per entry and 90 days per calendar year. A yellow fever vaccination certificate is required of all travellers. Passport valid 6 months with blank pages; carry a return ticket and accommodation details.",
+          "link": "https://evisa.ao",
+          "short": "No visa, 30 days; yellow fever certificate required"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 21,
+          "need": "Nigerians are not visa-exempt and need a tourist visa approved online at evisa.ao (moved from smevisa.gov.ao in 2026), processed in about 72 hours. Fee about US$120 (secondary sources; confirm on the portal). Upload passport bio page (valid 6 months), yellow fever certificate, return flight and accommodation bookings, and proof of funds.",
+          "link": "https://evisa.ao",
+          "short": "e-Visa before travel, about US$120; yellow fever card"
+        }
+      },
+      "season": "Rainy season: hot (28-32C) and humid in Luanda with heavy downpours; cooler in the Lubango highlands.",
+      "route": "STL via a US hub to Lisbon (TAP/TAAG), Doha or Addis, then Luanda; PHC-Lagos then TAAG nonstop Lagos-Luanda (about 3.5 h).",
+      "chartNote": "Carnival + falls, pricey city",
+      "profile": {
+        "why": "Little-visited Angola has Kalandula Falls, Serra da Leba's hairpins and Luanda Carnival in February, with the US passport visa-free and a short direct flight from Lagos. The catches are Luanda's prices and the rainy season.",
+        "extrasWhat": "Luanda-Lubango and Benguela flights or a driver, Kalandula Falls day trip with car and driver, Kissama park tour.",
+        "route": [
+          "Luanda, 4 nights: Ilha, Fortaleza, Carnival on the Marginal, Kissama day trip.",
+          "Malanje / Kalandula Falls, 2 nights: the falls at full rainy-season flow, Pedras Negras.",
+          "Benguela / Lobito, 3 nights: beaches and colonial towns.",
+          "Lubango, 3 nights: Serra da Leba pass, Tundavala gap, Cristo Rei.",
+          "Luanda, 2 nights: before flying home."
+        ],
+        "sources": [
+          {
+            "label": "Angola e-visa portal (official)",
+            "url": "https://evisa.ao"
+          },
+          {
+            "label": "Legit.ng 2026: Angola visa-free African list (Nigeria not on it)",
+            "url": "https://www.legit.ng/people/1719340-angola-releases-official-list-african-countries-citizens-enter-a-visa-2026/"
+          },
+          {
+            "label": "ATTA: Angola new e-visa portal, Sep 2026",
+            "url": "https://atta.travel/resource/angola-launches-new-e-visa-portal-as-part-of-immigration-digitalisation-drive.html"
+          },
+          {
+            "label": "Kayak: Lagos to Luanda fares",
+            "url": "https://www.kayak.com/flight-routes/Lagos-Murtala-Muhammed-LOS/Luanda-4-de-Fevereiro-LAD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "region": "Middle East",
+      "more": "winter-2027.html#qatar",
+      "color": "#7a1f3d",
+      "flightUS": [
+        1000,
+        1600
+      ],
+      "flightNG": [
+        800,
+        1300
+      ],
+      "hotel": [
+        110,
+        220
+      ],
+      "daily": [
+        100,
+        180
+      ],
+      "extras": [
+        200,
+        500
+      ],
+      "package": null,
+      "visa": [
+        27,
+        30
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 3,
+        "travel": 4,
+        "variety": 2
+      },
+      "leadDays": 30,
+      "leadWhy": "The Nigerian Hayya tourist visa needs a hotel booked through Discover Qatar first, then 1-2 weeks of processing.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Ramadan begins about 8 Feb 2027 (estimate): no public daytime eating, short hours"
+        },
+        {
+          "from": "2027-02-09",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Qatar National Sport Day (second Tuesday of February), public holiday"
+        },
+        {
+          "from": "2027-02-15",
+          "to": "2027-02-20",
+          "kind": "good",
+          "text": "Qatar Open ATP tennis, Doha (estimate, dates unconfirmed)"
+        }
+      ],
+      "flags": [
+        "Nigerian visa needs a hotel booked via Discover Qatar before applying",
+        "2025 reports of Qatar refusing solo Nigerian men; Qatar denied it - unconfirmed",
+        "Ramadan likely starts about 8 Feb 2027: go in January",
+        "14 nights in Doha is long: little beyond the city, desert and museums"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa needed: US citizens get a free visa waiver on arrival for 30 days (extendable 30 more). Passport valid 6 months, return ticket and hotel details may be asked for.",
+          "link": "https://www.visitqatar.com/intl-en/practical-info/visas",
+          "short": "No visa, 30 days waiver on arrival"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Visa required before travel: Hayya tourist visa (A1), QAR 100 (about US$27), applied for on the Hayya platform. Nigeria is on Qatar's list of nationalities that must first hold a hotel booking made through the Discover Qatar site (agents report 4-5 star minimum, unconfirmed). Passport valid 6 months, return ticket, bank statements. No visa on arrival. Approval is not guaranteed; 2025 press reports of refusals for solo Nigerian men were denied by Qatar but remain a risk. Carry the yellow fever card.",
+          "link": "https://hayya.qa/",
+          "short": "Hayya e-Visa QAR 100; hotel via Discover Qatar first"
+        }
+      },
+      "season": "Best time of year: dry and sunny, about 15-24 C, cool evenings.",
+      "route": "STL-Doha via Chicago/New York/Dallas on Qatar Airways or AA; PHC-Lagos or Abuja then Qatar Airways nonstop to Doha.",
+      "chartNote": "Easy flights; NG visa needs hotel",
+      "profile": {
+        "why": "Doha is an easy meeting point: Qatar Airways flies direct from Lagos and Abuja and connects well from the US, and January weather is ideal. The catch is the Nigerian visa (hotel must be prebooked through Discover Qatar, approval uncertain) and that two weeks is more than Qatar alone fills.",
+        "extrasWhat": "Desert safari to the Inland Sea, dhow cruise, museum tickets (National Museum, Islamic Art), taxis to the north (Al Zubarah, Purple Island).",
+        "route": [
+          "Doha West Bay / Corniche, 4 nights: Museum of Islamic Art, National Museum, Souq Waqif, dhow cruise.",
+          "The Pearl / Msheireb, 3 nights: Katara village, Msheireb museums, beaches.",
+          "Desert camp at the Inland Sea, 1 night: dune drive, camp dinner.",
+          "Doha Old Town, 3 nights: Al Zubarah fort day trip, Purple Island mangroves.",
+          "Beach resort (Simaisma or Al Wakra), 3 nights: rest before flying home."
+        ],
+        "sources": [
+          {
+            "label": "Visit Qatar: visa rules by nationality (official)",
+            "url": "https://www.visitqatar.com/intl-en/practical-info/visas"
+          },
+          {
+            "label": "Hayya visa platform (official)",
+            "url": "https://hayya.qa/"
+          },
+          {
+            "label": "US State Dept: Qatar country page",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Qatar.html"
+          },
+          {
+            "label": "Legit.ng: Qatar e-visa steps 2026 (secondary)",
+            "url": "https://www.legit.ng/people/1737711-qatar-lists-6-steps-foreigners-follow-apply-e-visa-2026/"
+          },
+          {
+            "label": "Visit Qatar events calendar",
+            "url": "https://www.visitqatar.com/intl-en/events-calendar"
+          },
+          {
+            "label": "Google Flights (fares)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bahrain",
+      "name": "Bahrain",
+      "region": "Middle East",
+      "more": "winter-2027.html#bahrain",
+      "color": "#c0392b",
+      "flightUS": [
+        1100,
+        1700
+      ],
+      "flightNG": [
+        850,
+        1400
+      ],
+      "hotel": [
+        80,
+        170
+      ],
+      "daily": [
+        90,
+        160
+      ],
+      "extras": [
+        150,
+        400
+      ],
+      "package": null,
+      "visa": [
+        50,
+        90
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 3,
+        "variety": 1
+      },
+      "leadDays": 21,
+      "leadWhy": "The Nigerian eVisa takes about 3-5 working days but needs bank statements and a hotel booking, so allow three weeks.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Ramadan begins about 8 Feb 2027 (estimate): daytime restrictions, short hours"
+        },
+        {
+          "from": "2027-02-01",
+          "to": "2027-02-28",
+          "kind": "good",
+          "text": "Spring of Culture festival season (estimate, programme unconfirmed)"
+        }
+      ],
+      "flags": [
+        "Single-entry eVisa is 2 weeks only: 14 nights needs the 3-month eVisa (BHD 16)",
+        "Very small island: 14 nights is a lot; few day trips for a Nigerian passport",
+        "Ramadan likely from about 8 Feb 2027: go in January",
+        "eVisa approval for Nigerians reportedly uneven: apply early, keep a backup plan"
+      ],
+      "entry": {
+        "us": {
+          "kind": "arrival",
+          "days": 0,
+          "need": "Visa on arrival, or eVisa beforehand at evisa.gov.bh. Single-entry 2-week eVisa is BHD 9 (about US$24); because 14 nights is 15 days, take the 3-month multiple-entry eVisa (BHD 16, up to 1 month per visit) or ask for the longer stay on arrival. Passport valid 6 months, return ticket, hotel booking.",
+          "link": "https://www.evisa.gov.bh/",
+          "short": "Visa on arrival or eVisa; 3-month eVisa covers 14 nights"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 21,
+          "need": "eVisa before travel at evisa.gov.bh (Nigeria is on the eVisa list; no sponsor is needed for a tourist eVisa per the portal's published requirements, but confirm on the eligibility checker). Take the 3-month multiple-entry eVisa, BHD 16 (about US$42, up to 1 month per visit), since the 2-week one (BHD 9) is a day short. Needs passport valid 6 months, return ticket, hotel booking and 3 months of bank statements. Processing about 3-5 working days. Carry the yellow fever card.",
+          "link": "https://www.evisa.gov.bh/",
+          "short": "eVisa BHD 16 (3-month); bank statements and hotel booking"
+        }
+      },
+      "season": "Mild and dry, about 15-21 C, the most pleasant time of year; occasional cool wind.",
+      "route": "STL-Bahrain via Chicago/New York with Gulf Air, Qatar (via Doha) or Emirates (via Dubai); PHC-Lagos then Emirates/Qatar via Dubai/Doha.",
+      "chartNote": "Cheap and easy, but small",
+      "profile": {
+        "why": "Bahrain has good winter weather, a simple eVisa that Nigerians can get online, and costs below Qatar or Dubai. The catch is size: two weeks is long for an island you can cross in an hour, and the 2-week eVisa does not quite cover 14 nights.",
+        "extrasWhat": "Al Dar island boat trip, Bahrain National Museum and fort tickets, Tree of Life desert trip, taxis and a car hire day.",
+        "route": [
+          "Manama, 4 nights: Bahrain Fort, National Museum, Bab Al Bahrain souq, Grand Mosque.",
+          "Muharraq, 3 nights: Pearling Path (UNESCO), old houses, seafood.",
+          "Amwaj Islands, 3 nights: beach and boat trip to Al Dar islands.",
+          "Southern desert / Sakhir, 2 nights: Tree of Life, Bahrain International Circuit tour.",
+          "Manama, 2 nights: shopping and wind-down."
+        ],
+        "sources": [
+          {
+            "label": "Bahrain eVisa portal (official)",
+            "url": "https://www.evisa.gov.bh/"
+          },
+          {
+            "label": "Wego: Bahrain eVisa types and fees 2026 (secondary)",
+            "url": "https://blog.wego.com/bahrain-evisa-how-to-obtain-the-electronic-visa-to-bahrain/"
+          },
+          {
+            "label": "Legit.ng: Nigeria on Bahrain eVisa list, Oct 2026",
+            "url": "https://www.legit.ng/people/1738856-bahrain-releases-list-54-african-countries-citizens-apply-evisa/"
+          },
+          {
+            "label": "US State Dept: Bahrain country page",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bahrain.html"
+          },
+          {
+            "label": "Visit Bahrain (official tourism)",
+            "url": "https://www.bahrain.com/"
+          },
+          {
+            "label": "Google Flights (fares)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhutan",
+      "name": "Bhutan",
+      "region": "South Asia",
+      "more": "winter-2027.html#bhutan",
+      "color": "#b85c00",
+      "flightUS": [
+        1800,
+        2800
+      ],
+      "flightNG": [
+        1600,
+        2600
+      ],
+      "hotel": [
+        80,
+        200
+      ],
+      "daily": [
+        170,
+        300
+      ],
+      "extras": [
+        3000,
+        3600
+      ],
+      "package": null,
+      "visa": [
+        80,
+        160
+      ],
+      "scores": {
+        "weather": 3,
+        "visa": 3,
+        "travel": 1,
+        "variety": 4
+      },
+      "leadDays": 30,
+      "leadWhy": "Both e-visas need the SDF paid up front and Paro flights booked; the Nigerian also needs an Indian e-visa for the Delhi transfer.",
+      "events": [
+        {
+          "from": "2027-02-07",
+          "to": "2027-02-08",
+          "kind": "good",
+          "text": "Losar (Bhutanese/Tibetan New Year), about 7 Feb 2027 (estimate)"
+        },
+        {
+          "from": "2027-02-20",
+          "to": "2027-02-28",
+          "kind": "good",
+          "text": "Punakha Drubchen and Tshechu festival, late Feb (estimate, lunar dates unconfirmed)"
+        }
+      ],
+      "flags": [
+        "SDF US$100 per person per night = about US$2,800 for 14 nights for both",
+        "Only Drukair/Bhutan Airlines fly in, via Delhi, Kolkata, Bangkok, Kathmandu",
+        "Nigerian on a self-transfer in Delhi needs an Indian e-visa (Bangkok: Thai visa)",
+        "Cold nights (below 0 C in Thimphu/Bumthang); high passes can close for snow",
+        "Licensed guide and car required for most travel: built into daily cost"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 30,
+          "need": "e-Visa required for everyone except India/Bangladesh/Maldives: apply on the Department of Immigration's Visit Bhutan portal (or through a licensed tour operator), visa fee US$40 one-off plus the Sustainable Development Fee of US$100 per adult per night (the 50% rate is extended to 2029 per Nov 2026 reports; confirm at payment). Needs passport valid 6 months, flight and hotel bookings in certified hotels. Review within 5 working days. Insurance no longer mandatory (lifted April 2024) but advised.",
+          "link": "https://bhutan.travel/visa",
+          "short": "e-Visa US$40 plus SDF US$100 a night"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Same e-Visa as above: US$40 plus SDF US$100 a night, review within 5 working days. Bhutan asks for a yellow fever certificate from travellers coming from yellow fever countries such as Nigeria, so carry the card. Because Paro is reached on a separate Drukair/Bhutan Airlines ticket, the Nigerian traveller also needs a transit visa for the connecting city: an Indian e-Visa (Delhi/Kolkata, apply 4+ days ahead) or a Thai visa (Bangkok).",
+          "link": "https://bhutan.travel/visa",
+          "short": "e-Visa US$40 plus SDF; Indian e-visa for the transfer"
+        }
+      },
+      "season": "Dry and clear with Himalaya views; days 10-15 C in Paro/Thimphu, nights near or below freezing; Punakha milder.",
+      "route": "STL-Delhi via Chicago/New York or Doha/Dubai, then Drukair/Bhutan Airlines to Paro; PHC-Lagos then Emirates/Qatar/Ethiopian to Delhi, then Paro.",
+      "chartNote": "SDF fee dominates the cost",
+      "profile": {
+        "why": "Bhutan is uncrowded in winter, with clear mountain views, monasteries and a festival or two, and both passports use the same simple e-visa. The catch is cost (US$100 per person per night fee plus a guide and car) and the self-transfer in Delhi, which needs an Indian visa for the Nigerian traveller.",
+        "extrasWhat": "The Sustainable Development Fee for both (about US$2,800 for 14 nights), monument and Tiger's Nest entry, Dochula pass and Phobjikha trips.",
+        "route": [
+          "Paro, 3 nights: Tiger's Nest hike, Rinpung Dzong, National Museum.",
+          "Thimphu, 3 nights: Buddha Dordenma, weekend market, Tashichho Dzong.",
+          "Punakha, 3 nights: Punakha Dzong, suspension bridge, Chimi Lhakhang (festival if dates fit).",
+          "Phobjikha valley, 2 nights: black-necked cranes in winter, Gangtey monastery.",
+          "Paro, 3 nights: Haa valley day trip via Chele La (if open), rest before flying out."
+        ],
+        "sources": [
+          {
+            "label": "Bhutan Department of Tourism: visa and SDF (official)",
+            "url": "https://bhutan.travel/visa"
+          },
+          {
+            "label": "Bhutan Department of Tourism FAQs (insurance, processing)",
+            "url": "https://bhutan.travel/faqs"
+          },
+          {
+            "label": "Bhutan Department of Tourism announcements (SDF changes)",
+            "url": "https://bhutan.travel/announcements"
+          },
+          {
+            "label": "Nation Thailand: SDF still US$100, 2026 (secondary)",
+            "url": "https://www.nationthailand.com/news/tourism/40070380"
+          },
+          {
+            "label": "Indian e-Visa (transit for the Nigerian traveller)",
+            "url": "https://indianvisaonline.gov.in/"
+          },
+          {
+            "label": "Drukair flights to Paro",
+            "url": "https://www.drukair.com.bt/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "region": "Central Asia",
+      "more": "winter-2027.html#kazakhstan",
+      "color": "#00799a",
+      "flightUS": [
+        1000,
+        1600
+      ],
+      "flightNG": [
+        900,
+        1500
+      ],
+      "hotel": [
+        50,
+        120
+      ],
+      "daily": [
+        60,
+        120
+      ],
+      "extras": [
+        250,
+        600
+      ],
+      "package": null,
+      "visa": [
+        110,
+        180
+      ],
+      "scores": {
+        "weather": 1,
+        "visa": 3,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "The Nigerian e-visa first needs an invitation from a Kazakh tour operator or hotel, registered with the police, before the e-visa itself.",
+      "events": [],
+      "flags": [
+        "Deep winter: Astana about -15 to -20 C; Almaty about -5 C with ski slopes",
+        "Nigerian e-visa needs a Kazakh invitation (tour operator, about US$60, estimate)",
+        "e-visa entry only through international airports (Almaty, Astana)",
+        "QazETA travel authorisation for visa-free visitors may become mandatory: check"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 7,
+          "need": "No visa for US citizens for up to 30 days. Kazakhstan is piloting the QazETA electronic travel authorisation for visa-exempt visitors (free and recommended, not yet mandatory; filed in the QazETA app at least 72 hours before travel). Check before departure whether it has become mandatory. Passport valid for the stay.",
+          "link": "https://www.gov.kz/org/mfa-busan/press/news/details/1143480?lang=en",
+          "short": "No visa, 30 days; QazETA app ETA recommended"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 30,
+          "need": "Single-entry tourist e-visa, up to 30 days, issued on an electronic invitation from a Kazakh party (tour operator or hotel) registered with the Interior Ministry police; the operator charges for the invitation (about US$60, 2023 figure). Government fee US$60-80 (sources conflict). Apply at vmp.gov.kz / QazETA after the invitation number is issued. Entry and exit only through international airports. Passport valid 6 months; carry the yellow fever card.",
+          "link": "https://www.vmp.gov.kz/",
+          "short": "e-Visa US$60-80 on a tour-operator invitation"
+        }
+      },
+      "season": "Very cold: Almaty -10 to 0 C with snow and good skiing at Shymbulak; Astana -15 to -20 C; dry, short days.",
+      "route": "STL-Almaty via Istanbul (Turkish), Frankfurt (Lufthansa/Air Astana) or Dubai; PHC-Lagos then Turkish via Istanbul or Emirates/flydubai via Dubai.",
+      "chartNote": "Cheap but very cold",
+      "profile": {
+        "why": "Almaty is cheap, friendly and has excellent skiing and mountain scenery a short drive from town, and the US passport is visa-free. The catch is deep winter cold, especially in Astana, and the Nigerian e-visa needs a paid invitation from a Kazakh tour operator.",
+        "extrasWhat": "Almaty-Astana flight or overnight train, Shymbulak gondola and ski passes, Charyn Canyon and Big Almaty Lake tours, the invitation letter.",
+        "route": [
+          "Almaty, 4 nights: Green Bazaar, Kok Tobe, Zenkov Cathedral, Arasan baths.",
+          "Shymbulak / Medeu, 3 nights: skiing, skating at Medeu rink.",
+          "Almaty base, 2 nights: Charyn Canyon and Kolsai lakes day tours (road permitting).",
+          "Astana, 3 nights: Bayterek, Khan Shatyr, National Museum (dress for -20 C).",
+          "Almaty, 2 nights: final shopping, fly out."
+        ],
+        "sources": [
+          {
+            "label": "Kazakhstan migration e-visa portal (official)",
+            "url": "https://www.vmp.gov.kz/"
+          },
+          {
+            "label": "Kazakh MFA: QazETA platform and e-visa rules, Jan 2026 (official)",
+            "url": "https://www.gov.kz/org/mfa-busan/press/news/details/1143480?lang=en"
+          },
+          {
+            "label": "Kazakh embassy Kuala Lumpur: e-visa fees (official)",
+            "url": "https://www.gov.kz/memleket/entities/mfa-kuala-lumpur/press/article/details/139561?lang=en"
+          },
+          {
+            "label": "US State Dept: Kazakhstan country page",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Kazakhstan.html"
+          },
+          {
+            "label": "Kazakhstan Travel (official tourism)",
+            "url": "https://kazakhstan.travel/"
+          },
+          {
+            "label": "Google Flights (fares)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "albania",
+      "name": "Albania",
+      "region": "Europe",
+      "more": "winter-2027.html#albania",
+      "color": "#2e7d32",
+      "flightUS": [
+        850,
+        1400
+      ],
+      "flightNG": [
+        900,
+        1500
+      ],
+      "hotel": [
+        45,
+        100
+      ],
+      "daily": [
+        60,
+        110
+      ],
+      "extras": [
+        150,
+        400
+      ],
+      "package": null,
+      "visa": [
+        35,
+        110
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 3,
+        "travel": 3,
+        "variety": 3
+      },
+      "leadDays": 45,
+      "leadWhy": "The Albanian e-visa takes up to 15 working days and up to 30 in exceptional cases, so the Nigerian application should start six weeks out.",
+      "events": [],
+      "flags": [
+        "Winter is rainy and cool (5-13 C); many coastal hotels close until spring",
+        "Nigerian e-visa: fee unconfirmed (sources say EUR 30 to US$49), up to 30 days to decide",
+        "A Nigerian holding a used multiple-entry US/UK/Schengen visa may enter visa-free",
+        "Buses are slow and roads mountainous; a hire car helps"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: US citizens may stay up to 1 year, then must leave for 90 days. Passport valid for the stay.",
+          "link": "https://punetejashtme.gov.al/en/?p=553",
+          "short": "No visa, up to 1 year"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 45,
+          "need": "Visa required: short-stay type C e-visa (up to 90 days in 180) applied for on e-visa.al. Needs passport valid 6 months beyond the stay, round-trip ticket booking, hotel booking or invitation, bank statements and travel insurance. Fee unconfirmed (third-party figures EUR 30-60 / US$49). Processing up to 15 working days, up to 30 in exceptional cases. Exception: a Nigerian with a valid, previously used multiple-entry US, UK or Schengen visa (or a US green card) can enter visa-free for 90 days in 180.",
+          "link": "https://e-visa.al/",
+          "short": "e-Visa via e-visa.al; up to 30 days to process"
+        }
+      },
+      "season": "Cool and wet: Tirana and coast about 5-13 C with frequent rain; snow in the Alps and on mountain passes.",
+      "route": "STL-Tirana via Istanbul (Turkish), Rome/Vienna/Munich (ITA/Austrian/Lufthansa); PHC-Lagos then Turkish via Istanbul.",
+      "chartNote": "Cheap; wet winter",
+      "profile": {
+        "why": "Albania is among the cheapest trips on the list, with Ottoman-era UNESCO towns and almost no crowds in winter, and Turkish Airlines makes it one connection from Lagos. The catch is grey, rainy weather and a Nigerian e-visa whose fee and timing are not well documented.",
+        "extrasWhat": "Hire car or private transfers between towns, Butrint and castle tickets, Theth/Ksamil trips if roads are open.",
+        "route": [
+          "Tirana, 3 nights: Skanderbeg Square, Bunk'Art, Dajti cable car.",
+          "Berat, 2 nights: castle quarter, Onufri museum (UNESCO).",
+          "Gjirokaster, 3 nights: stone old town, castle, Blue Eye spring.",
+          "Saranda / Butrint, 3 nights: Butrint ruins, Ksamil (quiet off-season).",
+          "Shkodra, 3 nights: Rozafa castle, lake; back to Tirana airport."
+        ],
+        "sources": [
+          {
+            "label": "Albanian MFA: visa regime for foreign citizens (official)",
+            "url": "https://punetejashtme.gov.al/en/?p=553"
+          },
+          {
+            "label": "Albanian e-visa portal (official)",
+            "url": "https://e-visa.al/"
+          },
+          {
+            "label": "Albanian MFA: visa application documents (official)",
+            "url": "https://punetejashtme.gov.al/en/aplikim-per-vize/"
+          },
+          {
+            "label": "Wikipedia: Visa policy of Albania (summary of MFA table)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Albania"
+          },
+          {
+            "label": "US State Dept: Albania country page",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Albania.html"
+          },
+          {
+            "label": "Google Flights (fares)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "region": "Southeast Asia",
+      "more": "winter-2027.html#singapore",
+      "color": "#6a1b9a",
+      "flightUS": [
+        1100,
+        1700
+      ],
+      "flightNG": [
+        1000,
+        1600
+      ],
+      "hotel": [
+        140,
+        260
+      ],
+      "daily": [
+        100,
+        180
+      ],
+      "extras": [
+        200,
+        500
+      ],
+      "package": null,
+      "visa": [
+        25,
+        145
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 2,
+        "travel": 4,
+        "variety": 4
+      },
+      "leadDays": 45,
+      "leadWhy": "The Nigerian visa goes through an authorised agent or a Singapore local contact and can only be filed within 30 days of arrival, so documents must be ready by then.",
+      "events": [
+        {
+          "from": "2027-01-22",
+          "to": "2027-01-22",
+          "kind": "good",
+          "text": "Thaipusam procession, Little India (estimate, date unconfirmed)"
+        },
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-08",
+          "kind": "good",
+          "text": "Chinese New Year 6-7 Feb 2027 (8 Feb holiday in lieu); Chinatown light-up, busy and pricier"
+        },
+        {
+          "from": "2027-02-12",
+          "to": "2027-02-13",
+          "kind": "good",
+          "text": "Chingay street parade (estimate, dates unconfirmed)"
+        }
+      ],
+      "flags": [
+        "Nigerian visa only via an ICA-authorised agent or a Singapore citizen/PR local contact",
+        "Visa can only be filed within 30 days of arrival: little room to fix a refusal",
+        "Yellow fever certificate required for arrivals from Nigeria",
+        "Hotels are the priciest on the list; book early around Chinese New Year"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 3,
+          "need": "No visa for US citizens for up to 90 days. Submit the free SG Arrival Card (with health declaration) online within 3 days before arrival. Passport valid 6 months, onward ticket and funds.",
+          "link": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+          "short": "No visa, 90 days; SG Arrival Card within 3 days"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 45,
+          "need": "Entry visa required, applied for online by either a Singapore citizen or PR local contact (21+, Singpass) or an authorised visa agent appointed by a Singapore Overseas Mission; ICA does not take applications at the border. Documents: Form 14A signed, recent photo, passport valid 6 months, Form V39A letter of introduction from the local contact (or mission), plus bank statements and bookings as asked. Fee S$30 (about US$23) plus the agent's fee. Usually 3 working days, apply within 30 days before arrival. Yellow fever certificate required for travellers from Nigeria. Also file the SG Arrival Card within 3 days of arrival.",
+          "link": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/nigeria",
+          "short": "Visa via authorised agent or SG local contact; S$30",
+          "pack": "sgagent"
+        }
+      },
+      "season": "Hot and humid, 24-31 C; January is the tail of the wet monsoon (heavy showers), February is one of the driest, sunniest months.",
+      "route": "STL-Singapore via Chicago/San Francisco then Singapore/United, or via Tokyo/Doha; PHC-Lagos then Emirates/Qatar/Ethiopian via Dubai/Doha/Addis Ababa.",
+      "chartNote": "Easy city; agent visa for NG",
+      "profile": {
+        "why": "Singapore is safe, efficient and full of food, gardens and neighbourhoods, with Chinese New Year in early February 2027. The catch is price (hotels especially) and the Nigerian visa, which must go through an authorised agent or a Singapore local contact and can only be filed in the last 30 days.",
+        "extrasWhat": "Gardens by the Bay domes, Sentosa and Singapore Zoo/Night Safari tickets, Pulau Ubin bumboat and bike hire, Southern Ridges and river cruise.",
+        "route": [
+          "Marina Bay / Civic District, 3 nights: Gardens by the Bay, river walk, National Gallery.",
+          "Chinatown, 3 nights: Chinese New Year market and light-up, hawker centres, Buddha Tooth Relic Temple.",
+          "Little India / Kampong Glam, 3 nights: Thaipusam if dates fit, Sultan Mosque, Haji Lane.",
+          "Sentosa, 2 nights: beaches, Universal Studios or S.E.A. Aquarium.",
+          "Mandai / Tiong Bahru, 3 nights: Zoo and Night Safari, Pulau Ubin day trip, Southern Ridges."
+        ],
+        "sources": [
+          {
+            "label": "ICA: Nigeria visa guideline (official)",
+            "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/nigeria"
+          },
+          {
+            "label": "ICA: how to apply for an entry visa (official)",
+            "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/apply_for_visa"
+          },
+          {
+            "label": "ICA: SG Arrival Card (official)",
+            "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card"
+          },
+          {
+            "label": "Legit.ng: Singapore visa requirements for Nigerians (secondary)",
+            "url": "https://www.legit.ng/people/1718632-singapore-releases-updated-visa-requirements-nigerians-shares-documents-applicants-submit/"
+          },
+          {
+            "label": "US State Dept: Singapore country page",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Singapore.html"
+          },
+          {
+            "label": "Visit Singapore: Chinese New Year",
+            "url": "https://www.visitsingapore.com/festivals-events-singapore/cultural-festivals/chinese-new-year/"
+          },
+          {
+            "label": "Google Flights (fares)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "region": "South America",
+      "more": "winter-2027.html#colombia",
+      "color": "#a87400",
+      "flightUS": [
+        450,
+        850
+      ],
+      "flightNG": [
+        1400,
+        2300
+      ],
+      "hotel": [
+        55,
+        120
+      ],
+      "daily": [
+        70,
+        120
+      ],
+      "extras": [
+        400,
+        850
+      ],
+      "package": null,
+      "visa": [
+        108,
+        120
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 2,
+        "travel": 3,
+        "variety": 5
+      },
+      "leadDays": 60,
+      "leadWhy": "The Nigerian visitor visa is discretionary and document-heavy, and the Cancillería can take up to about 30 days to decide.",
+      "events": [
+        {
+          "from": "2027-01-28",
+          "to": "2027-01-31",
+          "kind": "good",
+          "text": "Hay Festival Cartagena (literature and music, official dates)"
+        },
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Carnaval de Barranquilla, Sat to Tue before Ash Wednesday; hotels book out"
+        }
+      ],
+      "flags": [
+        "Nigerian visa is discretionary; refusals happen, and the study fee is not refunded",
+        "Nigerians need a Colombian transit visa to change planes there: make Bogota the final stop",
+        "A valid US or Schengen visa does NOT exempt a Nigerian passport (not on the eligible list)",
+        "Avoid Madrid/Amsterdam routings: Nigerians need a Schengen airport transit visa",
+        "Check-MIG form for both travellers 72 h to 1 h before each flight in or out",
+        "Yellow fever vaccine advised for jungle/Tolima areas after the 2025 outbreak"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 3,
+          "need": "No visa for tourist stays up to 90 days (extendable to 180 days per calendar year). Fill in the free Migración Colombia Check-MIG form between 72 hours and 1 hour before the flight to Colombia and again before leaving. Passport valid for the stay; carry proof of onward travel.",
+          "link": "https://apps.migracioncolombia.gov.co/pre-registro/",
+          "short": "No visa, 90 days; free Check-MIG form 72 h before"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 60,
+          "pack": "colombiavisa",
+          "need": "A Visitor (V) tourism visa is required and is applied for online with the Cancillería. Fees under Resolution 3969 of 2026: USD 56 study fee (paid on applying, non-refundable) plus USD 52 issuance for the tourism category if approved, about USD 108 in total. Typical stay granted is up to 90 days. Expect to upload bank statements, proof of employment or business, hotel bookings, a return ticket and the itinerary; the decision is discretionary. Nigeria is not on the list of nationalities exempted by a valid US or Schengen visa, and Nigerians also need a transit visa to connect in Colombia. Carry the yellow fever card (needed to leave Nigeria anyway). Check-MIG form before the flight.",
+          "link": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3969_2026.htm",
+          "short": "Online visitor visa (V), about USD 108; discretionary, bank proof needed"
+        }
+      },
+      "season": "Dry season on the Caribbean coast and in the Andes: Cartagena 30-32 C and sunny, Medellin about 25 C, Bogota cool 19 C days.",
+      "route": "STL via Miami, Atlanta or Houston to Bogota/Medellin/Cartagena (AA, Delta, United, Avianca); PHC-LOS then Turkish via Istanbul to Bogota.",
+      "chartNote": "Visa-heavy for NG; great value",
+      "profile": {
+        "why": "Colombia gives the most variety for the money on this list: colonial Cartagena, the coffee region, Medellin and Caribbean islands, all in dry season, with a big carnival in early February. The catch is the Nigerian visa, which is online but discretionary and needs strong financial paperwork, plus careful routing because Nigerians need transit visas in Colombia and Schengen.",
+        "extrasWhat": "Two or three domestic flights for two (Bogota-Pereira/Armenia-Medellin-Cartagena), a coffee-farm tour, a Rosario Islands boat day and taxis/Ubers between airports.",
+        "route": [
+          "Bogota, 2 nights: La Candelaria, Gold Museum, Monserrate.",
+          "Coffee region (Salento/Filandia), 3 nights: Cocora Valley wax palms, coffee farm tour.",
+          "Medellin, 3 nights: Comuna 13, metrocable, Guatape day trip.",
+          "Cartagena, 4 nights: walled city, Getsemani, Rosario Islands boat day.",
+          "Barranquilla or Santa Marta, 2 nights: Carnaval (6-9 Feb) or Tayrona park."
+        ],
+        "sources": [
+          {
+            "label": "Cancillería visa fees (Resolution 3969 of 2026)",
+            "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3969_2026.htm"
+          },
+          {
+            "label": "Cancillería tourist visa page",
+            "url": "https://www.cancilleria.gov.co/en/tourist-visa-0"
+          },
+          {
+            "label": "Check-MIG pre-registration (Migración Colombia)",
+            "url": "https://apps.migracioncolombia.gov.co/pre-registro/"
+          },
+          {
+            "label": "UK FCDO Colombia entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Colombia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Colombia"
+          },
+          {
+            "label": "STL to Bogota fares (Kayak)",
+            "url": "https://www.kayak.com/flight-routes/St-Louis-Lambert-STL/Bogota-BOG"
+          },
+          {
+            "label": "Carnaval de Barranquilla 2027 dates",
+            "url": "https://www.calendarr.com/colombia/carnaval-de-barranquilla/"
+          },
+          {
+            "label": "Hay Festival Cartagena",
+            "url": "https://www.hayfestival.com/cartagena"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trinidadandtobago",
+      "name": "Trinidad and Tobago",
+      "region": "Caribbean",
+      "more": "winter-2027.html#trinidadandtobago",
+      "color": "#c8102e",
+      "flightUS": [
+        550,
+        1100
+      ],
+      "flightNG": [
+        1700,
+        2900
+      ],
+      "hotel": [
+        110,
+        300
+      ],
+      "daily": [
+        90,
+        150
+      ],
+      "extras": [
+        400,
+        1400
+      ],
+      "package": null,
+      "visa": [
+        118,
+        125
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 3,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 60,
+      "leadWhy": "The Nigerian e-visa has no published processing time, and Carnival flights and rooms sell out months ahead.",
+      "events": [
+        {
+          "from": "2027-02-06",
+          "to": "2027-02-06",
+          "kind": "good",
+          "text": "Panorama steelband finals, Port of Spain (estimate: Saturday before Carnival)"
+        },
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Carnival Monday and Tuesday incl. J'Ouvert (Ash Wednesday is 10 Feb 2027)"
+        }
+      ],
+      "flags": [
+        "Carnival week roughly doubles room prices; book by December",
+        "Playing mas in a band costume adds about USD 800-1,500 per person",
+        "NG via London needs a UK airside transit visa (GBP 41.50) unless holding a US/Canada visa",
+        "No US transit for NG without a US visa (US B-visa issuance partly suspended since 2026)",
+        "Yellow fever certificate expected for arrivals from Nigeria",
+        "Some sources say NG needs a visa even to transit Piarco airside: confirm with airline"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa for tourist stays up to 90 days. Passport valid for the stay, return or onward ticket, and an address in Trinidad and Tobago for the immigration card.",
+          "link": "https://homelandsecurity.gov.tt/divisions/immigrationdivision/evisa-online/",
+          "short": "No visa, 90 days"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 45,
+          "need": "Nigeria is not on Trinidad and Tobago's list of visa-exempt countries, so an e-visa is needed before travel. Apply on the Ministry of Homeland Security eVisa portal (embassy processing stopped in March 2024). The published fee is TT$800 (about USD 118) for a multiple-entry visa, non-refundable. Expect to upload the passport bio page, photo, bank statements, hotel bookings and a return ticket. Length of stay is set on arrival by immigration. Carry the yellow fever certificate.",
+          "link": "https://homelandsecurity.gov.tt/divisions/immigrationdivision/evisa-online/",
+          "short": "e-Visa, TT$800 (about USD 118) multiple entry; apply online"
+        }
+      },
+      "season": "Dry season: sunny, 24-31 C, low humidity by Caribbean standards; south of the hurricane belt.",
+      "route": "STL via Miami, Houston or New York to Port of Spain (AA, United, Caribbean Airlines); PHC-LOS-London (UK DATV) then BA, or via Sao Paulo and Copa through Panama.",
+      "chartNote": "Carnival 8-9 Feb; NG e-visa",
+      "profile": {
+        "why": "Trinidad Carnival on 8-9 February 2027 is the headline: steelbands, soca fetes and J'Ouvert, with Tobago's beaches and reefs a short hop away afterwards. The catches are Carnival-week prices, the Nigerian e-visa, and getting the Nigerian traveller there without US or UK transit trouble.",
+        "extrasWhat": "A return Caribbean Airlines flight or fast ferry to Tobago for two, fete and Panorama tickets, a Caroni Swamp scarlet ibis boat tour and taxis during Carnival.",
+        "route": [
+          "Port of Spain, 2 nights: arrive, Queen's Park Savannah, pan yards.",
+          "Port of Spain, 4 nights: Panorama finals, Dimanche Gras, J'Ouvert and Carnival Monday-Tuesday.",
+          "North coast, 2 nights: Maracas Bay, Asa Wright nature centre, Caroni Swamp.",
+          "Tobago (Crown Point), 4 nights: Pigeon Point, Buccoo Reef, Nylon Pool.",
+          "Tobago (Speyside/Castara), 2 nights: rainforest reserve, diving, fly back to Port of Spain."
+        ],
+        "sources": [
+          {
+            "label": "T&T Ministry of Homeland Security eVisa page",
+            "url": "https://homelandsecurity.gov.tt/divisions/immigrationdivision/evisa-online/"
+          },
+          {
+            "label": "T&T list of visa-exempt countries (PDF)",
+            "url": "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf"
+          },
+          {
+            "label": "UK FCDO Trinidad and Tobago entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Trinidad and Tobago (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Trinidad_and_Tobago"
+          },
+          {
+            "label": "UK direct airside transit visa",
+            "url": "https://www.gov.uk/transit-visa/direct-airside-transit-visa"
+          },
+          {
+            "label": "National Carnival Commission of T&T",
+            "url": "https://www.ncctt.org"
+          },
+          {
+            "label": "Fare search (Google Flights)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dominica",
+      "name": "Dominica",
+      "region": "Caribbean",
+      "more": "winter-2027.html#dominica",
+      "color": "#1b7f3a",
+      "flightUS": [
+        750,
+        1250
+      ],
+      "flightNG": [
+        1900,
+        3100
+      ],
+      "hotel": [
+        110,
+        230
+      ],
+      "daily": [
+        90,
+        140
+      ],
+      "extras": [
+        500,
+        1100
+      ],
+      "package": null,
+      "visa": [
+        0,
+        0
+      ],
+      "scores": {
+        "weather": 4,
+        "visa": 4,
+        "travel": 1,
+        "variety": 4
+      },
+      "leadDays": 30,
+      "leadWhy": "No Dominica visa for either passport; the time goes on a UK airside transit visa for the Nigerian routing via London.",
+      "events": [
+        {
+          "from": "2027-02-08",
+          "to": "2027-02-09",
+          "kind": "good",
+          "text": "Mas Domnik carnival Monday and Tuesday, Roseau (estimate, same dates as Trinidad)"
+        }
+      ],
+      "flags": [
+        "No long-haul jets: always a small-plane hop via Antigua, Barbados, Miami or San Juan",
+        "NG must avoid Miami/San Juan (US) without a US visa; route via London and Barbados",
+        "UK airside transit visa (GBP 41.50) for NG via London unless holding a US/Canada visa",
+        "Dry season starts in January but showers are common in the rainforest interior",
+        "Yellow fever certificate expected for arrivals from Nigeria; carry it"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa for stays up to 6 months. Passport valid for the stay, return or onward ticket, and the immigration/customs card on arrival.",
+          "link": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements",
+          "short": "No visa, 6 months"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa for stays up to 6 months (Dominica requires visas only from a few nationalities such as Haiti and the Dominican Republic). Bring a passport valid for the stay, a return ticket, hotel booking and proof of funds, and the yellow fever certificate. Transit points are the real hurdle: US airports need a US visa and London needs a UK airside transit visa unless exempt.",
+          "link": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements",
+          "short": "No visa, 6 months; transit visas may apply en route"
+        }
+      },
+      "season": "Start of the dry season: 25-30 C, sunny coasts, frequent short showers inland; sperm-whale season runs Nov-Mar.",
+      "route": "STL-Miami then American nonstop to Dominica; PHC-LOS-London (UK DATV) then BA/Virgin to Barbados or Antigua and a regional hop to DOM.",
+      "chartNote": "Both visa-free; hard to reach",
+      "profile": {
+        "why": "Dominica is the Caribbean's nature island: rainforest hikes, the Boiling Lake, hot springs, Champagne Reef snorkelling and sperm whales, with no visa for either passport. The catch is access: only small planes land there, so both travellers need extra hops, and the Nigerian one must avoid US airports.",
+        "extrasWhat": "Rental car or driver-guide days, a whale-watching trip, a guided Boiling Lake hike, the eco-site weekly pass for two and the regional flight hops not in the long-haul fare.",
+        "route": [
+          "Roseau, 3 nights: Botanic Gardens, Trafalgar Falls, Titou Gorge, whale watching.",
+          "Roseau area, 2 nights: guided Boiling Lake hike, Wotten Waven hot springs.",
+          "Soufriere/Scotts Head, 2 nights: Champagne Reef snorkelling and diving.",
+          "Kalinago Territory and east coast, 3 nights: Kalinago Barana Aute, Emerald Pool.",
+          "Portsmouth, 4 nights: Indian River boat trip, Cabrits fort, Batibou beach; Carnival in Roseau 8-9 Feb if timed."
+        ],
+        "sources": [
+          {
+            "label": "UK FCDO Dominica entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Dominica (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Dominica"
+          },
+          {
+            "label": "UK direct airside transit visa",
+            "url": "https://www.gov.uk/transit-visa/direct-airside-transit-visa"
+          },
+          {
+            "label": "Barbados rules for Nigerian passports (secondary)",
+            "url": "https://entrybrief.com/ng-passport/bb/"
+          },
+          {
+            "label": "Flights to Dominica (FlightConnections)",
+            "url": "https://www.flightconnections.com/flights-to-dominica-dm"
+          },
+          {
+            "label": "Discover Dominica (official tourism)",
+            "url": "https://www.discoverdominica.com"
+          },
+          {
+            "label": "Dominica Festivals Committee (Carnival)",
+            "url": "https://www.dominicafestivals.com"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stkittsandnevis",
+      "name": "St Kitts and Nevis",
+      "region": "Caribbean",
+      "more": "winter-2027.html#stkittsandnevis",
+      "color": "#6a3d9a",
+      "flightUS": [
+        600,
+        1050
+      ],
+      "flightNG": [
+        1800,
+        3000
+      ],
+      "hotel": [
+        140,
+        300
+      ],
+      "daily": [
+        90,
+        150
+      ],
+      "extras": [
+        300,
+        750
+      ],
+      "package": null,
+      "visa": [
+        34,
+        40
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 4,
+        "travel": 2,
+        "variety": 3
+      },
+      "leadDays": 30,
+      "leadWhy": "Both need the online eTA (quick), but the Nigerian UK airside transit visa for the London routing takes a few weeks.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-02",
+          "kind": "good",
+          "text": "Sugar Mas carnival finale parades, Basseterre (estimate; ends as most trips begin)"
+        }
+      ],
+      "flags": [
+        "Both passports need the St Kitts eTA (knatravelform.kn) before departure",
+        "eTA fee was USD 17 after Aug 2025; confirm on the portal (unconfirmed for 2027)",
+        "Some Nigerian press lists Nigeria as visa-required; the government says visa-free",
+        "NG via London needs a UK airside transit visa (GBP 41.50) unless holding a US/Canada visa",
+        "No US transit for NG without a US visa (partial US visa suspension since 2026)",
+        "Small and pricey: fewer sights than larger islands; carry yellow fever card"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 7,
+          "need": "No visa for tourist stays (up to 6 months is permitted). Since 26 May 2025 every visitor must hold an approved Electronic Travel Authorisation (eTA) from knatravelform.kn or the SKN e-Border app before departure; fee about USD 17. Passport valid 6 months beyond arrival, return ticket.",
+          "link": "https://www.knatravelform.kn",
+          "short": "No visa; eTA online before travel (about USD 17)"
+        },
+        "ng": {
+          "kind": "online",
+          "days": 14,
+          "need": "No visa: the St Kitts and Nevis government says it has long given Nigerians visa-free access, and the eTA system lists Nigeria in its 90-day group. Apply for the eTA (about USD 17, single entry) at knatravelform.kn with passport photo, face scan, accommodation and trip details. Passport valid 6 months beyond arrival, return ticket, proof of funds and the yellow fever certificate. If immigration asks for a visa (some 2026 press reports say so), the e-visa route is USD 100 with a 30-day stay, so confirm at eTA time.",
+          "link": "https://www.knatravelform.kn",
+          "short": "No visa, 90 days; eTA online before travel (about USD 17)"
+        }
+      },
+      "season": "Peak dry season: sunny, 24-29 C, steady trade winds, little rain.",
+      "route": "STL via Miami, Charlotte or New York to St Kitts (AA, Delta, United); PHC-LOS-London (UK DATV) then BA via Antigua to St Kitts.",
+      "chartNote": "Both need eTA; pricey hotels",
+      "profile": {
+        "why": "Two small, safe, green islands in peak dry season, with Brimstone Hill fortress, the scenic railway, beaches and a short ferry to quieter Nevis, and no visa for either passport. The catch is cost and limited variety for 14 nights, plus a London routing for the Nigerian traveller.",
+        "extrasWhat": "Nevis ferry or water taxi return for two, the St Kitts Scenic Railway, a catamaran or snorkel day, a Mount Liamuiga guided hike and taxis.",
+        "route": [
+          "Basseterre, 3 nights: Independence Square, Brimstone Hill fortress, scenic railway.",
+          "Frigate Bay / South Peninsula, 4 nights: beaches, catamaran snorkel trip, Cockleshell Bay.",
+          "North St Kitts, 2 nights: Mount Liamuiga volcano hike, Romney Manor batik.",
+          "Nevis (Charlestown), 4 nights: Nevis Peak hike, Pinney's Beach, hot springs.",
+          "Basseterre, 1 night: ferry back and fly home."
+        ],
+        "sources": [
+          {
+            "label": "St Kitts and Nevis eTA portal (official)",
+            "url": "https://www.knatravelform.kn"
+          },
+          {
+            "label": "SKNIS: visa-free access for Nigerians (Sept 2025)",
+            "url": "https://www.sknis.gov.kn/?p=97174"
+          },
+          {
+            "label": "UK FCDO St Kitts and Nevis entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Saint Kitts and Nevis (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Saint_Kitts_and_Nevis"
+          },
+          {
+            "label": "Jamaica Observer on the reciprocal deal",
+            "url": "https://www.jamaicaobserver.com/2025/09/01/st-kitts-nevis-welcomes-visa-free-travel-nigeria/"
+          },
+          {
+            "label": "UK direct airside transit visa",
+            "url": "https://www.gov.uk/transit-visa/direct-airside-transit-visa"
+          },
+          {
+            "label": "Fare search (Google Flights)",
+            "url": "https://www.google.com/travel/flights"
+          }
+        ]
+      }
+    },
+    {
+      "id": "palau",
+      "name": "Palau",
+      "region": "Pacific",
+      "more": "winter-2027.html#palau",
+      "color": "#00809e",
+      "flightUS": [
+        1400,
+        2400
+      ],
+      "flightNG": [
+        1900,
+        3300
+      ],
+      "hotel": [
+        120,
+        250
+      ],
+      "daily": [
+        90,
+        150
+      ],
+      "extras": [
+        1200,
+        2600
+      ],
+      "package": null,
+      "visa": [
+        0,
+        50
+      ],
+      "scores": {
+        "weather": 5,
+        "visa": 5,
+        "travel": 1,
+        "variety": 3
+      },
+      "leadDays": 14,
+      "leadWhy": "Nothing to file in advance except the free online entry form within 72 hours; leave time to book the few weekly flights.",
+      "events": [],
+      "flags": [
+        "Very few flights: Taipei (China Airlines), Guam (United), Manila (PAL/United)",
+        "NG must avoid Guam (US territory); route via Taipei or Manila airside",
+        "USD 100 Pristine Paradise Environmental Fee is included in the air ticket",
+        "Rock Islands permit about USD 50 per person (more with Jellyfish Lake)",
+        "VOA fee: official pages say free, some aggregators say USD 50 cash; bring cash",
+        "Diving/boat days drive the cost; little to do beyond the sea"
+      ],
+      "entry": {
+        "us": {
+          "kind": "online",
+          "days": 3,
+          "need": "No visa: US citizens can stay up to 1 year under the Compact of Free Association. Complete the free Palau online entry form at palautravel.pw within 72 hours before arrival and show the QR code. Passport valid 6 months, onward or return ticket.",
+          "link": "https://www.palautravel.pw",
+          "short": "No visa, up to 1 year; online entry form 72 h before"
+        },
+        "ng": {
+          "kind": "arrival",
+          "days": 3,
+          "need": "Visa on arrival for 30 days (extendable), open to all nationalities except Bangladesh and Myanmar; official sources list it as free, some secondary sites quote USD 50 cash, so carry cash. Needs a passport valid 6 months, return or onward ticket, hotel booking and proof of funds (about USD 200 per week). Complete the palautravel.pw entry form within 72 hours before arrival. Transit only through Taipei or Manila airside, not Guam.",
+          "link": "https://www.palautravel.pw",
+          "short": "Visa on arrival, 30 days (free or USD 50); online entry form"
+        }
+      },
+      "season": "Dry season: 27-31 C, calmer seas and the best diving visibility of the year.",
+      "route": "STL via LAX/SFO to Taipei then China Airlines, or via Honolulu-Guam on United; PHC-LOS, Gulf carrier to Taipei or Manila, then China Airlines/PAL.",
+      "chartNote": "Dive heaven; far for both",
+      "profile": {
+        "why": "Palau is world-class diving and kayaking among the Rock Islands, in its best season, and the visa side is easy for both passports. The catch is distance and a thin flight network for both travellers, plus boat and dive costs that add up fast.",
+        "extrasWhat": "Rock Islands and Jellyfish Lake permits for two, several boat/snorkel or dive days, a kayak tour, and an inter-island trip to Peleliu.",
+        "route": [
+          "Koror, 3 nights: arrive, Etpison Museum, kayak the Rock Islands.",
+          "Koror (boat days), 4 nights: Milky Way, Jellyfish Lake, Blue Corner/German Channel dives or snorkels.",
+          "Babeldaob, 2 nights: Ngardmau waterfall, Badrulchau stone monoliths, Capitol.",
+          "Peleliu, 2 nights: WWII battlefields and quiet beaches.",
+          "Koror, 3 nights: final reef days, rest before flying (no diving 24 h before)."
+        ],
+        "sources": [
+          {
+            "label": "Palau online entry form (official)",
+            "url": "https://www.palautravel.pw"
+          },
+          {
+            "label": "Pristine Paradise Palau entry requirements",
+            "url": "https://www.pristineparadisepalau.com/travel-entry-requirements"
+          },
+          {
+            "label": "UK FCDO Palau entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/palau/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Palau (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Palau"
+          },
+          {
+            "label": "PAL Manila-Palau route (GMA News)",
+            "url": "https://www.gmanetwork.com/news/money/companies/968482/pal-to-launch-manila-palau-route-on-march-29-2026/story"
+          },
+          {
+            "label": "Flights to Koror (FlightConnections)",
+            "url": "https://www.flightconnections.com/flights-to-koror-ror"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "region": "Pacific",
+      "more": "winter-2027.html#fiji",
+      "color": "#2f5fb3",
+      "flightUS": [
+        1100,
+        1800
+      ],
+      "flightNG": [
+        1900,
+        3100
+      ],
+      "hotel": [
+        110,
+        240
+      ],
+      "daily": [
+        80,
+        130
+      ],
+      "extras": [
+        700,
+        1500
+      ],
+      "package": null,
+      "visa": [
+        0,
+        0
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 5,
+        "travel": 2,
+        "variety": 4
+      },
+      "leadDays": 14,
+      "leadWhy": "No visa for either passport; just book flights and island transfers, and gather bank statement and hotel proof for arrival.",
+      "events": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-02-28",
+          "kind": "bad",
+          "text": "Peak wet and cyclone season (Nov-Apr); storms can cancel ferries and flights"
+        }
+      ],
+      "flags": [
+        "January-February is the hot, wet cyclone season: buy travel insurance",
+        "NG must avoid Australia/NZ (transit visas) and the US; route via Hong Kong or Singapore",
+        "Arrival checks: return ticket, hotel bookings for the whole stay and latest bank statement",
+        "Outer-island resorts and transfers are pricey; the Yasawa ferry pass saves money",
+        "Yellow fever certificate expected for arrivals from Nigeria"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: visitor permit for up to 4 months on arrival. Passport valid at least 6 months from entry, return or onward ticket, accommodation confirmation; the arrival card is handed out on the plane.",
+          "link": "https://www.foreignaffairs.gov.fj/fiji-high-commission-new-zealand/visa-permits-waivers/",
+          "short": "No visa, 4 months; arrival card on the plane"
+        },
+        "ng": {
+          "kind": "none",
+          "days": 0,
+          "need": "No visa: Nigeria is on Fiji's visa-exempt list, with a visitor permit of up to 4 months on arrival. Carry a passport valid at least 6 months from entry, return ticket, confirmation of accommodation for the whole visit and the latest bank statement; entry is at the officer's discretion. Carry the yellow fever certificate. Transit only where no visa is needed (Hong Kong or Singapore airside), not Australia, New Zealand or the US.",
+          "link": "https://www.foreignaffairs.gov.fj/fiji-high-commission-new-zealand/visa-permits-waivers/",
+          "short": "No visa, 4 months; bank statement and hotel proof on arrival"
+        }
+      },
+      "season": "Hot, humid wet season: 26-32 C with heavy showers and the main cyclone risk; still plenty of sunny days.",
+      "route": "STL via LAX or SFO then Fiji Airways nonstop to Nadi; PHC-LOS, Emirates/Qatar/Cathay to Hong Kong or Singapore, then Fiji Airways to Nadi.",
+      "chartNote": "Visa-free both; cyclone season",
+      "profile": {
+        "why": "Fiji is visa-free for both passports, with friendly villages, reef snorkelling and island-hopping through the Mamanucas and Yasawas. The catch is timing: January-February is the wet cyclone season, and the Nigerian traveller faces a very long route through Asia.",
+        "extrasWhat": "The Yasawa Flyer ferry pass or Mamanuca transfers for two, a Sigatoka/Coral Coast day, reef snorkel or dive trips and the Nadi-Suva bus or flight.",
+        "route": [
+          "Nadi/Denarau, 2 nights: arrive, Sabeto mud pools, Garden of the Sleeping Giant.",
+          "Mamanuca Islands, 3 nights: snorkelling, Cloud 9, island beaches.",
+          "Yasawa Islands, 4 nights: Blue Lagoon, Sawa-i-Lau caves, village visit.",
+          "Coral Coast, 3 nights: Sigatoka sand dunes, Kula wildlife park, firewalking show.",
+          "Suva or Pacific Harbour, 2 nights: Fiji Museum, Beqa Lagoon shark dive, fly home from Nadi."
+        ],
+        "sources": [
+          {
+            "label": "Fiji visa-exempt countries (Fiji Foreign Affairs)",
+            "url": "https://www.foreignaffairs.gov.fj/fiji-high-commission-new-zealand/visa-permits-waivers/"
+          },
+          {
+            "label": "Fiji Immigration Department",
+            "url": "https://www.immigration.gov.fj"
+          },
+          {
+            "label": "UK FCDO Fiji entry requirements",
+            "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements"
+          },
+          {
+            "label": "Visa policy of Fiji (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Fiji"
+          },
+          {
+            "label": "Legit.ng: Fiji visa-free list incl. Nigeria (2026)",
+            "url": "https://www.legit.ng/people/1720514-fiji-releases-list-african-countries-citizens-enter-a-visa-2026/"
+          },
+          {
+            "label": "Fare search (Google Flights)",
+            "url": "https://www.google.com/travel/flights"
           }
         ]
       }

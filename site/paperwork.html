@@ -58,6 +58,7 @@
     <div id="paperwork" class="picker" data-trip="winter-2027" hidden>
       <div class="pick-form">
         <label class="field" for="pwStart">First night<input type="date" id="pwStart" min="2027-01-01" max="2027-03-31"></label>
+        <label class="field" for="pwRegion">Region<select id="pwRegion"><option value="all">All regions</option></select></label>
         <label class="pw-check" for="pwHide"><input type="checkbox" id="pwHide"> Hide places that are too late</label>
       </div>
       <div id="pwSummary" class="note" role="status" aria-live="polite"></div>
@@ -67,6 +68,7 @@
         <span class="small" id="pwShareOut" role="status"></span>
       </div>
       <ol id="pwList" class="pick-list"></ol>
+      <div id="pwPager"></div>
       <p class="small">Kinds: <span class="chip g">Nothing before you fly</span> <span class="chip g">At the airport</span> <span class="chip w">Online</span> form or e-visa from home, <span class="chip b">Embassy or consulate</span> in-person visa with an appointment. Every rule, fee and source is on the <a href="winter-2027.html">Winter 2027 page</a>.</p>
     </div>
   </section>
@@ -89,6 +91,7 @@
   </div>
 </footer>
 <script src="theme.js?v=dev"></script>
+<script src="pager.js?v=dev"></script>
 <script src="paperwork.js?v=dev"></script>
 <script src="version.js?v=dev"></script>
 </body>

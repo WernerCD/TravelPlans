@@ -23,7 +23,15 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 TRIP = SITE / "data" / "winter-2027.json"
 NIGHTS = 14
-WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
+WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+CHART_MAX = 20  # the cost chart shows the cheapest 20; the tables and Top 50 show every destination
+
+
+def words(n):
+    if n < 20: return WORDS[n]
+    if n < 100: return TENS[n // 10 - 2] + ("-" + WORDS[n % 10] if n % 10 else "")
+    return str(n)
 KIND = {"none": ("g", "No visa"), "arrival": ("g", "On arrival"), "online": ("w", "Online"), "consulate": ("b", "Embassy visa")}
 
 
@@ -63,7 +71,7 @@ def money(r, exact=False):
 def fig_text(key, doc, F):
     n = len(doc["destinations"])
     if key in ("count", "Count"):
-        w = WORDS[n] if n < len(WORDS) else str(n)
+        w = words(n)
         return w.capitalize() if key == "Count" else w
     did, part = key.split(".", 1)
     if did not in F:
@@ -83,7 +91,7 @@ def chart_rows(doc):
         t = figures(d)["total"]
         rows.append((d["name"], rnd(t[0]), rnd(t[1]), d["color"], kind(d["entry"]["us"]), kind(d["entry"]["ng"]),
                      d["chartNote"], d.get("flightNG") is None))
-    return sorted(rows, key=lambda r: (r[1], r[2]))
+    return sorted(rows, key=lambda r: (r[1], r[2]))[:CHART_MAX]
 
 
 def chart_stamp(doc):
@@ -92,7 +100,7 @@ def chart_stamp(doc):
 
 
 def chart_img(doc, F):
-    rows = sorted(doc["destinations"], key=lambda d: (F[d["id"]]["total"][0], F[d["id"]]["total"][1]))
+    rows = sorted(doc["destinations"], key=lambda d: (F[d["id"]]["total"][0], F[d["id"]]["total"][1]))[:CHART_MAX]
     parts = []
     for d in rows:
         t = money(F[d["id"]]["total"])
@@ -100,7 +108,8 @@ def chart_img(doc, F):
             t += " plus the Nigerian traveller's fare"
         parts.append(f"{d['name']} {t}")
     h = 150 + 64 * len(rows) + 86  # tools/make_gif.py layout
-    alt = "Animated bar chart of rough 14-night totals for two people: " + ", ".join(parts) + "."
+    some = f"the {words(len(rows))} cheapest of {words(len(doc['destinations']))} destinations, " if len(rows) < len(doc["destinations"]) else ""
+    alt = "Animated bar chart of rough 14-night totals for two people, " + some + "cheapest first: " + ", ".join(parts) + "."
     return f'<img src="winter-trip-costs.gif" width="1000" height="{h}" alt="{H.escape(alt, quote=True)}">'
 
 
@@ -129,8 +138,9 @@ def profiles(doc, F):
             cost.append(f"<li>Visas and fees: {money(f['visa'], True)}</li>")
         cost.append(f"<li><b>Total: about {money(f['total'])}</b> (estimate, both travellers)</li>")
         route = "".join(f"<li>{H.escape(s)}</li>" for s in p["route"])
-        out.append(f'''    <article class="card profile" id="{d['id']}" style="--dest: {d['color']}">
-      <h3 class="c-{p['css']}">{H.escape(d['name'])}</h3>
+        h3 = f' class="c-{p["css"]}"' if p.get("css") else ""
+        out.append(f'''    <article class="card profile" id="{d['id']}" data-region="{H.escape(d.get('region', ''))}" style="--dest: {d['color']}">
+      <h3{h3}>{H.escape(d['name'])}</h3>
       <p class="small">{H.escape(p['why'])}</p>
       <div class="cards-2 cards">
         <div class="stack"><h4>Visas</h4><ul class="small">{visa('US passport', e['us'])}{visa('Nigerian passport', e['ng'])}</ul>

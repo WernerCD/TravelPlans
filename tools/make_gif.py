@@ -1,4 +1,4 @@
-"""Animated GIF: rough 14-night cost for 2 people, every destination in the trip JSON, with visa status per passport.
+"""Animated GIF: rough 14-night cost for 2 people, the cheapest build_pages.CHART_MAX destinations in the trip JSON, with visa status per passport.
 Run: python tools/make_gif.py  -> site/winter-trip-costs.gif and site/og.png."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -39,7 +39,7 @@ def x_of(v):
 def frame(shown, progress):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
-    d.text((40, 28), "Two weeks for two: rough total cost", font=F_T, fill=FG)
+    d.text((40, 28), "Two weeks for two: rough total cost" + (f", cheapest {len(DATA)} of {len(_trip['destinations'])}" if len(DATA) < len(_trip["destinations"]) else ""), font=F_T, fill=FG)
     d.text((40, 70), "14 nights, Jan/Feb 2027, flights from St. Louis + Port Harcourt, mid-range hotel. Estimates, not quotes.", font=F_S, fill=MUTED)
     # legend
     lx = 40
