@@ -273,7 +273,7 @@
       "package": null,
       "visa": [
         30,
-        30
+        40
       ],
       "scores": {
         "weather": 5,
@@ -709,7 +709,7 @@
       ],
       "package": null,
       "visa": [
-        30,
+        25,
         50
       ],
       "scores": {
@@ -1215,7 +1215,7 @@
       "route": "STL via Doha, Dubai or Istanbul (Qatar, Emirates, Turkish) to MLE; PHC via Lagos then Doha, Dubai or Addis to MLE.",
       "chartNote": "Free entry; resort prices bite",
       "profile": {
-        "why": "The easiest entry on the list for both passports: free visa on arrival and only an online declaration. The catch is cost: resorts and seaplane transfers add up fast, and there is little to do beyond sea and beach.",
+        "why": "Entry is simple for both passports: free visa on arrival and only an online declaration. The catch is cost: resorts and seaplane transfers add up fast, and there is little to do beyond sea and beach.",
         "extrasWhat": "Speedboat or domestic transfers between atolls, green tax, snorkel and dive trips, a sandbank or manta excursion.",
         "route": [
           "Male and Hulhumale, 1 night: arrive, recover, city walk.",
@@ -1456,7 +1456,7 @@
       "route": "STL via Chicago or Washington on Ethiopian to ADD (or via Europe); PHC via Lagos on Ethiopian nonstop to ADD.",
       "chartNote": "Timkat in January",
       "profile": {
-        "why": "Ethiopian Airlines makes this the easiest place for the two of you to meet, and Timkat falls inside the trip. The catch is security: the Amhara conflict affects Lalibela and Gondar, so the classic northern circuit may need to change.",
+        "why": "Ethiopian Airlines makes this an easy place for the two of you to meet, and Timkat falls inside the trip. The catch is security: the Amhara conflict affects Lalibela and Gondar, so the classic northern circuit may need to change.",
         "extrasWhat": "Domestic Ethiopian Airlines flights on the northern circuit, local guides, church and park fees, a Simien Mountains or Danakil tour.",
         "route": [
           "Addis Ababa, 3 nights: National Museum (Lucy), Merkato, Entoto, coffee ceremony.",
@@ -2260,7 +2260,7 @@
       },
       "season": "Dry season with harmattan haze; hot on the coast (about 31 C), cooler and greener in the Kpalime hills.",
       "route": "STL via Paris (Air France), Brussels, Istanbul or Addis Ababa (Ethiopian/ASKY hub in Lome); PHC via Lagos on ASKY or Air Peace to Lome, or road Lagos-Cotonou-Lome.",
-      "chartNote": "Cheapest; ASKY hub",
+      "chartNote": "ASKY hub; no visa for NG",
       "profile": {
         "why": "Togo is small, cheap and easy to reach (Lome is the ASKY hub, one short hop from Lagos), with hill walks around Kpalime and the Koutammakou villages. The catch: limited sights for 14 nights, harmattan haze, and a yellow fever card for both.",
         "extrasWhat": "Car and driver or bush taxis to Kpalime, Lake Togo and Koutammakou, guides and village fees, and a pirogue to Togoville.",
@@ -2755,7 +2755,7 @@
         "events": "2026-11-29"
       },
       "more": "winter-2027.html#mauritania",
-      "color": "#9a6a00",
+      "color": "#8a4b14",
       "flightUS": [
         1200,
         1900
@@ -2986,7 +2986,7 @@
         "events": "2026-11-29"
       },
       "more": "winter-2027.html#gabon",
-      "color": "#00695c",
+      "color": "#2f6f4f",
       "flightUS": [
         1500,
         2400
@@ -4333,7 +4333,7 @@
         "events": "2026-11-29"
       },
       "more": "winter-2027.html#albania",
-      "color": "#2e7d32",
+      "color": "#7a2e2e",
       "flightUS": [
         850,
         1400
@@ -4394,7 +4394,7 @@
       "route": "STL-Tirana via Istanbul (Turkish), Rome/Vienna/Munich (ITA/Austrian/Lufthansa); PHC-Lagos then Turkish via Istanbul.",
       "chartNote": "Cheap; wet winter",
       "profile": {
-        "why": "Albania is among the cheapest trips on the list, with Ottoman-era UNESCO towns and almost no crowds in winter, and Turkish Airlines makes it one connection from Lagos. The catch is grey, rainy weather and a Nigerian e-visa whose fee and timing are not well documented.",
+        "why": "Albania is a low-cost trip, with Ottoman-era UNESCO towns and almost no crowds in winter, and Turkish Airlines makes it one connection from Lagos. The catch is grey, rainy weather and a Nigerian e-visa whose fee and timing are not well documented.",
         "extrasWhat": "Hire car or private transfers between towns, Butrint and castle tickets, Theth/Ksamil trips if roads are open.",
         "route": [
           "Tirana, 3 nights: Skanderbeg Square, Bunk'Art, Dajti cable car.",
@@ -4441,7 +4441,7 @@
         "events": "2026-11-29"
       },
       "more": "winter-2027.html#singapore",
-      "color": "#6a1b9a",
+      "color": "#b0306a",
       "flightUS": [
         1100,
         1700
@@ -4499,7 +4499,7 @@
         "Nigerian visa only via an ICA-authorised agent or a Singapore citizen/PR local contact",
         "Visa can only be filed within 30 days of arrival: little room to fix a refusal",
         "Yellow fever certificate required for arrivals from Nigeria",
-        "Hotels are the priciest on the list; book early around Chinese New Year"
+        "Hotels are expensive; book early around Chinese New Year"
       ],
       "entry": {
         "us": {

@@ -8,6 +8,7 @@ The JSON is the only place a number, count or destination profile is written. Th
   <!--fig:count-->fourteen<!--/fig-->                 how many costed destinations (Count = capitalised)
   <!--gen:chart-->...<!--/gen-->                      the cost-chart <img> with alt text listing every total
   <!--gen:profiles-->...<!--/gen-->                   a profile card for each destination with a "profile" object
+  <!--gen:links-->...<!--/gen-->                      official visa sites for every destination (entry.*.link)
 
 Run after changing the JSON:   python tools/build_pages.py          (rewrites the marked parts in place)
 CI and check_site.py run:      python tools/build_pages.py --check  (exit 1 if any page is out of date)
@@ -165,11 +166,25 @@ def profiles(doc, F):
     return "\n" + "\n".join(out) + "\n    " if out else "\n    "
 
 
+def links(doc):
+    """Official visa sites for every destination, one row each (entry.us.link / entry.ng.link), A to Z."""
+    def a(e):
+        return f'<a href="{H.escape(e["link"])}" rel="noopener">{H.escape(e["short"])}</a>' if e.get("link") else H.escape(e["short"])
+    rows = "".join(
+        f'\n        <tr><th scope="row" style="--dest: {d["color"]}"><a href="{H.escape(d["more"])}">{H.escape(d["name"])}</a></th>'
+        f'<td data-label="US passport">{a(d["entry"]["us"])}</td><td data-label="Nigerian passport">{a(d["entry"]["ng"])}</td></tr>'
+        for d in sorted(doc["destinations"], key=lambda d: d["name"]))
+    return (f'\n    <div class="tablewrap"><table class="glance"><caption class="sr">Official visa sites for each destination</caption>'
+            f'\n      <thead><tr><th scope="col">Destination</th><th scope="col">US passport</th><th scope="col">Nigerian passport</th></tr></thead>'
+            f'\n      <tbody>{rows}\n      </tbody></table></div>\n    ')
+
+
 def build(text, doc, F):
     def fig(m):
         return f"<!--fig:{m[1]}-->{fig_text(m[1], doc, F)}<!--/fig-->"
     text = re.sub(r"<!--fig:([A-Za-z0-9.]+)-->.*?<!--/fig-->", fig, text, flags=re.S)
     text = re.sub(r"<!--gen:chart-->.*?<!--/gen-->", lambda m: "<!--gen:chart-->" + chart_img(doc, F) + "<!--/gen-->", text, flags=re.S)
+    text = re.sub(r"<!--gen:links-->.*?<!--/gen-->", lambda m: "<!--gen:links-->" + links(doc) + "<!--/gen-->", text, flags=re.S)
     text = re.sub(r"<!--gen:profiles-->.*?<!--/gen-->", lambda m: "<!--gen:profiles-->" + profiles(doc, F) + "<!--/gen-->", text, flags=re.S)
     return text
 

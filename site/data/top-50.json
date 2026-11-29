@@ -1,5 +1,5 @@
 {
- "checked": "28 November 2026",
+ "checked": "29 November 2026",
  "note": "Order is the realism rank for a US + Nigerian passport couple, Jan/Feb 2027. Places with \"plan\" take their visas, season and total from winter-2027.json; the rest are screened (totals are rough estimates: both flights, mid-range hotel, daily costs, 14 nights).",
  "places": [
   {
@@ -14,7 +14,7 @@
    "name": "Senegal",
    "region": "West Africa",
    "verdict": "Strong",
-   "why": "No visa for either passport and the shortest flight from Nigeria",
+   "why": "No visa for either passport and direct flights from Lagos",
    "plan": "senegal",
    "source": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
   },
@@ -22,7 +22,7 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "verdict": "Strong",
-   "why": "Lowest total of the costed places; Nigerian eVisa online, no visa for the US passport",
+   "why": "Low total; Nigerian eVisa online, no visa for the US passport",
    "plan": "malaysia",
    "source": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp"
   },
@@ -51,22 +51,6 @@
    "source": "https://www.ease.gov.cv/"
   },
   {
-   "name": "Cambodia",
-   "region": "Southeast Asia",
-   "verdict": "Possible",
-   "plan": "cambodia",
-   "why": "Great value and weather, but Nigeria is on Cambodia's advance-visa-only list",
-   "source": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm"
-  },
-  {
-   "name": "Japan",
-   "region": "East Asia",
-   "verdict": "Strong",
-   "why": "Most to do and winter suits it; the Nigerian embassy visa takes about 2 to 3 weeks, which is workable",
-   "plan": "japan",
-   "source": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
-  },
-  {
    "name": "Kenya",
    "region": "East Africa",
    "verdict": "Strong",
@@ -86,7 +70,7 @@
    "name": "Tanzania and Zanzibar",
    "region": "East Africa",
    "verdict": "Strong",
-   "why": "Safari plus a beach week in the best season; e-visa for both, the priciest choice",
+   "why": "Safari plus a beach week in the best season; e-visa for both, one of the pricier choices",
    "plan": "tanzania",
    "source": "https://visa.immigration.go.tz/"
   },
@@ -107,20 +91,44 @@
    "source": "https://evisa.bj/"
   },
   {
-   "name": "The Gambia",
-   "region": "West Africa",
-   "verdict": "Possible",
-   "plan": "thegambia",
-   "why": "Best Jan/Feb beach weather and NG visa-free; US visa rule conflicts (plan $100+ cash), indirect flights",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
-  },
-  {
    "name": "Uganda",
    "region": "East Africa",
    "verdict": "Strong",
    "plan": "uganda",
    "why": "Same $50 e-Visa for both; gorillas are the draw and the main cost",
    "source": "https://visas.immigration.go.ug/"
+  },
+  {
+   "name": "Cameroon (Kribi)",
+   "region": "Central Africa",
+   "verdict": "Strong",
+   "plan": "cameroonkribi",
+   "why": "Nigerian enters free and the flight is short; US needs a pricey e-visa and conflict regions must be avoided",
+   "source": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+  },
+  {
+   "name": "Cambodia",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "cambodia",
+   "why": "Great value and weather, but Nigeria is on Cambodia's advance-visa-only list",
+   "source": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm"
+  },
+  {
+   "name": "Japan",
+   "region": "East Asia",
+   "verdict": "Possible",
+   "why": "Most to do and winter suits it; the Nigerian embassy visa takes about 2 to 3 weeks, which is workable",
+   "plan": "japan",
+   "source": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
+  },
+  {
+   "name": "The Gambia",
+   "region": "West Africa",
+   "verdict": "Possible",
+   "plan": "thegambia",
+   "why": "Best Jan/Feb beach weather and NG visa-free; US visa rule conflicts (plan $100+ cash), indirect flights",
+   "source": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
   },
   {
    "name": "São Tomé and Príncipe",
@@ -211,14 +219,6 @@
    "source": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
   },
   {
-   "name": "Cameroon (Kribi)",
-   "region": "Central Africa",
-   "verdict": "Strong",
-   "plan": "cameroonkribi",
-   "why": "Nigerian enters free and the flight is short; US needs a pricey e-visa and conflict regions must be avoided",
-   "source": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
-  },
-  {
    "name": "Liberia",
    "region": "West Africa",
    "verdict": "Possible",
@@ -230,7 +230,7 @@
    "name": "Germany",
    "region": "Europe",
    "verdict": "Possible",
-   "why": "Cheapest of the European options, but the Schengen waiting list makes Jan/Feb doubtful",
+   "why": "Costs less than Italy, but the Schengen waiting list makes Jan/Feb doubtful",
    "plan": "germany",
    "source": "https://nigeria.diplo.de/ng-en/service/visastart"
   },
@@ -383,7 +383,7 @@
    "region": "Europe",
    "verdict": "Possible",
    "plan": "albania",
-   "why": "Cheapest option and one stop via Istanbul; NG e-visa slow and poorly documented, wet winter",
+   "why": "Low cost and one stop via Istanbul; NG e-visa slow and poorly documented, wet winter",
    "source": "https://punetejashtme.gov.al/en/?p=553"
   },
   {

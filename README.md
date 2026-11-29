@@ -28,6 +28,8 @@ Pages hold layout and prose only. Numbers inside prose are markers that `tools/b
 
 **Freshness:** every destination has `checked: {visa, costs, events}` (the date each part was last researched) and the trip file has `staleAfter` (days: visa 30, costs 45, events 60). `site/fresh.js` works out the age in the browser, so the planner, paperwork, when, at-a-glance, Top 50 and profile cards show "Checked <date>" or an amber **Stale** warning on their own as time passes. `python tools/stale_report.py` lists stale parts (`--soon N` looks ahead, `--ids` for a refresh batch); `check_site.py` warns about them without failing and fails on missing or future dates. `add_destinations.py` stamps today on merged entries.
 
+**Checked claims:** a ranking word typed by hand ("the cheapest", "the only place", "shortest flight", "top pick") fails the deploy unless it sits in `<span class="claim" data-claim="rule:id[:scope]">`, which `tools/claims.py` re-checks against the data on every build (rules: cheapest, priciest, nearest, cheaper, novisa, onlynovisa; scope = ids or a region). The JSON may not hold ranking words at all. `check_site.py` also fails when a Strong verdict needs an embassy visa, a Possible place ranks above a Strong one, two destinations share a colour, an event kind is unknown, or a visa-pack fee is above its destination's visa range. `<!--gen:links-->` writes the official visa sites for all destinations. `python tools/check_links.py` checks every external link on demand.
+
 **Long lists are paged** by `site/pager.js` (10, 25 or all, remembered as `travel.pagesize`) with a region filter on every list; `profiles.js` pages the profile cards. The cost chart shows the cheapest 20 (`CHART_MAX` in `build_pages.py`).
 
 ## Data and copyright
@@ -48,6 +50,8 @@ site/            the published site (GitHub Pages serves this folder)
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
   add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
+  claims.py            verifies data-claim spans and bans unchecked ranking words (used by check_site.py)
+  check_links.py       fetches every external link once and lists the ones that fail (on demand)
   stale_report.py      lists destinations whose visa, price or event data is past its staleAfter limit
   research-brief.md    the research brief and entry shape used to cost a destination
   build_pages.py fills figures, counts, chart alt text and profiles in the pages from the JSON (--check for CI)

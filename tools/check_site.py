@@ -196,6 +196,41 @@ for need in ("index.html", "changes.html", "404.html"):
     if not (SITE / need).exists(): errors.append(f"{need}: missing")
 for p in pages: check_page(p)
 
+# --- Consistency rules across the data (2026-11-29): claims in prose, verdicts, ranking order, colours, fees ---
+try:
+    import claims
+    _trip = build_pages.load()
+    _dests = _trip["destinations"]
+    _F = {d["id"]: build_pages.figures(d) for d in _dests}
+    errors.extend(claims.check(SITE, _dests, _F))
+    _by = {d["id"]: d for d in _dests}
+    _places = json.loads((SITE / "data" / "top-50.json").read_text(encoding="utf-8"))["places"]
+    seen_possible = None
+    for rank, pl in enumerate(_places, 1):
+        d = _by.get(pl.get("plan"))
+        if not d: continue
+        heavy = [p for p in ("us", "ng") if d["entry"][p]["kind"] == "consulate"]
+        if pl.get("verdict") == "Strong" and heavy:
+            errors.append(f"top-50.json: {pl['name']} is Strong but needs an embassy visa ({'/'.join(heavy)}): make it Possible")
+        if pl.get("verdict") == "Possible" and not seen_possible: seen_possible = pl["name"]
+        if pl.get("verdict") == "Strong" and seen_possible:
+            errors.append(f"top-50.json: Strong {pl['name']} (#{rank}) ranks below Possible {seen_possible}: Strong places come first")
+    _cols = {}
+    for d in _dests: _cols.setdefault(d["color"].lower(), []).append(d["id"])
+    for c, ids in _cols.items():
+        if len(ids) > 1: errors.append(f"winter-2027.json: colour {c} is shared by {', '.join(ids)} (each destination needs its own)")
+    for d in _dests:
+        for ev in d.get("events", []):
+            if ev.get("kind") not in ("good", "bad", "warn"): errors.append(f"winter-2027.json: {d['id']} event kind '{ev.get('kind')}' (good, bad or warn)")
+    # A visa-pack fee quoted in dollars must fit inside the visa range of every destination that uses the pack
+    for pk in json.loads((SITE / "data" / "visa-pack.json").read_text(encoding="utf-8")).get("packs", []):
+        users = [d for d in _dests if d["entry"]["ng"].get("pack") == pk["id"]]
+        nums = [int(n.replace(",", "")) for n in re.findall(r"(?:US\$|USD ?|(?<![A-Za-z])\$)\s?(\d[\d,]*)", pk.get("fee", ""))]
+        if len(users) == 1 and nums and max(nums) > users[0]["visa"][1]:
+            errors.append(f"visa-pack.json: {pk['id']} fee mentions ${max(nums)}, above {users[0]['id']}'s visa range {users[0]['visa']}")
+except Exception as e:
+    errors.append(f"consistency checks crashed ({type(e).__name__}: {e})")
+
 # Stale data is a warning, not a failure: dates pass on their own, and the pages show it (fresh.js)
 if stale_parts:
     print(f"check_site WARN: {len(stale_parts)} stale part(s), refresh with the travel-planner skill: "

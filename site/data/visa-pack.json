@@ -11,12 +11,12 @@
       "startBy": "As soon as a destination is chosen",
       "steps": [
         "Check both passports are valid at least 6 months past the return date, with 2 or more blank pages.",
-        "Nigerian traveller: find the original yellow fever certificate (Kenya, Senegal, Cape Verde, Tanzania, Thailand, Malaysia, Sri Lanka and Barbados may ask for it).",
+        "Nigerian traveller: find the original yellow fever certificate (most destinations on this site ask for it from arrivals from Nigeria; each profile says which).",
         "Decide who pays for what; if the US partner pays, get 3 months of their bank statements and a signed letter of support (dates, purpose, costs covered).",
         "Nigerian traveller: ask the employer now for a letter confirming the job, salary and approved leave dates.",
         "Buy travel insurance that covers medical care and repatriation (Schengen needs EUR 30,000; Kenya and Tanzania require their own policies).",
         "Hold flight reservations, not paid tickets, until the visa is approved, or buy refundable fares.",
-        "In the last 72 hours: fill in the arrival form the destination uses (Visit Japan Web, TDAC, MDAC, EASE, Barbados travel form)."
+        "In the last 72 hours: fill in the arrival form the destination uses (Visit Japan Web, TDAC, MDAC, EASE, the Barbados travel form, IMUGA, eTravel and others: each profile names its own)."
       ],
       "sources": [
         {
@@ -221,8 +221,8 @@
           "url": "https://web.archive.org/web/20250430000000*/abujape.dfa.gov.ph/consular-services/visa"
         },
         {
-          "label": "Philippine e-Visa FAQ",
-          "url": "https://evisa.gov.ph/frequently-asked-questions"
+          "label": "Philippine e-Visa portal",
+          "url": "https://evisa.gov.ph/"
         },
         {
           "label": "eTravel",
@@ -414,7 +414,7 @@
       "note": "The official evisa.gov.mz portal says Nigerian travellers cannot apply online and must request a visa at the nearest embassy. Old notes saying 'e-visa or on arrival' are out of date.",
       "steps": [
         "Get a yellow fever vaccination and the yellow card.",
-        "Confirm which Mozambican mission handles Nigerian applicants (Abuja, or the nearest alternative) and its current form and fee.",
+        "Confirm which Mozambican mission handles Nigerian applicants (Abuja, or another nearby mission) and its current form and fee.",
         "Book round-trip flights and all accommodation; print the confirmations.",
         "Gather 3 months of bank statements, an employment letter and a cover letter with dates and itinerary.",
         "Fill in the visa form; attach passport (valid 6 months, blank pages) and passport photos.",
