@@ -126,7 +126,13 @@ def checked_text(d):
 
 def profiles(doc, F):
     out = []
-    for d in doc["destinations"]:
+    # Cards follow the Top 50 realism rank (data/top-50.json order), so the profiles read like the ranking
+    try:
+        order = [p.get("plan") for p in json.loads((SITE / "data" / "top-50.json").read_text(encoding="utf-8"))["places"]]
+    except (OSError, ValueError, KeyError):
+        order = []
+    rank = {i: n for n, i in enumerate(order)}
+    for d in sorted(doc["destinations"], key=lambda d: rank.get(d["id"], len(rank))):
         p = d.get("profile")
         if not p:
             continue
@@ -140,15 +146,22 @@ def profiles(doc, F):
             return f'<li><b>{who}:</b> <span class="chip {c}">{lab}</span> {H.escape(x["need"])}{link}</li>'
         events = "".join(f"<li>{H.escape(ev['text'])}</li>" for ev in d.get("events", []))
         flags = "".join(f"<li>{H.escape(x)}</li>" for x in d.get("flags", []))
-        cost = [f"<li>Flights: St. Louis {money(f['flightUS'], True)}; Port Harcourt {money(f['flightNG'], True)}" + "</li>" if f.get("flightNG") else ""]
-        cost.append(f"<li>Hotels: {money(f['hotelN'], True)} a night, <b>{money(f['hotel14'], True)}</b></li>")
-        cost.append(f"<li>Food, local transport, sights: {money(f['dailyN'], True)} a day, <b>{money(f['daily14'], True)}</b></li>")
+        ng_fare = money(f['flightNG'], True) if f.get("flightNG") else "fare not published (not in the total)"
+        cost = [f"<li>Flights: St. Louis {money(f['flightUS'], True)}; Port Harcourt {ng_fare}</li>"]
+        pkg = d.get("package")
+        paid = NIGHTS - (pkg["nights"] if pkg else 0)  # nights not covered by the package (same sums as figures())
+        hp, dp = (d["hotel"][0] * paid, d["hotel"][1] * paid), (d["daily"][0] * paid, d["daily"][1] * paid)
+        cost.append(f"<li>Hotels: {money(f['hotelN'], True)} a night{f' for {paid} nights' if pkg else ''}, <b>{money(hp, True)}</b></li>")
+        cost.append(f"<li>Food, local transport, sights: {money(f['dailyN'], True)} a day{f' for {paid} days' if pkg else ''}, <b>{money(dp, True)}</b></li>")
+        if pkg:
+            cost.append(f"<li>{H.escape(pkg['what'][:1].upper() + pkg['what'][1:])}: <b>{money(f['package'], True)}</b></li>")
         if f.get("extras"):
-            cost.append(f"<li>{H.escape(p.get('extrasWhat', 'Domestic travel'))}: <b>{money(f['extras'], True)}</b></li>")
+            cost.append(f"<li>{H.escape(p.get('extrasWhat', 'Domestic travel').rstrip('. '))}: <b>{money(f['extras'], True)}</b></li>")
         if f.get("visa") and f["visa"] != (0, 0):
             cost.append(f"<li>Visas and fees: {money(f['visa'], True)}</li>")
         cost.append(f"<li><b>Total: about {money(f['total'])}</b> (estimate, both travellers)</li>")
         route = "".join(f"<li>{H.escape(s)}</li>" for s in p["route"])
+        notes = "".join(f"<li>{H.escape(s)}</li>" for s in p.get("notes", []))
         h3 = f' class="c-{p["css"]}"' if p.get("css") else ""
         out.append(f'''    <article class="card profile" id="{d['id']}" data-region="{H.escape(d.get('region', ''))}" style="--dest: {d['color']}">
       <h3{h3}>{H.escape(d['name'])}</h3>
@@ -158,7 +171,7 @@ def profiles(doc, F):
           <h4>Getting there</h4><p class="small">{H.escape(d['route'])}</p>
           <h4>January and February</h4><p class="small">{H.escape(d['season'])}</p>{('<ul class="small">' + events + '</ul>') if events else ''}</div>
         <div class="stack"><h4>Costs for 2, 14 nights</h4><ul class="small">{''.join(cost)}</ul>
-          <h4>Two-week route</h4><ol class="small">{route}</ol>{('<h4>Watch out</h4><ul class="small">' + flags + '</ul>') if flags else ''}</div>
+          <h4>Two-week route</h4><ol class="small">{route}</ol>{('<h4>Watch out</h4><ul class="small">' + flags + '</ul>') if flags else ''}{('<h4>Good to know</h4><ul class="small">' + notes + '</ul>') if notes else ''}</div>
       </div>
       <p class="small fresh-line" data-checked="{H.escape(json.dumps(d.get('checked', {})))}" data-limits="{H.escape(json.dumps(doc.get('staleAfter', {})))}">{checked_text(d)}</p>
       <p class="small sources">Sources: {' · '.join(f'<a href="{H.escape(s["url"])}" rel="noopener">{H.escape(s["label"])}</a>' for s in p.get('sources', []))}</p>

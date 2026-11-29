@@ -18,7 +18,7 @@
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
-      "more": "winter-2027.html#compare",
+      "more": "winter-2027.html#germany",
       "color": "#3b4a63",
       "flightUS": [
         650,
@@ -52,7 +52,7 @@
         "variety": 4
       },
       "leadDays": 90,
-      "leadWhy": "Schengen visa for the Nigerian passport: join the German consulate's appointment waiting list (date order), then up to 15 days processing",
+      "leadWhy": "Schengen visa for the Nigerian passport: join the German consulate's appointment waiting list (date order), then 15 days processing, extendable to 45",
       "events": [
         {
           "from": "2027-02-04",
@@ -75,7 +75,7 @@
         "ng": {
           "kind": "consulate",
           "days": 90,
-          "need": "Schengen visa at the German Consulate General in Lagos: EUR 90; appointments only through an online waiting list in date order, then up to 15 days processing. A Jan/Feb 2027 trip is doubtful.",
+          "need": "Schengen visa at the German Consulate General in Lagos: EUR 90; appointments only through an online waiting list in date order, then 15 days processing, extendable to 45. A Jan/Feb 2027 trip is doubtful.",
           "link": "https://nigeria.diplo.de/ng-en/service/visastart",
           "pack": "schengen-de",
           "short": "Schengen visa, €90; appointment waiting list in Lagos"
@@ -83,7 +83,71 @@
       },
       "season": "Cold, -2 to 4 °C, grey; Carnival early Feb",
       "route": "One stop each; PHC via Frankfurt",
-      "chartNote": "NG Schengen visa, long wait"
+      "chartNote": "NG Schengen visa, long wait",
+      "profile": {
+        "css": "de",
+        "why": "Berlin, Cologne Carnival, the Rhine and Munich with the Alps, all linked by train. The catch is the Nigerian Schengen visa: appointments come from a waiting list, so a January or February trip is doubtful.",
+        "extrasWhat": "No separate extras: rail between cities is counted in the daily costs.",
+        "route": [
+          "Berlin, 4 nights.",
+          "Cologne, 3 nights, for Carnival around Rose Monday (8 Feb 2027).",
+          "The Rhine or Heidelberg, 2 nights.",
+          "Munich and the Alps, 5 nights. All legs by train."
+        ],
+        "notes": [
+          "Ready in time: doubtful for the Nigerian passport; late February at the earliest.",
+          "About 46% of Nigerian Schengen applications were refused in 2024.",
+          "Expect grey skies and 8 to 10 hours of daylight.",
+          "Lufthansa sells Port Harcourt to Frankfurt; January 2027 round trips were listed from about $1,320.",
+          "Also worth adding: the Baden-Baden spas or a ski day at Garmisch."
+        ],
+        "sources": [
+          {
+            "label": "Germany travel (tourism board)",
+            "url": "https://www.germany.travel/en/home.html"
+          },
+          {
+            "label": "German missions in Nigeria (visa)",
+            "url": "https://nigeria.diplo.de/"
+          },
+          {
+            "label": "EU entry rules: EES and ETIAS",
+            "url": "https://travel-europe.europa.eu/"
+          },
+          {
+            "label": "German visa: visa-rules.com",
+            "url": "https://visa-rules.com/visa/ng/de/"
+          },
+          {
+            "label": "German visa: bookforvisa.com",
+            "url": "https://bookforvisa.com/blog/how-to-apply-for-a-schengen-visa-from-nigeria"
+          },
+          {
+            "label": "ETIAS and EES: European Commission",
+            "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en"
+          },
+          {
+            "label": "ETIAS and EES: Euronews",
+            "url": "https://www.euronews.com/travel/2026/07/08/etias-after-ees-chaos-will-europes-new-20-travel-authorisation-system-be-delayed"
+          },
+          {
+            "label": "Fares: Lufthansa Port Harcourt-Frankfurt",
+            "url": "https://www.lufthansa.com/lhg/ng/en/o-d/cy-cy/port-harcourt-frankfurt"
+          },
+          {
+            "label": "Fares: Ratepunk STL-Frankfurt",
+            "url": "https://www.ratepunk.com/flights-from-to/STL/FRA/cheap-flights-from-st-louis-to-frankfurt"
+          },
+          {
+            "label": "ETIAS (European Commission)",
+            "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en"
+          },
+          {
+            "label": "German missions in Nigeria: visa start",
+            "url": "https://nigeria.diplo.de/ng-en/service/visastart"
+          }
+        ]
+      }
     },
     {
       "id": "barbados",
@@ -94,7 +158,7 @@
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
-      "more": "winter-2027.html#compare",
+      "more": "winter-2027.html#barbados",
       "color": "#0f7f86",
       "flightUS": [
         450,
@@ -157,7 +221,66 @@
       },
       "season": "Dry season, 25 to 30 °C",
       "route": "STL one stop; Air Peace Lagos-Barbados nonstop, monthly at best",
-      "chartNote": "Air Peace fare extra; few flights"
+      "chartNote": "Air Peace fare extra; few flights",
+      "profile": {
+        "css": "bb",
+        "why": "Beaches, catamarans and turtles in the dry season, with no visa for either passport. The catch is the flight from Nigeria: Air Peace Lagos to Barbados runs once a month or less, with no winter dates or fares published.",
+        "extrasWhat": "None needed.",
+        "route": [
+          "Fly in: St. Louis one stop; Port Harcourt via a domestic hop to Lagos, then Air Peace nonstop.",
+          "West coast base: calm beaches, catamaran trips and turtles.",
+          "Days out: Harrison's Cave, rum distilleries and the Oistins fish fry.",
+          "Second base on the rugged east coast or the livelier south, with the Holetown Festival in mid-February (suggested)"
+        ],
+        "notes": [
+          "Read the Air Peace flight risks before booking anything.",
+          "An apartment at $150 to $250 a night cuts the hotel cost by about 40% (not in the totals).",
+          "February is peak season for St. Louis fares.",
+          "Ready in time: yes, but limited by the Air Peace dates."
+        ],
+        "sources": [
+          {
+            "label": "Visit Barbados (tourism board)",
+            "url": "https://www.visitbarbados.org/"
+          },
+          {
+            "label": "Barbados online arrival form",
+            "url": "https://www.travelform.gov.bb/"
+          },
+          {
+            "label": "Air Peace Caribbean routes",
+            "url": "https://flyairpeace.com/destinations/international-routes/caribbean/"
+          },
+          {
+            "label": "Barbados: Wikipedia (visa requirements for Nigerians)",
+            "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nigerian_citizens"
+          },
+          {
+            "label": "Air Peace: 2026 guide",
+            "url": "https://flyairpeace.com/blog/lagos-to-the-caribbean-back-travel-between-africa-and-barbados-antigua-with-air-peace-2026-guide/"
+          },
+          {
+            "label": "Air Peace: WIC News",
+            "url": "https://wicnews.com/antigua-barbuda/air-peace-launches-new-antigua-lagos-flight-route"
+          },
+          {
+            "label": "Air Peace: Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Air_Peace"
+          },
+          {
+            "label": "Air Peace: Premium Times",
+            "url": "https://www.premiumtimesng.com/business/business-news/791920-ncaa-urges-air-peace-to-improve-flight-operations.html"
+          },
+          {
+            "label": "Fares: FareCompare STL-Barbados",
+            "url": "https://www.farecompare.com/flights/St_Louis-STL/Barbados-BGI/market.html"
+          },
+          {
+            "label": "Barbados immigration",
+            "url": "https://immigration.gov.bb/pages/visitor.aspx"
+          }
+        ]
+      }
     },
     {
       "id": "japan",
@@ -237,7 +360,86 @@
       },
       "season": "Cold and clear: Tokyo 2 to 10 °C, Hokkaido snow",
       "route": "One stop from STL; PHC 24 h+ via the Gulf",
-      "chartNote": "NG visa ~2-3 weeks"
+      "chartNote": "NG visa ~2-3 weeks",
+      "profile": {
+        "css": "jp",
+        "why": "Winter is a dry, clear season in Japan: good views of Mount Fuji, hot springs, snow in the north and lower hotel prices than spring. The catch is the Nigerian visa through VFS, which must go in during December for a February trip.",
+        "extrasWhat": "Trains, one flight to Sapporo and a ryokan night (the Hakone ryokan upgrade).",
+        "route": [
+          "Tokyo, 5 nights: Asakusa and Senso-ji, Shibuya Crossing, teamLab, Tsukiji outer market, a sumo stable morning practice, a day trip to Nikko or Kamakura.",
+          "Hakone, 2 nights: a ryokan with its own hot spring and a kaiseki dinner, the ropeway over the volcanic valley, Lake Ashi with Fuji behind it.",
+          "Kyoto, 4 nights: Fushimi Inari at sunrise, Kiyomizu-dera, Gion in the evening, Arashiyama bamboo, a day in Nara with the deer.",
+          "Sapporo, 3 nights: snow sculptures at Odori Park, Susukino ice carvings, a day in Otaru or a ski day at Niseko; fly home via Tokyo."
+        ],
+        "notes": [
+          "Not going in Snow Festival week? Swap Sapporo for Kanazawa and the thatched village of Shirakawa-go.",
+          "For an 18 January start apply for the Nigerian visa by about 19 December; for the Snow Festival, by early January.",
+          "Visa file: passport with 2 blank pages, signed form, photo, a flight itinerary with flight numbers and times, recent bank statements; no hotel booking needed; self-employed or not working, add a self-introduction letter.",
+          "If the US traveller is paying, include their bank statement too; the embassy asks for the payer's. The VFS centres close on weekends and Nigerian holidays.",
+          "The visa fee was JPY 3,000 before July 2026. Japan's JPY 3,000 departure tax is already in airline tickets.",
+          "Skip the 14-day Japan Rail Pass (JPY 80,000 each): single tickets plus one flight cost less for this route. Load a Suica or Pasmo card on your phone.",
+          "Sapporo hotel prices double during the festival, so book early. St. Louis fares dip in mid-January.",
+          "Pack for cold: Sapporo is well below freezing; bring shoes with grip for icy pavements. Plum blossoms start in Kyoto in late February."
+        ],
+        "sources": [
+          {
+            "label": "Japan National Tourism Organization",
+            "url": "https://www.japan.travel/en/"
+          },
+          {
+            "label": "Embassy of Japan in Nigeria (visa)",
+            "url": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
+          },
+          {
+            "label": "Visit Japan Web (arrival form)",
+            "url": "https://services.digital.go.jp/en/visit-japan-web/"
+          },
+          {
+            "label": "VFS Japan visa centres in Nigeria",
+            "url": "https://visa.vfsglobal.com/one-pager/japan/nigeria/english/"
+          },
+          {
+            "label": "Tourist visa document checklist (PDF)",
+            "url": "https://visa.vfsglobal.com/one-pager/japan/nigeria/english/pdf/tourist-document-required-guidelines.pdf"
+          },
+          {
+            "label": "Sapporo Snow Festival",
+            "url": "https://www.snowfes.com/"
+          },
+          {
+            "label": "Fares: JAL St. Louis-Tokyo",
+            "url": "https://www.jal.co.jp/flights/en-us/flights-from-saint-louis-1-to-tokyo"
+          },
+          {
+            "label": "2026 Nigeria-Japan visa guide",
+            "url": "https://www.mytravelready.ai/blog/nigeria-japan-visa-guide-2026"
+          },
+          {
+            "label": "Lagos-Tokyo fares (Expedia)",
+            "url": "https://www.expedia.com/cn/lp/flights/los/hnd/lagos-to-tokyo"
+          },
+          {
+            "label": "idealo Lagos-Tokyo",
+            "url": "https://flights.idealo.com/route/Lagos-LOS/Tokyo-TYO/"
+          },
+          {
+            "label": "Departure tax (Japan Times)",
+            "url": "https://www.japantimes.co.jp/news/2026/07/01/japan/tourist-tax-increase/"
+          },
+          {
+            "label": "Rail pass prices",
+            "url": "https://selfguidejapan.com/blog/japan-rail-pass-price-2026"
+          },
+          {
+            "label": "Snow Festival 2027 dates",
+            "url": "https://japancheapo.com/events/sapporo-snow-festival/"
+          },
+          {
+            "label": "Japan visa fees (MOFA)",
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html"
+          }
+        ]
+      }
     },
     {
       "id": "thailand",
@@ -311,7 +513,87 @@
       },
       "season": "Best season: dry, 25 to 32 °C",
       "route": "PHC via Doha; STL one or two stops",
-      "chartNote": "NG e-visa ~3 weeks"
+      "chartNote": "NG e-visa ~3 weeks",
+      "profile": {
+        "css": "th",
+        "why": "January and February are Thailand's top months: dry, sunny and cooler in the north, with temples, food and Andaman beaches in one trip. The catch is the Nigerian e-visa, which needs NDLEA and police clearances first, and the peak-season crowds.",
+        "extrasWhat": "Two domestic flights and the ferries.",
+        "route": [
+          "Bangkok, 3 nights: Grand Palace and Wat Pho, a long-tail boat on the canals, Chinatown street food, a rooftop bar.",
+          "Chiang Mai, 4 nights (one-hour flight from Bangkok): old-city temples, a cooking class, an ethical elephant sanctuary, Doi Inthanon, a day trip to the White Temple in Chiang Rai.",
+          "Krabi and Railay, 4 nights (fly from Chiang Mai): limestone cliffs, kayaking, the four-islands boat trip.",
+          "Koh Lanta, 3 nights: quiet beaches; ferry from Krabi, then fly home from Krabi via Bangkok."
+        ],
+        "notes": [
+          "Use the Andaman coast (Krabi, Koh Lanta) for beaches; it is the drier side in January.",
+          "Both travellers fill in the free Thailand Digital Arrival Card online within 72 hours before landing.",
+          "The Nigerian e-visa is a 60-day visa from the official portal; start six weeks ahead.",
+          "No tourist entry fee is charged yet: the 300 baht plan was shelved and a 450 baht fee was discussed in August 2026 with no start date. Budget about $15 each just in case.",
+          "Temples need covered shoulders and knees. Grab works for taxis. Doi Inthanon is cool, so bring a jacket."
+        ],
+        "sources": [
+          {
+            "label": "Tourism Authority of Thailand",
+            "url": "https://www.tourismthailand.org/"
+          },
+          {
+            "label": "Thai e-visa (official)",
+            "url": "https://www.thaievisa.go.th/"
+          },
+          {
+            "label": "Thailand Digital Arrival Card (official)",
+            "url": "https://tdac.immigration.go.th/"
+          },
+          {
+            "label": "Thailand for Nigerians",
+            "url": "https://visamanager.io/nationalities/thailand-visa-for-nigerians"
+          },
+          {
+            "label": "Thailand 30-day rule",
+            "url": "https://www.legit.ng/world/1731044-thailand-ends-60-day-visa-exemption-2026-what-travellers/"
+          },
+          {
+            "label": "STL fares (American Airlines)",
+            "url": "https://www.aa.com/en-us/flights-from-st-louis-to-bangkok"
+          },
+          {
+            "label": "Swiss STL-Bangkok",
+            "url": "https://www.swiss.com/lhg/us/en/o-d/cy-cy/saint-louis-bangkok"
+          },
+          {
+            "label": "Lagos-Bangkok fares (Expedia)",
+            "url": "https://www.expedia.com/lp/flights/los/bkk/lagos-to-bangkok"
+          },
+          {
+            "label": "Kayak Lagos-Bangkok",
+            "url": "https://www.kayak.com/flight-routes/Lagos-Murtala-Muhammed-LOS/Bangkok-Suvarnabhumi-BKK"
+          },
+          {
+            "label": "Entry rules (Thaiger)",
+            "url": "https://thethaiger.com/guides/visa-information/everything-you-need-to-enter-thailand-in-2024"
+          },
+          {
+            "label": "Entry fee status (Wego)",
+            "url": "https://blog.wego.com/thailand-tourist-entry-fee-2026/"
+          },
+          {
+            "label": "2027 fee plan (VnExpress)",
+            "url": "https://e.vnexpress.net/news/travel/thailand-plans-13-tourist-entry-fee-starting-2027-5110869.html"
+          },
+          {
+            "label": "January weather (Rough Guides)",
+            "url": "https://www.roughguides.com/thailand/when-to-go/january"
+          },
+          {
+            "label": "Coasts in January",
+            "url": "https://thaiest.com/thailand/weather/month/january"
+          },
+          {
+            "label": "Thai embassy Abuja: e-visa requirements",
+            "url": "https://abuja.thaiembassy.org/en/content/thailand-e-visa-application-requirements-2"
+          }
+        ]
+      }
     },
     {
       "id": "vietnam",
@@ -385,7 +667,65 @@
       },
       "season": "North cool, south hot and dry; Tet about 6 Feb",
       "route": "PHC via the Gulf or Addis; STL two stops",
-      "chartNote": "same e-visa both; avoid Tet ~6 Feb"
+      "chartNote": "same e-visa both; avoid Tet ~6 Feb",
+      "profile": {
+        "css": "vn",
+        "why": "Both passports use the same quick online visa, and two weeks runs from Hanoi and Ha Long Bay down to Hoi An, Ho Chi Minh City and a Phu Quoc beach. The catch is Tet around 6 February, when businesses close and transport sells out.",
+        "extrasWhat": "Domestic flights and the Ha Long Bay cruise.",
+        "route": [
+          "Hanoi, 3 nights: Old Quarter, street food, the Temple of Literature, a water-puppet show.",
+          "Ha Long Bay, 1 night: overnight cruise among the limestone islands.",
+          "Hue, 2 nights: the old imperial city and royal tombs; fly or take the train south.",
+          "Hoi An, 3 nights: lantern-lit old town, tailors, cooking classes, An Bang beach, a day at the Marble Mountains near Da Nang.",
+          "Ho Chi Minh City, 3 nights: War Remnants Museum, Cu Chi tunnels, a day trip to the Mekong Delta.",
+          "Phu Quoc, 2 nights: beach to finish, short flight from Ho Chi Minh City."
+        ],
+        "notes": [
+          "Fly into Hanoi and out of Ho Chi Minh City on an open-jaw ticket so you never backtrack.",
+          "Good windows around Tet: mid to late January, or after about 15 February; transport sells out from late January.",
+          "Pack layers: Hanoi can be 12 C and grey while Ho Chi Minh City is 32 C.",
+          "Apply for the e-visa only at the official portal; look-alike sites charge more.",
+          "Cash (dong) is still common; Grab handles taxis and food delivery."
+        ],
+        "sources": [
+          {
+            "label": "Vietnam tourism board",
+            "url": "https://vietnam.travel/"
+          },
+          {
+            "label": "Vietnam e-visa (official portal)",
+            "url": "https://evisa.gov.vn/"
+          },
+          {
+            "label": "Visa policy of Vietnam (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Vietnam"
+          },
+          {
+            "label": "Vietnam for Nigerians",
+            "url": "https://evisas.io/visa-requirements/ng/vn"
+          },
+          {
+            "label": "E-visa for US citizens",
+            "url": "https://hellosafe.com/visa/vietnam-evisa"
+          },
+          {
+            "label": "Lagos-Ho Chi Minh City fares (Skyscanner)",
+            "url": "https://www.skyscanner.com/routes/los/sgn/lagos-to-ho-chi-minh-city.html"
+          },
+          {
+            "label": "STL fares (American Airlines)",
+            "url": "https://www.aa.com/en-us/flights-from-st-louis-to-vietnam"
+          },
+          {
+            "label": "January weather (Rough Guides)",
+            "url": "https://www.roughguides.com/vietnam/when-to-go/january/"
+          },
+          {
+            "label": "Budget (Vietnam Tourism)",
+            "url": "https://www.vietnamtourism.com/en/budget"
+          }
+        ]
+      }
     },
     {
       "id": "kenya",
@@ -396,7 +736,7 @@
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
-      "more": "winter-2027.html#alternatives",
+      "more": "winter-2027.html#kenya",
       "color": "#407832",
       "flightUS": [
         1200,
@@ -462,7 +802,44 @@
       },
       "season": "Dry season, ideal for safari",
       "route": "Kenya Airways Lagos-Nairobi nonstop; STL two stops",
-      "chartNote": "safari is most of the cost"
+      "chartNote": "safari is most of the cost",
+      "profile": {
+        "css": "ke",
+        "why": "A Masai Mara safari in the dry season followed by Diani Beach on the coast, with no visa for the Nigerian passport and a nonstop Kenya Airways flight from Lagos. The catch is cost: the safari is the bulk of the total.",
+        "extrasWhat": "Compulsory travel health insurance (the page counts it in the total).",
+        "route": [
+          "Fly to Nairobi: Kenya Airways nonstop from Lagos; St. Louis two stops.",
+          "Masai Mara safari, 5 nights.",
+          "Diani Beach on the coast.",
+          "Lamu island (old Swahili town, dhow trips), 3 nights instead of more Diani (suggested)"
+        ],
+        "notes": [
+          "Rwanda option: the US passport gets a visa on arrival for $50; the Nigerian passport is visa-free for 30 days.",
+          "Rwanda gorilla permits cost $1,500 a person."
+        ],
+        "sources": [
+          {
+            "label": "Magical Kenya (tourism board)",
+            "url": "https://www.magicalkenya.com/"
+          },
+          {
+            "label": "Kenya eTA (official)",
+            "url": "https://www.etakenya.go.ke/"
+          },
+          {
+            "label": "Kenya eTA exemptions (CDH)",
+            "url": "https://www.cliffedekkerhofmeyr.com/en/news/publications/2025/Sectors/Immigration-Law/immigration-law-alert-24-july-kenya-Kenya-amends-immigration-rules-broadens-eTA-exemptions-for-African-and-other-nationals"
+          },
+          {
+            "label": "Kenya insurance rule",
+            "url": "https://visasnews.com/en/kenya-clarifies-mandatory-travel-insurance-rules-tied-to-the-eta/"
+          },
+          {
+            "label": "Rwanda visas on arrival",
+            "url": "https://support.irembo.gov.rw/en/support/solutions/articles/47001269408-rwandan-visas-on-arrival"
+          }
+        ]
+      }
     },
     {
       "id": "srilanka",
@@ -473,7 +850,7 @@
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
-      "more": "winter-2027.html#alternatives",
+      "more": "winter-2027.html#srilanka",
       "color": "#a15c1d",
       "flightUS": [
         1300,
@@ -531,7 +908,36 @@
       },
       "season": "Best season for the south and west coasts",
       "route": "PHC via Doha or Dubai; STL two stops",
-      "chartNote": "NG needs a sponsored visa"
+      "chartNote": "NG needs a sponsored visa",
+      "profile": {
+        "css": "lk",
+        "why": "Colombo, Sigiriya, Kandy, the tea-country train and the Galle beaches, in the dry season for the south and west coasts and the hill country. The catch is the Nigerian passport: it needs a sponsored visa, a real obstacle.",
+        "extrasWhat": "No separate extras are listed for Sri Lanka.",
+        "route": [
+          "Colombo.",
+          "Sigiriya.",
+          "Kandy.",
+          "The tea-country train through the hill country.",
+          "Galle and the beaches (suggested)"
+        ],
+        "notes": [
+          "Correction of 27 Nov 2026: Sri Lanka turned out not to qualify as an easy option for the Nigerian passport."
+        ],
+        "sources": [
+          {
+            "label": "Sri Lanka Tourism",
+            "url": "https://www.srilanka.travel/"
+          },
+          {
+            "label": "Sri Lanka ETA (official)",
+            "url": "https://www.eta.gov.lk/"
+          },
+          {
+            "label": "Sri Lanka ETA: visa page",
+            "url": "https://www.eta.gov.lk/slvisa/"
+          }
+        ]
+      }
     },
     {
       "id": "senegal",
@@ -598,7 +1004,50 @@
       },
       "season": "Dry, 24 to 30 °C; harmattan haze",
       "route": "Lagos-Dakar direct; STL via New York",
-      "chartNote": "no visa for either"
+      "chartNote": "no visa for either",
+      "profile": {
+        "css": "sn",
+        "why": "Neither passport needs anything, and there are direct flights from Lagos. French-speaking, with music, food and history (Goree Island); the catch is fewer big-name sights than Asia, and beaches that are good rather than Thai-level.",
+        "extrasWhat": "A car and driver between the stops.",
+        "route": [
+          "Dakar, 4 nights, with Goree Island and Lac Rose.",
+          "Saint-Louis, 3 nights.",
+          "The Sine-Saloum delta, 3 nights, by pirogue.",
+          "Saly or Somone beach on the Petite Cote, 4 nights."
+        ],
+        "notes": [
+          "The Nigerian passport uses the ECOWAS lane at Dakar airport.",
+          "From Port Harcourt: hop to Lagos, then Air Peace or Air Senegal to Dakar.",
+          "From St. Louis: Delta via New York, about 2 stops.",
+          "Pairs with Cape Verde: meet in Dakar and fly on together."
+        ],
+        "sources": [
+          {
+            "label": "US State Department: Senegal",
+            "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Senegal.html"
+          },
+          {
+            "label": "Senegal for Nigerians",
+            "url": "https://entrybrief.com/ng-passport/sn/"
+          },
+          {
+            "label": "Senegal for US citizens",
+            "url": "https://www.uspassporthelpguide.com/visas/senegal-visa/"
+          },
+          {
+            "label": "Lagos-Dakar fares (Ratepunk)",
+            "url": "https://www.ratepunk.com/flights-from-to/LOS/DKR/cheap-flights-from-lagos-to-dakar"
+          },
+          {
+            "label": "STL-Dakar fares (Kayak)",
+            "url": "https://www.kayak.com/flight-routes/Lambert-St-Louis-STL/Dakar-Blaise-Diagne-DSS"
+          },
+          {
+            "label": "ECOWAS free movement protocol (PDF)",
+            "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "capeverde",
@@ -674,7 +1123,68 @@
       },
       "season": "Dry, 22 to 26 °C, trade winds; Carnival 7 to 9 Feb",
       "route": "Via Dakar for PHC; STL via Boston and Lisbon",
-      "chartNote": "EASE tax both; NG flies via Dakar"
+      "chartNote": "EASE tax both; NG flies via Dakar",
+      "profile": {
+        "css": "cv",
+        "why": "Atlantic islands with reliable dry winter weather, morna music and the Mindelo Carnival inside the dates. The catch is few flights, so book early, and the EASE airport tax that rose in November 2026.",
+        "extrasWhat": "Inter-island flights and ferries.",
+        "route": [
+          "Praia and Cidade Velha (Santiago), 3 nights.",
+          "Mindelo (Sao Vicente), 4 nights, for Carnival.",
+          "Santo Antao, 2 nights, by ferry, for hiking.",
+          "Sal, 5 nights, for beaches (Boa Vista is the alternative)."
+        ],
+        "notes": [
+          "Pairs well with Senegal: meet in Dakar and fly on together.",
+          "From Lagos, fly to Dakar, then Air Senegal or ASKY to Praia or Sal.",
+          "From St. Louis it is two stops (via Boston and Lisbon on TAP, or via Dakar) and 27 hours or more.",
+          "The 4,400-escudo EASE tax is about $44 a person, at that level since 4 Nov 2026.",
+          "The November 2026 e-visa changes apply to visa-required countries, not ECOWAS.",
+          "Steady trade winds make Sal good for kitesurfing."
+        ],
+        "sources": [
+          {
+            "label": "EASE pre-registration and airport tax (official)",
+            "url": "https://www.ease.gov.cv/"
+          },
+          {
+            "label": "EASE tax rise",
+            "url": "https://visasnews.com/?p=41114"
+          },
+          {
+            "label": "November 2026 rule change",
+            "url": "https://www.legit.ng/world/1742214-cape-verde-updates-visa-rules-raises-airport-security-fee/"
+          },
+          {
+            "label": "Cape Verde for Nigerians",
+            "url": "https://entrybrief.com/ng-passport/cv/"
+          },
+          {
+            "label": "Boston fares (TAP)",
+            "url": "https://www.flytap.com/pt_us/voos-de-boston-para-cabo-verde"
+          },
+          {
+            "label": "Dakar-Praia flights",
+            "url": "https://www.flightsfrom.com/DSS-RAI"
+          },
+          {
+            "label": "Mindelo Carnival 2027",
+            "url": "https://www.thetripverdict.com/mindelo-carnival-cape-verde"
+          },
+          {
+            "label": "Visa policy of Cape Verde (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Cape_Verde"
+          },
+          {
+            "label": "Schengen airport transit visa",
+            "url": "https://www.exteriores.gob.es/Embajadas/accra/en/ServiciosConsulares/Paginas/Consular/Visado-de-transito-aeroportuario.aspx"
+          },
+          {
+            "label": "ECOWAS free movement protocol (PDF)",
+            "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "malaysia",
@@ -756,7 +1266,46 @@
       },
       "season": "West coast driest; east-coast islands shut",
       "route": "PHC via the Gulf or Istanbul; STL 27 h+",
-      "chartNote": "NG eVisa; west coast dry"
+      "chartNote": "NG eVisa; west coast dry",
+      "profile": {
+        "css": "my",
+        "why": "A low total for the trip, easy English, superb food, and Thailand's variety with fewer crowds; no visa for the US passport. The catch is the long flights for the St. Louis traveller, and the Nigerian eVisa should be checked on the official portal.",
+        "extrasWhat": "The page does not itemise Malaysia's extras.",
+        "route": [
+          "Kuala Lumpur, 4 nights, with Batu Caves.",
+          "Melaka, 2 nights.",
+          "Cameron Highlands tea country, 2 nights.",
+          "Penang (George Town), 3 nights.",
+          "Langkawi beaches, 3 nights."
+        ],
+        "notes": [
+          "Sources disagree on the Nigerian eVisa: roughly $25 to $50 and 2 to 10 working days.",
+          "From Port Harcourt: hop to Lagos, then via Doha, Dubai, Addis Ababa or Istanbul.",
+          "From St. Louis it is 2 stops."
+        ],
+        "sources": [
+          {
+            "label": "Malaysia eVisa (official)",
+            "url": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp"
+          },
+          {
+            "label": "Malaysia Digital Arrival Card (official)",
+            "url": "https://imigresen-online.imi.gov.my/mdac/main"
+          },
+          {
+            "label": "eVisa for Nigerians",
+            "url": "https://www.visa-requirements.io/visa-requirements/malaysia/from/nigerian-passport-holders/"
+          },
+          {
+            "label": "Lagos-Kuala Lumpur fares (Expedia)",
+            "url": "https://www.expedia.com/lp/flights/los/kul/lagos-to-kuala-lumpur"
+          },
+          {
+            "label": "Thaipusam 2027",
+            "url": "https://www.officeholidays.com/holidays/malaysia/thaipusam"
+          }
+        ]
+      }
     },
     {
       "id": "tanzania",
@@ -840,7 +1389,74 @@
       },
       "season": "Short dry season; calving; Zanzibar 30 °C",
       "route": "Kenya Airways or Ethiopian from Lagos; STL into Kilimanjaro",
-      "chartNote": "safari + Zanzibar; e-visa both"
+      "chartNote": "safari + Zanzibar; e-visa both",
+      "profile": {
+        "css": "tz",
+        "why": "The big-game safari of a lifetime plus a beach week on Zanzibar, in the right season for both, with an online visa for both passports. The catch is cost: the safari price depends heavily on lodge level and group size.",
+        "extrasWhat": "The Arusha to Zanzibar flight (about $300 to $450) and Tanzania's compulsory insurance ($44 each, which also covers Zanzibar).",
+        "route": [
+          "Fly into Kilimanjaro and go to Arusha.",
+          "Lodge safari, 5 nights: Tarangire, the Serengeti and Ngorongoro Crater.",
+          "Fly from Arusha to Zanzibar: Stone Town, 2 nights.",
+          "East-coast beach on Zanzibar, 6 nights; fly home from Zanzibar."
+        ],
+        "notes": [
+          "Tanzania is cheaper than Kenya's Masai Mara only if you pick a budget camping safari.",
+          "From St. Louis, KLM or Qatar take about 25 hours into Kilimanjaro, home from Zanzibar.",
+          "From Port Harcourt: hop to Lagos, then Kenya Airways via Nairobi or Ethiopian via Addis Ababa.",
+          "The Nigerian e-visa can be applied for online (recommended) or at entry points; the referral clearance ended under Gazette No. 246."
+        ],
+        "sources": [
+          {
+            "label": "Tanzania e-visa (official)",
+            "url": "https://visa.immigration.go.tz/"
+          },
+          {
+            "label": "Zanzibar insurance and visitor portal (official)",
+            "url": "https://visitzanzibar.go.tz/"
+          },
+          {
+            "label": "Tanzania referral change (Premium Times)",
+            "url": "https://www.premiumtimesng.com/foreign/913655-tanzania-removes-nigeria-from-referral-visa-category.html"
+          },
+          {
+            "label": "US e-visa fee",
+            "url": "https://visarun.ai/blog/tanzania-visa-for-us-citizens-2026"
+          },
+          {
+            "label": "Tanzania for Nigerians",
+            "url": "https://entrybrief.com/ng-passport/tz/"
+          },
+          {
+            "label": "Zanzibar insurance",
+            "url": "https://www.tanzaniainvest.com/tourism/zanzibar-introduces-mandatory-travel-insurance-for-tourists"
+          },
+          {
+            "label": "Lodge safari rates",
+            "url": "https://www.safaribookings.com/rates/t55518"
+          },
+          {
+            "label": "Mid-luxury safari rates",
+            "url": "https://www.safaribookings.com/rates/t81264"
+          },
+          {
+            "label": "STL-Kilimanjaro fares (Travelocity)",
+            "url": "https://www.travelocity.com/es/lp/flight-routes/klm-from-lambert-st-louis-intl-to-kilimanjaro-intl/kl/stl/jro"
+          },
+          {
+            "label": "Lagos fares (Kenya Airways)",
+            "url": "https://www.kenya-airways.com/en_ng/flights-from-lagos-to-tanzania"
+          },
+          {
+            "label": "Tanzania removes extra visa clearance (The Citizen)",
+            "url": "https://thecitizen.co.tz/tanzania/news/national/tanzania-removes-extra-visa-clearance-for-nigerians-5611754"
+          },
+          {
+            "label": "Tanzania mainland insurance",
+            "url": "https://www.tanzaniainvest.com/tourism/mainland-mandatory-travel-insurance"
+          }
+        ]
+      }
     },
     {
       "id": "egypt",
@@ -922,7 +1538,58 @@
       },
       "season": "Best of the year: 20 to 26 °C",
       "route": "EgyptAir Lagos-Cairo nonstop; STL one or two stops",
-      "chartNote": "NG embassy visa; Nile cruise"
+      "chartNote": "NG embassy visa; Nile cruise",
+      "profile": {
+        "css": "eg",
+        "why": "The pyramids, Luxor's temples and a Nile cruise in perfect weather, with an affordable nonstop flight from Lagos. The catch is the Nigerian visa: it has to come from the embassy, so apply before booking anything.",
+        "extrasWhat": "Domestic flights, the Abu Simbel trip and site tickets.",
+        "route": [
+          "Cairo and Giza, 4 nights.",
+          "Fly to Aswan, with the trip to Abu Simbel.",
+          "Nile cruise from Aswan to Luxor, 4 nights.",
+          "Luxor, 2 nights.",
+          "The Red Sea (Hurghada), 3 nights."
+        ],
+        "notes": [
+          "EgyptAir flies Lagos to Cairo nonstop in about 5 hours.",
+          "January and February are peak season: Cairo about 20 C, Luxor and Aswan 23 to 26 C, with cool nights.",
+          "The Nile cruise price includes guided temple visits."
+        ],
+        "sources": [
+          {
+            "label": "Egypt e-visa (official)",
+            "url": "https://visa2egypt.gov.eg/"
+          },
+          {
+            "label": "Egypt for Nigerians",
+            "url": "https://entrybrief.com/ng-passport/eg/"
+          },
+          {
+            "label": "Visa-on-arrival list",
+            "url": "https://www.legit.ng/people/1719211-countries-obtain-visa-arrival-and-free-entry-egypt-government-in-22026/"
+          },
+          {
+            "label": "STL-Cairo fares (Kayak)",
+            "url": "https://www.kayak.com/flight-routes/Lambert-St-Louis-STL/Cairo-CAI"
+          },
+          {
+            "label": "Lagos-Cairo fares (Skyscanner)",
+            "url": "https://www.skyscanner.net/routes/los/cai/lagos-to-cairo.html"
+          },
+          {
+            "label": "Nile cruise prices",
+            "url": "https://www.tourradar.com/t/230907"
+          },
+          {
+            "label": "Egypt visa fee rise",
+            "url": "https://visasnews.com/en/egypt-visa-fee-to-rise-to-33-on-january-1-2027/"
+          },
+          {
+            "label": "Visa policy of Egypt (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt"
+          }
+        ]
+      }
     },
     {
       "id": "italy",
@@ -998,7 +1665,53 @@
       },
       "season": "Cool and quiet: Rome 12 to 14 °C; Venice Carnival",
       "route": "STL one stop to Rome; PHC via Istanbul or Brussels",
-      "chartNote": "NG Schengen visa; Venice Carnival"
+      "chartNote": "NG Schengen visa; Venice Carnival",
+      "profile": {
+        "css": "it",
+        "why": "Art, food and history everywhere in the quiet months, with low prices, short queues and Venice Carnival inside a February trip. The catch, as with Germany, is the Nigerian Schengen visa: January is unrealistic, and for February the appointment should be booked now.",
+        "extrasWhat": "Trains between the cities.",
+        "route": [
+          "Rome, 5 nights.",
+          "Florence, 4 nights, with a day trip to Siena or Pisa.",
+          "Venice, 3 nights, for Carnival.",
+          "Milan, 2 nights. Fast trains between them."
+        ],
+        "notes": [
+          "About 46% of Nigerian Schengen applications were refused in 2024.",
+          "The north is colder than Rome.",
+          "From Port Harcourt the connection via Lagos can also go through Frankfurt."
+        ],
+        "sources": [
+          {
+            "label": "Italian Consulate General in Lagos",
+            "url": "https://conslagos.esteri.it/en/"
+          },
+          {
+            "label": "Venice Carnival (official)",
+            "url": "https://www.carnevale.venezia.it/en/"
+          },
+          {
+            "label": "Lagos visa centre (TLScontact)",
+            "url": "https://conslagos.esteri.it/en/?p=3749"
+          },
+          {
+            "label": "Appointment waits",
+            "url": "https://opaige.com/italy-visa-nigeria-2026"
+          },
+          {
+            "label": "STL-Rome fares (KLM)",
+            "url": "https://www.klm.com/en-us/flights-from-st-louis-to-rome"
+          },
+          {
+            "label": "Lagos-Rome fares (Turkish Airlines)",
+            "url": "https://www.turkishairlines.com/en/flights-from-lagos-to-rome"
+          },
+          {
+            "label": "Venice Carnival 2027",
+            "url": "https://www.wearecravingadventure.com/blog/venice-carnival-guide/"
+          }
+        ]
+      }
     },
     {
       "id": "philippines",

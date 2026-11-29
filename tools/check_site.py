@@ -109,7 +109,13 @@ except Exception as e: errors.append(f"chart check crashed ({e})")
 numbers_checked = 0
 try: numbers_checked = check_numbers()
 except Exception as e: errors.append(f"number check crashed ({e})")
-if numbers_checked < 40: errors.append(f"only {numbers_checked} generated figures found; a page layout probably changed")
+# Every destination must reach the main page through generated blocks: one profile card and one official-links row
+_w = (SITE / "winter-2027.html").read_text(encoding="utf-8")
+_n = len(build_pages.load()["destinations"])
+cards = len(re.findall(r'<article class="card profile" id=', _w))
+link_rows = len(re.findall(r'<tr><th scope="row" style="--dest', _w.split("<!--gen:links-->", 1)[-1].split("<!--/gen-->", 1)[0]))
+if cards != _n: errors.append(f"winter-2027.html: {cards} profile cards for {_n} destinations (every destination needs a profile)")
+if link_rows != _n: errors.append(f"winter-2027.html: {link_rows} official-links rows for {_n} destinations")
 
 # --- Visa pack: every checklist complete and sourced; every entry.<passport>.pack points at one -------------
 vp = SITE / "data" / "visa-pack.json"
@@ -237,4 +243,4 @@ if stale_parts:
           + ", ".join(stale_parts[:12]) + (" ..." if len(stale_parts) > 12 else ""))
 if errors:
     print("check_site FAILED:\n  " + "\n  ".join(errors)); sys.exit(1)
-print(f"check_site OK ({len(pages)} pages, {numbers_checked} figures generated from the trip data, all pages up to date)")
+print(f"check_site OK ({len(pages)} pages, {cards} profile cards and {numbers_checked} figures generated from the trip data, all pages up to date)")
