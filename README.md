@@ -26,6 +26,8 @@ Pages hold layout and prose only. Numbers inside prose are markers that `tools/b
 **To change data:** edit the JSON, then run `python tools/build_pages.py` and `python tools/make_gif.py`. `check_site.py` (run by CI) fails if any page or the chart is out of date, or if a cost figure is typed by hand in a comparison table or route.
 **To add or re-research destinations:** research them in the shape `tools/research-brief.md` describes (one JSON array per batch), then `python tools/add_destinations.py batch.json --dry` to validate and without `--dry` to merge: it writes the `winter-2027.json` entry (with a `profile`, so a detail card is generated), the `top-50.json` row (at `top50.rank`) and any Nigerian visa pack. `--refresh` replaces places that already exist. Then run `build_pages.py`, `make_gif.py` and `check_site.py`. The `travel-planner` Claude skill walks through refresh, suggest and add.
 
+**Freshness:** every destination has `checked: {visa, costs, events}` (the date each part was last researched) and the trip file has `staleAfter` (days: visa 30, costs 45, events 60). `site/fresh.js` works out the age in the browser, so the planner, paperwork, when, at-a-glance, Top 50 and profile cards show "Checked <date>" or an amber **Stale** warning on their own as time passes. `python tools/stale_report.py` lists stale parts (`--soon N` looks ahead, `--ids` for a refresh batch); `check_site.py` warns about them without failing and fails on missing or future dates. `add_destinations.py` stamps today on merged entries.
+
 **Long lists are paged** by `site/pager.js` (10, 25 or all, remembered as `travel.pagesize`) with a region filter on every list; `profiles.js` pages the profile cards. The cost chart shows the cheapest 20 (`CHART_MAX` in `build_pages.py`).
 
 ## Data and copyright
@@ -46,6 +48,7 @@ site/            the published site (GitHub Pages serves this folder)
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
   add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
+  stale_report.py      lists destinations whose visa, price or event data is past its staleAfter limit
   research-brief.md    the research brief and entry shape used to cost a destination
   build_pages.py fills figures, counts, chart alt text and profiles in the pages from the JSON (--check for CI)
   check_site.py  page check run by CI before every deploy; also fails if any copied cost figure

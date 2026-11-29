@@ -113,6 +113,16 @@ def chart_img(doc, F):
     return f'<img src="winter-trip-costs.gif" width="1000" height="{h}" alt="{H.escape(alt, quote=True)}">'
 
 
+def checked_text(d):
+    """The static "Checked" line on a profile; profiles.js adds the stale warning in the browser."""
+    import datetime as dt
+    c = d.get("checked", {})
+    def f(s):
+        x = dt.date.fromisoformat(s); return f"{x.day} {x:%b %Y}"
+    parts = [f"{lab} {f(c[k])}" for k, lab in (("visa", "visa rules"), ("costs", "prices"), ("events", "dates and events")) if c.get(k)]
+    return "Last checked: " + " · ".join(parts) if parts else "Last checked: not recorded"
+
+
 def profiles(doc, F):
     out = []
     for d in doc["destinations"]:
@@ -149,6 +159,7 @@ def profiles(doc, F):
         <div class="stack"><h4>Costs for 2, 14 nights</h4><ul class="small">{''.join(cost)}</ul>
           <h4>Two-week route</h4><ol class="small">{route}</ol>{('<h4>Watch out</h4><ul class="small">' + flags + '</ul>') if flags else ''}</div>
       </div>
+      <p class="small fresh-line" data-checked="{H.escape(json.dumps(d.get('checked', {})))}" data-limits="{H.escape(json.dumps(doc.get('staleAfter', {})))}">{checked_text(d)}</p>
       <p class="small sources">Sources: {' · '.join(f'<a href="{H.escape(s["url"])}" rel="noopener">{H.escape(s["label"])}</a>' for s in p.get('sources', []))}</p>
     </article>''')
     return "\n" + "\n".join(out) + "\n    " if out else "\n    "

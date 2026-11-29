@@ -242,3 +242,8 @@ table.t5 .t5-rank { color: var(--muted); font-variant-numeric: tabular-nums; wid
 .pager-info { min-width: 12em; text-align: center; }
 .pager .btn:disabled { opacity: .45; cursor: default; }
 .pager-size select { margin-left: 4px; }
+
+/* Freshness (fresh.js): when each place was last researched */
+.fresh-ok { color: var(--muted); }
+.fresh-mark { font-size: .7rem; padding: 0 6px; vertical-align: middle; white-space: nowrap; }
+.fresh-line { color: var(--muted); }

@@ -65,6 +65,7 @@
       var tr = el('tr'), th = el('th', 'wh-dest'); th.scope = 'row';
       if (d.more) { var a = el('a', null, d.name); a.href = d.more; th.appendChild(a); } else th.textContent = d.name;
       th.style.setProperty('--dest', d.color);
+      var mk = TravelFresh.mark(d, ['visa', 'events']); if (mk) { th.appendChild(document.createTextNode(' ')); th.appendChild(mk); }
       tr.appendChild(th);
       cols.forEach(function (t) {
         var c = cell(d, t, nights, today), td = el('td', 'wh-c ' + c.code + (t === picked ? ' on' : ''));
@@ -115,6 +116,7 @@
     var saved = utc(state().start), cols = weeks();
     // Preselect the week holding the saved start date, if it is in range
     cols.forEach(function (t) { if (saved >= t && saved < t + 7 * DAY) picked = t; });
+    TravelFresh.limits(data);
     pager = TravelPager(document.getElementById('whPager'), render, 'places');
     var regSel = document.getElementById('whRegion');
     TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });

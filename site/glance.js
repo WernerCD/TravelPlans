@@ -60,6 +60,7 @@
       var tr = el('tr'), th = el('th'); th.scope = 'row';
       th.style.setProperty('--dest', d.color);
       var a = el('a', null, d.name); a.href = d.more || '#'; th.appendChild(a);
+      var mk = TravelFresh.mark(d); if (mk) { th.appendChild(document.createTextNode(' ')); th.appendChild(mk); }
       tr.appendChild(th);
       var c = costs(d), total = money(c.total) + (d.flightNG ? '' : ' + Air Peace fare');
       var cells;
@@ -76,7 +77,7 @@
       tb.appendChild(tr);
     });
     table.appendChild(tb);
-    document.getElementById('glCount').textContent = list.length + ' of ' + data.destinations.length + ' destinations';
+    document.getElementById('glCount').textContent = list.length + ' of ' + data.destinations.length + ' destinations. ' + TravelFresh.summary(data.destinations);
     [].forEach.call(document.querySelectorAll('#glViews button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === view)); });
   }
 
@@ -88,6 +89,7 @@
       b.addEventListener('click', function () { view = k; render(); });
       views.appendChild(b);
     });
+    TravelFresh.limits(data);
     pager = TravelPager(document.getElementById('glPager'), render, 'destinations');
     var regSel = document.getElementById('glRegion');
     TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });

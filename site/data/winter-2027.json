@@ -2,11 +2,22 @@
   "trip": "winter-2027",
   "researched": "2026-11-26",
   "note": "All money in USD for both travellers combined. Ranges are [low, high]. Flights are round trips. hotel and daily are per night/day; package covers packageNights of lodging and food. Scores are 1 (worst) to 5 (best) for January/February. leadDays = days before departure the slower passport's paperwork should start.",
+  "staleAfter": {
+    "visa": 30,
+    "costs": 45,
+    "events": 60
+  },
+  "staleNote": "checked = when each part of a destination was last researched (YYYY-MM-DD); staleAfter = days before the pages flag that part as stale.",
   "destinations": [
     {
       "id": "germany",
       "name": "Germany",
       "region": "Europe",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#compare",
       "color": "#3b4a63",
       "flightUS": [
@@ -78,6 +89,11 @@
       "id": "barbados",
       "name": "Barbados",
       "region": "Caribbean",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#compare",
       "color": "#0f7f86",
       "flightUS": [
@@ -147,6 +163,11 @@
       "id": "japan",
       "name": "Japan",
       "region": "East Asia",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#japan",
       "color": "#b5363a",
       "flightUS": [
@@ -222,6 +243,11 @@
       "id": "thailand",
       "name": "Thailand",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#thailand",
       "color": "#7e57c2",
       "flightUS": [
@@ -291,6 +317,11 @@
       "id": "vietnam",
       "name": "Vietnam",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#vietnam",
       "color": "#a8326e",
       "flightUS": [
@@ -360,6 +391,11 @@
       "id": "kenya",
       "name": "Kenya",
       "region": "East Africa",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#alternatives",
       "color": "#407832",
       "flightUS": [
@@ -432,6 +468,11 @@
       "id": "srilanka",
       "name": "Sri Lanka",
       "region": "South Asia",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#alternatives",
       "color": "#a15c1d",
       "flightUS": [
@@ -496,6 +537,11 @@
       "id": "senegal",
       "name": "Senegal",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#senegal",
       "color": "#9a6a00",
       "flightUS": [
@@ -558,6 +604,11 @@
       "id": "capeverde",
       "name": "Cape Verde",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#capeverde",
       "color": "#1d5fa8",
       "flightUS": [
@@ -629,6 +680,11 @@
       "id": "malaysia",
       "name": "Malaysia",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-26",
+        "events": "2026-11-26"
+      },
       "more": "winter-2027.html#malaysia",
       "color": "#5c6b00",
       "flightUS": [
@@ -706,6 +762,11 @@
       "id": "tanzania",
       "name": "Tanzania",
       "region": "East Africa",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-27",
+        "events": "2026-11-27"
+      },
       "more": "winter-2027.html#tanzania",
       "color": "#00695c",
       "flightUS": [
@@ -785,6 +846,11 @@
       "id": "egypt",
       "name": "Egypt",
       "region": "North Africa",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-27",
+        "events": "2026-11-27"
+      },
       "more": "winter-2027.html#egypt",
       "color": "#8b5e3c",
       "flightUS": [
@@ -862,6 +928,11 @@
       "id": "italy",
       "name": "Italy",
       "region": "Europe",
+      "checked": {
+        "visa": "2026-11-27",
+        "costs": "2026-11-27",
+        "events": "2026-11-27"
+      },
       "more": "winter-2027.html#italy",
       "color": "#6a1b9a",
       "flightUS": [
@@ -933,6 +1004,11 @@
       "id": "philippines",
       "name": "Philippines",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-28",
+        "costs": "2026-11-28",
+        "events": "2026-11-28"
+      },
       "more": "winter-2027.html#philippines",
       "color": "#0b5fa5",
       "flightUS": [
@@ -1066,6 +1142,11 @@
       "id": "maldives",
       "name": "Maldives",
       "region": "Indian Ocean",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#maldives",
       "color": "#0e7490",
       "flightUS": [
@@ -1175,6 +1256,11 @@
       "id": "cambodia",
       "name": "Cambodia",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#cambodia",
       "color": "#b45309",
       "flightUS": [
@@ -1290,6 +1376,11 @@
       "id": "ethiopia",
       "name": "Ethiopia",
       "region": "East Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#ethiopia",
       "color": "#15803d",
       "flightUS": [
@@ -1410,6 +1501,11 @@
       "id": "uganda",
       "name": "Uganda",
       "region": "East Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#uganda",
       "color": "#7c3aed",
       "flightUS": [
@@ -1525,6 +1621,11 @@
       "id": "djibouti",
       "name": "Djibouti",
       "region": "East Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#djibouti",
       "color": "#be123c",
       "flightUS": [
@@ -1642,6 +1743,11 @@
       "id": "madagascar",
       "name": "Madagascar",
       "region": "Indian Ocean",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#madagascar",
       "color": "#4d7c0f",
       "flightUS": [
@@ -1752,6 +1858,11 @@
       "id": "cotedivoire",
       "name": "Côte d'Ivoire",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#cotedivoire",
       "color": "#c0560f",
       "flightUS": [
@@ -1850,6 +1961,11 @@
       "id": "benin",
       "name": "Benin",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#benin",
       "color": "#1e7a46",
       "flightUS": [
@@ -1959,6 +2075,11 @@
       "id": "thegambia",
       "name": "The Gambia",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#thegambia",
       "color": "#1f5fa8",
       "flightUS": [
@@ -2067,6 +2188,11 @@
       "id": "togo",
       "name": "Togo",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#togo",
       "color": "#8a6d08",
       "flightUS": [
@@ -2169,6 +2295,11 @@
       "id": "sierraleone",
       "name": "Sierra Leone",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#sierraleone",
       "color": "#6c3483",
       "flightUS": [
@@ -2264,6 +2395,11 @@
       "id": "liberia",
       "name": "Liberia",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#liberia",
       "color": "#a93226",
       "flightUS": [
@@ -2370,6 +2506,11 @@
       "id": "saotomeandprincipe",
       "name": "São Tomé and Príncipe",
       "region": "Central Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#saotomeandprincipe",
       "color": "#1f7a4d",
       "flightUS": [
@@ -2480,6 +2621,11 @@
       "id": "guineabissau",
       "name": "Guinea-Bissau (Bijagós)",
       "region": "West Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#guineabissau",
       "color": "#b5651d",
       "flightUS": [
@@ -2603,6 +2749,11 @@
       "id": "mauritania",
       "name": "Mauritania",
       "region": "North Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#mauritania",
       "color": "#9a6a00",
       "flightUS": [
@@ -2717,6 +2868,11 @@
       "id": "cameroonkribi",
       "name": "Cameroon (Kribi)",
       "region": "Central Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#cameroonkribi",
       "color": "#2e7d32",
       "flightUS": [
@@ -2824,6 +2980,11 @@
       "id": "gabon",
       "name": "Gabon",
       "region": "Central Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#gabon",
       "color": "#00695c",
       "flightUS": [
@@ -2935,6 +3096,11 @@
       "id": "equatorialguinea",
       "name": "Equatorial Guinea",
       "region": "Central Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#equatorialguinea",
       "color": "#1565c0",
       "flightUS": [
@@ -3042,6 +3208,11 @@
       "id": "zambia",
       "name": "Zambia (Victoria Falls)",
       "region": "Southern Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#zambia",
       "color": "#1f7a3a",
       "flightUS": [
@@ -3142,6 +3313,11 @@
       "id": "zimbabwe",
       "name": "Zimbabwe",
       "region": "Southern Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#zimbabwe",
       "color": "#8a6d1f",
       "flightUS": [
@@ -3238,6 +3414,11 @@
       "id": "botswana",
       "name": "Botswana",
       "region": "Southern Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#botswana",
       "color": "#5b4a9e",
       "flightUS": [
@@ -3346,6 +3527,11 @@
       "id": "namibia",
       "name": "Namibia",
       "region": "Southern Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#namibia",
       "color": "#b0452f",
       "flightUS": [
@@ -3443,6 +3629,11 @@
       "id": "mozambique",
       "name": "Mozambique",
       "region": "Southern Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#mozambique",
       "color": "#0f7f7a",
       "flightUS": [
@@ -3551,6 +3742,11 @@
       "id": "angola",
       "name": "Angola",
       "region": "Central Africa",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#angola",
       "color": "#9e1b32",
       "flightUS": [
@@ -3653,6 +3849,11 @@
       "id": "qatar",
       "name": "Qatar",
       "region": "Middle East",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#qatar",
       "color": "#7a1f3d",
       "flightUS": [
@@ -3775,6 +3976,11 @@
       "id": "bahrain",
       "name": "Bahrain",
       "region": "Middle East",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#bahrain",
       "color": "#c0392b",
       "flightUS": [
@@ -3891,6 +4097,11 @@
       "id": "bhutan",
       "name": "Bhutan",
       "region": "South Asia",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#bhutan",
       "color": "#b85c00",
       "flightUS": [
@@ -4008,6 +4219,11 @@
       "id": "kazakhstan",
       "name": "Kazakhstan",
       "region": "Central Asia",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#kazakhstan",
       "color": "#00799a",
       "flightUS": [
@@ -4111,6 +4327,11 @@
       "id": "albania",
       "name": "Albania",
       "region": "Europe",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#albania",
       "color": "#2e7d32",
       "flightUS": [
@@ -4214,6 +4435,11 @@
       "id": "singapore",
       "name": "Singapore",
       "region": "Southeast Asia",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#singapore",
       "color": "#6a1b9a",
       "flightUS": [
@@ -4341,6 +4567,11 @@
       "id": "colombia",
       "name": "Colombia",
       "region": "South America",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#colombia",
       "color": "#a87400",
       "flightUS": [
@@ -4468,6 +4699,11 @@
       "id": "trinidadandtobago",
       "name": "Trinidad and Tobago",
       "region": "Caribbean",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#trinidadandtobago",
       "color": "#c8102e",
       "flightUS": [
@@ -4590,6 +4826,11 @@
       "id": "dominica",
       "name": "Dominica",
       "region": "Caribbean",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#dominica",
       "color": "#1b7f3a",
       "flightUS": [
@@ -4705,6 +4946,11 @@
       "id": "stkittsandnevis",
       "name": "St Kitts and Nevis",
       "region": "Caribbean",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#stkittsandnevis",
       "color": "#6a3d9a",
       "flightUS": [
@@ -4821,6 +5067,11 @@
       "id": "palau",
       "name": "Palau",
       "region": "Pacific",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#palau",
       "color": "#00809e",
       "flightUS": [
@@ -4926,6 +5177,11 @@
       "id": "fiji",
       "name": "Fiji",
       "region": "Pacific",
+      "checked": {
+        "visa": "2026-11-29",
+        "costs": "2026-11-29",
+        "events": "2026-11-29"
+      },
       "more": "winter-2027.html#fiji",
       "color": "#2f5fb3",
       "flightUS": [
@@ -5033,6 +5289,5 @@
         ]
       }
     }
-  ],
-  "visaChecked": "2026-11-27"
+  ]
 }

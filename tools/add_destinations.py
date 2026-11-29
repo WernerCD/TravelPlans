@@ -8,15 +8,16 @@ Input: one or more JSON files, each an array of entries in the shape described i
   python tools/add_destinations.py research/*.json --refresh  also REPLACE places that already exist (re-research)
 
 A new place goes into data/top-50.json at top50.rank (1-based; default: the end), and into winter-2027.json with
-more = winter-2027.html#<id> (its generated profile). On --refresh an existing entry is replaced field by field;
+more = winter-2027.html#<id> (its generated profile). Each merged entry gets checked = today for visa, costs and events (override with a "checked" object in the
+batch, e.g. only {"visa": "..."} when only visas were re-checked). On --refresh an existing entry is replaced field by field;
 its "more" link and profile css are kept. Afterwards run: python tools/build_pages.py; python tools/make_gif.py;
 python tools/check_site.py.
 """
-import json, re, sys
+import datetime, json, re, sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parents[1] / "site" / "data"
-KEYS = ['id', 'name', 'region', 'more', 'color', 'flightUS', 'flightNG', 'hotel', 'daily', 'extras', 'package', 'visa', 'scores',
+KEYS = ['id', 'name', 'region', 'checked', 'more', 'color', 'flightUS', 'flightNG', 'hotel', 'daily', 'extras', 'package', 'visa', 'scores',
         'leadDays', 'leadWhy', 'events', 'flags', 'entry', 'season', 'route', 'chartNote', 'profile']
 
 
@@ -81,6 +82,12 @@ def main(argv):
                 x['profile'].pop('css', None)
                 if old and (old.get('profile') or {}).get('css'): x['profile']['css'] = old['profile']['css']
             x.setdefault('events', []); x.setdefault('flags', []); x.setdefault('package', None)
+            # Freshness: a researched entry is checked today unless the batch says otherwise (fresh.js, check_site)
+            today = datetime.date.today().isoformat()
+            if x.get('checked'):  # only the parts the batch names were re-checked; the rest keep their old dates
+                x['checked'] = {**((old or {}).get('checked') or {}), **x['checked']}
+            else:
+                x['checked'] = {k: today for k in ('visa', 'costs', 'events')}
             if old and not x.get('profile') and old.get('profile'): x['profile'] = old['profile']
             if not old or x.get('profile') or old.get('profile'): check(x, n, probs)
             if pack:

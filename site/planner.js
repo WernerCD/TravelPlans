@@ -203,6 +203,7 @@
         if (utc(ev.from) < end && utc(ev.to) >= start) meta.appendChild(el('span', 'chip ' + (ev.kind === 'good' ? 'g' : ev.kind === 'bad' ? 'b' : 'w'), ev.text));
       });
       (d.flags || []).forEach(function (f) { meta.appendChild(el('span', 'chip w', f)); });
+      meta.appendChild(TravelFresh.chip(d)); // when this place was last researched; amber once stale
       li.appendChild(meta);
       li.appendChild(panel(d, start, end, today));
       list.appendChild(li);
@@ -262,6 +263,7 @@
 
   fetch('data/' + TRIP + '.json?v=dev').then(function (r) { return r.json(); }).then(function (j) {
     data = j; root.hidden = false; document.getElementById('pickFallback').hidden = true;
+    TravelFresh.limits(data);
     pager = TravelPager(document.getElementById('pickPager'), render, 'places');
     var regSel = document.getElementById('pRegion');
     TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });

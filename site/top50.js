@@ -28,7 +28,7 @@
       var r = { rank: i + 1, name: p.name, region: p.region, verdict: p.verdict, why: p.why, source: p.source };
       var d = p.plan && byId[p.plan];
       if (d) {
-        r.color = d.color; r.link = d.more; r.us = d.entry.us.short; r.ng = d.entry.ng.short; r.kind = d.entry.ng.kind;
+        r.d = d; r.color = d.color; r.link = d.more; r.us = d.entry.us.short; r.ng = d.entry.ng.short; r.kind = d.entry.ng.kind;
         r.weather = d.season; r.total = total(d); r.costed = true;
         if (/^No visa/.test(r.ng)) r.kind = 'none';
       } else {
@@ -69,6 +69,7 @@
       var name = r.link ? el('a', null, r.name) : el('span', null, r.name);
       if (r.link) name.href = r.link;
       th.appendChild(name);
+      var mk = r.d && TravelFresh.mark(r.d); if (mk) { th.appendChild(document.createTextNode(' ')); th.appendChild(mk); }
       th.appendChild(el('span', 't5-region', r.region));
       tr.appendChild(th);
       var ng = el('td'), k = KIND[r.kind] || KIND.online;
@@ -99,6 +100,7 @@
     top.places.forEach(function (p) { if (regions.indexOf(p.region) < 0) regions.push(p.region); });
     var sel = document.getElementById('t5Region');
     regions.sort().forEach(function (g) { var o = el('option', null, g); o.value = g; sel.appendChild(o); });
+    TravelFresh.limits(trip);
     pager = TravelPager(document.getElementById('t5Pager'), render, 'places');
     ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy'].forEach(function (id) {
       document.getElementById(id).addEventListener('change', function () { pager.first(); render(); });

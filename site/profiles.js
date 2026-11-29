@@ -32,6 +32,14 @@
   region.addEventListener('change', function () { pager.first(); render(); });
   find.addEventListener('input', function () { pager.first(); render(); });
   window.addEventListener('hashchange', fromHash);
+  // Stale warnings on the generated "Checked" line of each card (dates and limits written by build_pages.py)
+  if (window.TravelFresh) [].forEach.call(document.querySelectorAll('#profiles .fresh-line'), function (p) {
+    try {
+      TravelFresh.limits({ staleAfter: JSON.parse(p.dataset.limits) });
+      var d = { checked: JSON.parse(p.dataset.checked) };
+      if (TravelFresh.stale(d).length) { p.insertBefore(document.createTextNode(' '), p.firstChild); p.insertBefore(TravelFresh.chip(d), p.firstChild); }
+    } catch (e) { /* malformed attribute: leave the plain dates */ }
+  });
   tools.hidden = false;
   render();
   fromHash();

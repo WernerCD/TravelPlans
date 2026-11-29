@@ -93,6 +93,8 @@
       var n = pending[0];
       sum.appendChild(el('p', 'small', 'Next deadline: ' + n.r.d.name + ', ' + (n.a.p === 'us' ? 'US' : 'Nigerian') + ' passport, start by ' + fmt(n.a.by, true) + '.'));
     } else sum.appendChild(el('p', 'small', 'No paperwork is still open for these dates.'));
+    var staleN = rows.filter(function (r) { return TravelFresh.stale(r.d, ['visa']).length; }).length;
+    if (staleN) sum.appendChild(el('p', 'small', '⚠ ' + staleN + ' of ' + rows.length + ' places have visa rules older than ' + TravelFresh.limits().visa + ' days: re-check them on the official site.'));
 
     var list = document.getElementById('pwList');
     list.textContent = '';
@@ -105,6 +107,7 @@
       var name = el('span', 'pick-name');
       if (r.d.more) { var a = el('a', null, r.d.name); a.href = r.d.more; name.appendChild(a); } else name.textContent = r.d.name;
       head.appendChild(name);
+      head.appendChild(TravelFresh.chip(r.d, ['visa']));
       head.appendChild(el('span', 'pw-overall ' + r.worst.status, r.worst.status === 'late' ? 'Not safe for these dates' : r.worst.status === 'free' ? 'No paperwork' : 'Possible'));
       li.appendChild(head);
       r.acts.forEach(function (a) {
@@ -143,7 +146,9 @@
     data = j;
     var input = document.getElementById('pwStart');
     input.value = fromHash() || saved().start || DEFAULT_START;
-    if (data.visaChecked) document.getElementById('pwChecked').textContent = fmt(utc(data.visaChecked), true);
+    TravelFresh.limits(data);
+    var vd = data.destinations.map(function (d) { return (d.checked || {}).visa; }).filter(Boolean).sort();
+    if (vd.length) document.getElementById('pwChecked').textContent = vd[0] === vd[vd.length - 1] ? TravelFresh.fmt(vd[0]) : 'between ' + TravelFresh.fmt(vd[0]) + ' and ' + TravelFresh.fmt(vd[vd.length - 1]);
     pager = TravelPager(document.getElementById('pwPager'), render, 'places');
     var regSel = document.getElementById('pwRegion');
     TravelPager.regions(regSel, data.destinations, function (d) { return d.region; });

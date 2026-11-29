@@ -32,8 +32,8 @@ def check_page(f):
         if rel.endswith("/") or not rel: continue
         if not (SITE / rel).exists(): errors.append(f"{name}: links missing file {ref}")
 
-import json
-pack_refs = []
+import json, datetime
+pack_refs, stale_parts = [], []
 for j in SITE.rglob("*.json"):
     try:
         doc = json.loads(j.read_text(encoding="utf-8"))
@@ -51,6 +51,16 @@ for j in SITE.rglob("*.json"):
                 if not e.get("need"): errors.append(f"{j.name}: {d['id']} entry.{p} has no need text")
                 if not e.get("short") or len(e["short"]) > 80: errors.append(f"{j.name}: {d['id']} entry.{p} needs a short summary (80 characters at most) for the at-a-glance table")
                 if e.get("pack"): pack_refs.append((d["id"], p, e["pack"]))
+            # Freshness: every destination records when each part was last researched (fresh.js warns when stale)
+            ck = d.get("checked") or {}
+            for part in ("visa", "costs", "events"):
+                try:
+                    when = datetime.date.fromisoformat(ck.get(part, ""))
+                    if when > datetime.date.today(): errors.append(f"{j.name}: {d['id']} checked.{part} {when} is in the future")
+                    elif (datetime.date.today() - when).days > doc.get("staleAfter", {}).get(part, 10**6):
+                        stale_parts.append(f"{d['id']}.{part} ({(datetime.date.today() - when).days} days)")
+                except ValueError:
+                    errors.append(f"{j.name}: {d['id']} needs checked.{part} as YYYY-MM-DD")
     except Exception as e: errors.append(f"{j.relative_to(SITE)}: bad JSON ({e})")
 
 # --- Numbers: the JSON is the only place a figure is written. tools/build_pages.py fills every
@@ -186,6 +196,10 @@ for need in ("index.html", "changes.html", "404.html"):
     if not (SITE / need).exists(): errors.append(f"{need}: missing")
 for p in pages: check_page(p)
 
+# Stale data is a warning, not a failure: dates pass on their own, and the pages show it (fresh.js)
+if stale_parts:
+    print(f"check_site WARN: {len(stale_parts)} stale part(s), refresh with the travel-planner skill: "
+          + ", ".join(stale_parts[:12]) + (" ..." if len(stale_parts) > 12 else ""))
 if errors:
     print("check_site FAILED:\n  " + "\n  ".join(errors)); sys.exit(1)
 print(f"check_site OK ({len(pages)} pages, {numbers_checked} figures generated from the trip data, all pages up to date)")
