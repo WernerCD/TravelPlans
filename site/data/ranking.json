@@ -611,13 +611,13 @@
    "region": "Europe",
    "verdict": "Possible",
    "plan": "turkey",
-   "score": 65.8,
+   "score": 65.6,
    "parts": {
     "ng": 10,
     "us": 10,
     "travel": 20,
     "weather": 6,
-    "cost": 9.8,
+    "cost": 9.6,
     "variety": 10,
     "adjust": 0
    },
@@ -1049,13 +1049,13 @@
    "region": "South Asia",
    "verdict": "Possible",
    "plan": "india",
-   "score": 58.7,
+   "score": 58.3,
    "parts": {
     "ng": 5,
     "us": 7,
     "travel": 12,
     "weather": 15,
-    "cost": 9.7,
+    "cost": 9.3,
     "variety": 10,
     "adjust": 0
    },
@@ -1627,13 +1627,13 @@
    "region": "Southern Africa",
    "verdict": "Possible",
    "plan": "lesotho",
-   "score": 48.0,
+   "score": 48.1,
    "parts": {
     "ng": 10,
     "us": 10,
     "travel": 8,
     "weather": 9,
-    "cost": 8.0,
+    "cost": 8.1,
     "variety": 6,
     "adjust": -3
    },
@@ -1769,13 +1769,13 @@
    "region": "Caribbean",
    "verdict": "Possible",
    "plan": "jamaica",
-   "score": 41.7,
+   "score": 41.6,
    "parts": {
     "ng": 5,
     "us": 10,
     "travel": 4,
     "weather": 15,
-    "cost": 7.7,
+    "cost": 7.6,
     "variety": 10,
     "adjust": -10
    },

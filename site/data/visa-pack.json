@@ -34,8 +34,8 @@
       "short": "Thailand",
       "title": "Thailand e-Visa (tourist)",
       "color": "#7e57c2",
-      "where": "Online at thaievisa.go.th, under the Royal Thai Embassy in Abuja (online only since 1 Jan 2025)",
-      "fee": "About 1,000 THB (~$30 to $40), paid online, not refundable (unconfirmed: the embassy doesn't publish it)",
+      "where": "Online at thaievisa.go.th, under the Royal Thai Embassy in Abuja (online since 1 Jan 2025; no paper applications)",
+      "fee": "About 1,000 THB (~$30), or 65,000 naira (~$45) per a secondary site citing an Abuja embassy fee notice of 18 Nov 2024; paid online by international Visa/Mastercard, not refundable. Unconfirmed: the embassy does not publish the amount online, so take the figure the portal shows at payment.",
       "time": "Usually 15 business days; some cases 4 to 6 weeks",
       "startBy": "About 6 weeks before the first night, because of the two Nigerian clearances",
       "steps": [
@@ -56,7 +56,7 @@
           "url": "https://abuja.thaiembassy.org/th/content/thailand-e-visa-application-requirements"
         },
         {
-          "label": "Thai MFA tourist visa list",
+          "label": "Royal Thai Embassy Kuala Lumpur tourist visa list (NDLEA rule for Nigerians)",
           "url": "https://image.mfa.go.th/mfa/0/n3gTFT2TOE/Visa_Requirements/Tourist_Visa_-_List.pdf"
         },
         {
@@ -105,8 +105,8 @@
       "title": "Egypt tourist visa (embassy)",
       "color": "#8b5e3c",
       "where": "In person at the Egyptian embassy in Abuja or the consulate general in Lagos (no e-visa or visa on arrival for Nigerians)",
-      "fee": "Ask the embassy; fees for Nigerians were revised in 2025 (unconfirmed)",
-      "time": "1 to 3 weeks reported, plus a possible security-clearance wait (unconfirmed)",
+      "fee": "Reported free for Nigerian tourist visas after a January 2025 fee revision (Sahara Reporters, Nairametrics); one agency still lists USD 25. No official fee list is published: ask the embassy and budget up to USD 25",
+      "time": "Agencies report 3 to 15 working days; no official figure is published, so allow extra weeks in case the file is referred",
       "startBy": "About 6 weeks before the first night",
       "note": "No official checklist could be found online, so this list is built from secondary sources. Phone the embassy first: the published addresses disagree.",
       "steps": [
@@ -116,12 +116,16 @@
         "Get a return flight reservation and hotel bookings for the whole stay.",
         "Get 3 to 6 months of bank statements and an employment letter; if the partner pays, add their letter of support and statement.",
         "Write a short cover letter with the itinerary (Cairo, Aswan, Nile cruise, Luxor).",
-        "Submit in person and allow several weeks for a security clearance (unconfirmed)."
+        "Submit in person and allow a few weeks in case the file is referred for extra checks."
       ],
       "sources": [
         {
           "label": "Sahara Reporters: Egypt revises fees for Nigerians (2025)",
           "url": "https://saharareporters.com/2025/01/19/egypt-grants-visa-waivers-nigerian-diplomats-revises-fees-citizens"
+        },
+        {
+          "label": "Nairametrics (Sep 2025): Nigerians get Egyptian tourist visas free",
+          "url": "https://nairametrics.com/?p=522536"
         },
         {
           "label": "Egypt visa policy (Timatic summary)",
@@ -134,11 +138,11 @@
       "short": "Germany",
       "title": "Schengen visa for Germany",
       "color": "#3b4a63",
-      "where": "German Consulate General in Lagos (Abuja only for special categories); appointments through an online waiting list",
+      "where": "German Consulate General in Lagos (Abuja for special categories); appointments through an online waiting list",
       "fee": "EUR 90, paid in naira at the day's rate; not refundable",
       "time": "Up to 15 calendar days after the appointment; the waiting list comes first",
       "startBy": "About 3 months before the first night (join the waiting list now)",
-      "note": "Appointments are given in date order from the waiting list, and the consulate says requests for special appointments have no chance, so a January or February 2027 trip is doubtful. A Verpflichtungserklaerung is only for sponsors living in Germany; a US partner uses a letter of support instead (unconfirmed).",
+      "note": "Appointments are given in date order from the waiting list, and the consulate says requests for special appointments have no chance, so a January or February 2027 trip is doubtful. A Verpflichtungserklaerung (formal obligation) is signed at the foreigners' authority in Germany by a sponsor living there; German missions abroad issue one just to sponsors with income or assets in Germany, so it does not fit a US partner. The consulate's June 2026 checklist asks for proof of sufficient funds and names no sponsor form, so if the partner pays, add their signed letter saying so with their bank statements and passport copy.",
       "steps": [
         "Join the appointment waiting list on the consulate's online booking system (free, one per person); print the confirmation.",
         "Fill in the VIDEX application form, then sign it with place and date.",
@@ -169,7 +173,7 @@
       "color": "#6a1b9a",
       "where": "Apply at TLScontact Lagos (Ivie House, Victoria Island) or Abuja; the Italian Consulate General in Lagos decides",
       "fee": "EUR 90 plus the TLScontact service fee",
-      "time": "About 15 days after the appointment (unconfirmed); slots fill fast",
+      "time": "Decision within 15 calendar days of the application, extendable to 45 (EU Visa Code, per the Italian foreign ministry); slots fill fast",
       "startBy": "About 3 months before the first night",
       "steps": [
         "Book an appointment at it.tlscontact.com.",
@@ -190,6 +194,10 @@
         {
           "label": "TLScontact Lagos",
           "url": "https://conslagos.esteri.it/en/?p=3749"
+        },
+        {
+          "label": "Italian MFA: visa processing deadlines",
+          "url": "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/"
         }
       ]
     },
@@ -198,13 +206,13 @@
       "short": "Philippines",
       "title": "Philippine tourist visa (9a)",
       "color": "#0b5fa5",
-      "where": "Philippine Embassy in Abuja, 34B Rhine Street, Maitama (appointments online, no walk-ins), or the e-Visa portal (unconfirmed which the embassy prefers)",
-      "fee": "About $30 to $40 single entry, paid in naira (unconfirmed: the embassy posts its fee table as an image)",
+      "where": "Online on the Philippine e-Visa portal (evisa.gov.ph), which covers applicants in Nigeria and is where the Abuja embassy's visa page sends 9(a) applicants; the embassy at 34B Rhine Street, Maitama (online appointments, no walk-ins) handles originals or interviews if asked",
+      "fee": "e-Visa about $65 single entry (valid 3 months), including a $25 portal convenience fee; multiple entry (6 months) costs more and is not needed for one trip. The embassy posts its own naira fee table as an image",
       "time": "About 2 weeks (e-Visa 7 to 12 working days); longer if the file is referred to Manila",
       "startBy": "About 6 weeks before the first night (by mid-December for January)",
-      "note": "Built from the embassy's published 9(a) list (2022 text, archived April 2025) and the e-Visa FAQ; ask the embassy before relying on the timeline.",
+      "note": "Built from the embassy's published 9(a) list (2022 text, archived April 2025), the e-Visa FAQ and a September 2025 summary of the e-Visa fee table for India, Kenya and Nigeria; check the fee shown in the portal before paying.",
       "steps": [
-        "Book an embassy appointment online (abujape.as.me), or open an account on the e-Visa portal.",
+        "Open an account on the e-Visa portal (if the embassy asks you to attend, book an appointment at abujape.as.me).",
         "Get a police certificate for travel abroad and have it authenticated by the Ministry of Foreign Affairs (start this first: it takes longest).",
         "Check the passport is machine-readable and valid 6 months beyond the stay; copy the data page.",
         "Get 6 months of bank statements; if the US partner pays, add their statement and a letter of support.",
@@ -227,6 +235,10 @@
         {
           "label": "eTravel",
           "url": "https://www.etravel.gov.ph/"
+        },
+        {
+          "label": "Philippines expands e-Visa (fee table incl. Nigeria, VisasNews)",
+          "url": "https://visasnews.com/en/philippines-expands-e-visa-system-to-more-countries/"
         }
       ]
     },
@@ -236,8 +248,8 @@
       "title": "Malaysia eVisa",
       "color": "#5c6b00",
       "where": "Online at the Malaysian immigration eVisa portal",
-      "fee": "RM105 processing plus a visa fee set by nationality, about $25 to $45 in total (unconfirmed)",
-      "time": "3 to 10 business days (unconfirmed)",
+      "fee": "RM105 processing plus the RM20 visa fee for Nigeria, RM125 (about $30) plus a small card charge",
+      "time": "2 working days by the official eVisa guidance (weekends and holidays excluded); agencies report up to about 10 working days",
       "startBy": "About 3 weeks before the first night",
       "steps": [
         "Check the passport is valid more than 6 months from the travel date.",
@@ -258,6 +270,10 @@
           "url": "https://malasia.embajada.gov.co/sites/default/files/evisa_about_malasia.pdf"
         },
         {
+          "label": "Immigration Department of Malaysia: visa fees",
+          "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-fees/"
+        },
+        {
           "label": "MDAC (official)",
           "url": "https://imigresen-online.imi.gov.my/mdac/main"
         }
@@ -269,7 +285,7 @@
       "title": "Tanzania e-Visa",
       "color": "#00695c",
       "where": "Online at visa.immigration.go.tz",
-      "fee": "$50 ordinary single entry (unconfirmed), plus $44 compulsory insurance",
+      "fee": "$50 ordinary single entry (up to 90 days), plus $44 compulsory insurance",
       "time": "About 10 working days; allow 2 to 3 weeks",
       "startBy": "About 3 weeks before the first night",
       "steps": [
@@ -290,6 +306,14 @@
           "url": "https://visa.immigration.go.tz/"
         },
         {
+          "label": "Tanzania e-Visa guidelines: fees (official)",
+          "url": "https://visa.immigration.go.tz/guidelines"
+        },
+        {
+          "label": "Tanzania High Commission: visa fees",
+          "url": "https://www.my.tzembassy.go.tz/services/visa-fee"
+        },
+        {
           "label": "Mainland insurance rule",
           "url": "https://www.tanzaniainvest.com/tourism/mainland-mandatory-travel-insurance"
         }
@@ -301,14 +325,14 @@
       "title": "Sri Lanka sponsored visa",
       "color": "#a15c1d",
       "where": "A sponsor in Sri Lanka applies in person at the Department of Immigration and Emigration, Battaramulla",
-      "fee": "About $50 (unconfirmed)",
+      "fee": "US$50 for a 30-day double-entry tourist visa lodged at the Department of Immigration head office (official ETA fee chart)",
       "time": "Apply at least a month ahead",
       "startBy": "About 6 weeks before the first night",
       "note": "Without a sponsor in Sri Lanka (a citizen, a registered tour operator or a hotel) this visa isn't possible.",
       "steps": [
         "Find a Sri Lankan sponsor: a citizen, a registered tour operator or a hotel.",
-        "Sponsor: write a request letter to the Controller General of Immigration (unconfirmed wording).",
-        "Sponsor: swear an affidavit and certify a copy of their national ID card or passport (unconfirmed).",
+        "Sponsor: write a request letter to the Department of Immigration and Emigration.",
+        "Sponsor: sign an affidavit before a Justice of the Peace or a lawyer, and attach a certified copy of their national ID card or a passport copy.",
         "Applicant: copy the passport bio page (valid 6 months or more, 1 blank page).",
         "Applicant: get a police clearance certificate from POSSAP.",
         "Applicant: proof of accommodation, a return ticket, bank statements and the partner's letter of support.",
@@ -323,6 +347,10 @@
         {
           "label": "Department of Immigration",
           "url": "https://www.immigration.gov.lk/"
+        },
+        {
+          "label": "Sri Lanka ETA fee chart (from 1 Dec 2022)",
+          "url": "https://www.eta.gov.lk/slvisa/images/Chart%2001.pdf"
         },
         {
           "label": "Legit.ng: special process for Nigerians (Oct 2026)",
@@ -374,10 +402,10 @@
       "title": "Namibia tourist visa for a Nigerian passport via the High Commission in Abuja",
       "color": "#6a4c93",
       "where": "High Commission of Namibia, Asokoro, Abuja (consular@namibiahc.com.ng per secondary listings; confirm the office is accepting applications)",
-      "fee": "About N$1,200 (about US$70) single entry, reported; confirm with the High Commission",
+      "fee": "Reported between N$1,200 (African Union rate, about US$70) and N$1,600 (about US$90) single entry; budget for N$1,600 and confirm with the High Commission",
       "time": "2-4 weeks reported",
       "startBy": "45 days before departure",
-      "note": "Nigeria is not on Namibia's 2025/26 visa-on-arrival list. Online e-visa eligibility for Nigerians is unconfirmed, so plan on the embassy route and ask the High Commission whether the MHAISS e-services portal is open to you.",
+      "note": "Nigeria is not on Namibia's 2025/26 visa-on-arrival list. A 2026 agency guide says Nigerians can apply on the MHAISS e-services portal, but no official page confirms it, so plan on the embassy route and ask the High Commission whether the portal is open to you.",
       "steps": [
         "Get a yellow fever vaccination and the yellow card (needed for Namibia and the transit hubs).",
         "Email or call the High Commission in Abuja to confirm current forms, fee and whether the e-services portal can be used instead.",
@@ -399,6 +427,10 @@
         {
           "label": "CIBT 2025: Namibia visa fees by nationality group",
           "url": "https://cibtvisas.com/blog/nambia-new-online-visa-application"
+        },
+        {
+          "label": "Visaja 2026: Namibia holiday visa for Nigerians (online route)",
+          "url": "https://www.visaja.com/blog/namibia-holiday-visa-nigerians"
         }
       ]
     },
@@ -407,18 +439,18 @@
       "short": "Mozambique visa (embassy)",
       "title": "Mozambique tourist visa for a Nigerian passport via a Mozambican embassy",
       "color": "#2f6f4f",
-      "where": "The Mozambican mission accredited to Nigeria (Abuja; location unconfirmed, ask before applying)",
+      "where": "No Mozambican mission in Nigeria was found; ask Mozambique's foreign ministry (minec.gov.mz) which mission covers Nigerian applicants (directories point to missions such as Pretoria or Nairobi) before applying",
       "fee": "Unconfirmed; budget up to about US$150",
       "time": "Several weeks (London mission quotes up to 30 working days)",
       "startBy": "45 days before departure",
-      "note": "The official evisa.gov.mz portal says Nigerian travellers cannot apply online and must request a visa at the nearest embassy. Old notes saying 'e-visa or on arrival' are out of date.",
+      "note": "The official evisa.gov.mz portal says Nigerian travellers cannot apply online and must request a visa at an embassy. Old notes saying 'e-visa or on arrival' are out of date.",
       "steps": [
         "Get a yellow fever vaccination and the yellow card.",
-        "Confirm which Mozambican mission handles Nigerian applicants (Abuja, or another nearby mission) and its current form and fee.",
+        "Confirm which Mozambican mission handles Nigerian applicants and its current form and fee.",
         "Book round-trip flights and all accommodation; print the confirmations.",
         "Gather 3 months of bank statements, an employment letter and a cover letter with dates and itinerary.",
         "Fill in the visa form; attach passport (valid 6 months, blank pages) and passport photos.",
-        "Submit in person, pay the fee and keep the receipt.",
+        "Submit in person or by the mission's accepted method, pay the fee and keep the receipt.",
         "Collect the visa and check validity (tourist stays are normally up to 30 days)."
       ],
       "sources": [
@@ -442,10 +474,10 @@
       "title": "Singapore entry visa for the Nigerian passport (authorised agent or local contact)",
       "color": "#6a1b9a",
       "where": "Online through ICA's e-Service, filed either by a Singapore citizen or PR local contact (21+, with Singpass) or by an authorised visa agent appointed by a Singapore Overseas Mission. ICA does not accept applications at the airport. Which mission's agents cover Nigeria is not stated on ICA's page: ask ICA or the agent.",
-      "fee": "S$30 (about US$23) visa fee, non-refundable, paid by Visa or Mastercard, plus the agent's service fee (often US$30-120, estimate).",
-      "time": "Usually 3 working days after submission, sometimes longer. Can only be submitted within 30 days before arrival.",
+      "fee": "S$30 (about US$23) processing fee, non-refundable, paid online by Visa or Mastercard, plus the agent's service fee, which ICA does not publish (estimate US$30-120; Singapore missions that publish agent fees elsewhere list about US$55).",
+      "time": "Usually 3 working days after submission, sometimes longer. Cannot be submitted earlier than 30 days before arrival.",
       "startBy": "Find an agent or local contact and gather documents 45 days before departure; submit 30 days before arrival.",
-      "note": "Without a Singaporean friend or relative, the agent route is the only practical one. Book refundable flights until the e-visa is printed, and carry the yellow fever card: Singapore checks it for arrivals from Nigeria.",
+      "note": "Without a Singaporean friend or relative, the agent route is the practical one. Book refundable flights until the e-visa is printed, and carry the yellow fever card: Singapore checks it for arrivals from Nigeria.",
       "steps": [
         "Pick the route: a Singapore citizen/PR local contact with Singpass, or an authorised visa agent appointed by a Singapore Overseas Mission (confirm the agent is on the mission's list).",
         "Get Form V39A (letter of introduction) from the local contact or agent; the mission can issue one if there is no local contact.",
@@ -467,6 +499,10 @@
         {
           "label": "ICA: SG Arrival Card",
           "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card"
+        },
+        {
+          "label": "Singapore Consulate San Francisco: visa and agent fees (example)",
+          "url": "https://sanfrancisco.mfa.gov.sg/consular-services/visa-and-entry-requirements/"
         }
       ]
     },
@@ -511,17 +547,17 @@
     },
     {
       "id": "eswatinihc",
-      "short": "Eswatini visa (embassy)",
-      "title": "Eswatini visitor's visa for a Nigerian passport via an Eswatini mission",
+      "short": "Eswatini visa (Home Affairs)",
+      "title": "Eswatini visitor's visa for a Nigerian passport via the Ministry of Home Affairs",
       "color": "#1f4e9a",
-      "where": "The Eswatini mission accredited to Nigeria (secondary sources say Abuja; unconfirmed, ask before applying)",
-      "fee": "Unconfirmed; budget up to about US$60",
-      "time": "Unconfirmed; allow 4-6 weeks",
+      "where": "Ministry of Home Affairs headquarters, Mbabane (Eswatini has no mission in or accredited to Nigeria); the trial eVisa portal evisa.gov.sz may also accept it",
+      "fee": "Not officially published; secondary sources quote E80 (about US$5) single entry; budget up to about US$60 with courier and bank charges",
+      "time": "Not published; allow 4-6 weeks",
       "startBy": "60 days before departure",
-      "note": "Nigeria is not on Eswatini's 2026 visa-free list and there is no visa on arrival. Ask the mission whether the evisa.gov.sz portal accepts Nigerian applicants; third-party 'online visa' sites are not the government.",
+      "note": "Nigeria is not on Eswatini's 2026 visa-free list and there is no visa on arrival. The eVisa portal has been in trial since May 2026 and was not officially launched as of November 2026; third-party 'online visa' sites are not the government.",
       "steps": [
         "Get a yellow fever vaccination and the yellow card.",
-        "Contact the Eswatini mission that covers Nigeria to confirm the address, form, fee and whether the eVisa portal can be used.",
+        "Email the Ministry of Home Affairs (or ask the lodge or tour operator hosting you) to confirm how a Nigerian applicant lodges the visa, the form, the fee and whether the eVisa portal can be used.",
         "Book refundable round-trip flights (via Johannesburg, staying airside) and all 14 nights of lodging; print the confirmations.",
         "Get an invitation or host letter (a lodge or tour operator in Eswatini can usually provide one) and write a motivation letter with dates and itinerary.",
         "Collect 3 months of bank statements and an employment letter.",
@@ -534,8 +570,16 @@
           "url": "https://evisa.gov.sz/"
         },
         {
+          "label": "Eswatini visa application guidelines (official)",
+          "url": "https://evisa.gov.sz/VisaApplicationGuidelines"
+        },
+        {
           "label": "Legit.ng 2026: requirements listed by the High Commission",
           "url": "https://www.legit.ng/people/1719614-eswatini-releases-list-of-african-countries-citizens-enter-visit-visa-free/"
+        },
+        {
+          "label": "Visas News, Nov 2026: eVisa not yet officially launched",
+          "url": "https://visasnews.com/en/eswatini-prepares-to-officially-launch-its-e-visa-system/"
         },
         {
           "label": "DIRCO: OR Tambo transit visa exemption",
@@ -549,17 +593,17 @@
       "title": "South Africa visitor's visa for a Nigerian passport via VFS Global in Lagos or Abuja",
       "color": "#00796b",
       "where": "VFS Global South Africa Visa Application Centre, Lagos or Abuja (in person, biometrics)",
-      "fee": "R425 visa fee (about US$25) plus VFS service charge (about US$20, unconfirmed); a R500 ETA fee may be added once the ETA reaches Nigeria",
+      "fee": "R425 visa fee (about US$25) plus VFS service charge NGN 29,400 (about US$20, VAT included; NGN 49,400 at Port Harcourt); a R500 ETA fee may be added once the ETA reaches Nigeria",
       "time": "Several weeks; allow 4-6 weeks",
       "startBy": "60 days before departure",
-      "note": "Apply no more than about 3 months before travel. South Africa's Consul General said in Aug 2026 that refusals rest on missing requirements, so a complete, consistent pack matters.",
+      "note": "Apply no more than about 3 months before travel. South Africa's Consul General said in Aug 2026 that refusals rest on missing requirements, so a complete, consistent pack matters. VFS says its charges can change without notice, so check the amount at booking.",
       "steps": [
         "Get a yellow fever vaccination and the yellow card.",
         "Download the VFS Nigeria visitor's visa checklist and book an appointment in Lagos or Abuja.",
         "Book refundable flights (via Addis, Nairobi or Kigali) and all accommodation; print the confirmations and a day-by-day itinerary.",
         "Collect 3 months of stamped bank statements, an employment letter with approved leave, and the US partner's letter of support with their statements if they pay.",
         "Buy travel medical insurance covering the whole stay.",
-        "Complete form DHA-84, attend the appointment with passport (2 blank pages, valid 30 days past departure) and photos, give biometrics and pay the fees at the centre.",
+        "Complete form DHA-84, attend the appointment with passport (2 blank pages, valid 30 days past departure) and photos, give biometrics and pay the fees by card at the centre.",
         "Track the application online, collect the passport and check the visa dates before booking anything non-refundable."
       ],
       "sources": [
@@ -582,16 +626,16 @@
       "short": "Lesotho visa",
       "title": "Lesotho visitor visa for the Nigerian passport",
       "color": "#1f5f8b",
-      "where": "Lesotho Ministry of Home Affairs by email (info.homeaffairs@gov.ls, +266 8005 0074), or the Lesotho High Commission in Abuja if it accepts applications; the e-visa portal is shown as suspended",
-      "fee": "Unconfirmed: about $50 to $150 single entry (set by the 2018 Aliens Control regulations); ask when you apply",
-      "time": "Plan on about 4 weeks; the old e-visa took 72 hours",
+      "where": "Lesotho Ministry of Home Affairs by email (info.homeaffairs@gov.ls, +266 8005 0074), which issues visas at its Maseru headquarters, or the Lesotho High Commission in Abuja if it accepts applications; the e-visa portal is shown as suspended",
+      "fee": "M1,000 (about US$55) single entry, valid 3 months; M2,000 multiple entry, valid 6 months (Government of Lesotho fee table); ask the payment method when you apply",
+      "time": "Plan on about 4 weeks; Home Affairs states at least 5 working days, and the old e-visa took 72 hours",
       "startBy": "45 days before departure (mid-December 2026 for a late-January trip)",
       "note": "Every road into Lesotho crosses South Africa, so fly into and out of Maseru on one ticket via Johannesburg and stay airside. Separate tickets or a road trip need a South African visa as well.",
       "steps": [
         "Email info.homeaffairs@gov.ls (and call +266 8005 0074) to ask the current visa route, fee and form for a Nigerian passport, and whether the Abuja High Commission takes applications.",
         "Book flights Port Harcourt-Lagos-Johannesburg-Maseru on ONE ticket (Ethiopian or Air Peace plus Airlink) so the Johannesburg change is airside; keep the bookings refundable until the visa arrives.",
         "Gather: passport valid 6+ months with blank pages, photo, return ticket, hotel bookings for all 14 nights, bank statements, yellow fever certificate, and an invitation or itinerary letter.",
-        "Submit the form and documents as instructed, ask for a stay of at least 15 days (the trip is 14 nights), and pay the fee by the method they give.",
+        "Submit the form and documents as instructed, ask for a stay of at least 15 days (the trip is 14 nights), and pay the M1,000 fee by the method they give.",
         "Ask the airline (or check Timatic through it) that a Nigerian passport may transit Johannesburg airside to Maseru without a South African transit visa.",
         "Print the visa or approval letter and carry it with the yellow fever card; at Moshoeshoe I airport show the return ticket and hotel booking."
       ],
@@ -599,6 +643,10 @@
         {
           "label": "Lesotho Home Affairs, immigration",
           "url": "https://www.homeaffairs.gov.ls/immigration"
+        },
+        {
+          "label": "Government of Lesotho: entry visa fees (M1,000 single, M2,000 multiple)",
+          "url": "https://www.gov.ls/?p=19974"
         },
         {
           "label": "Legit.ng on Lesotho visas for Nigerians (Jul 2026)",
@@ -623,7 +671,7 @@
       "fee": "About MAD 700 (about USD 70) single entry; confirm with the embassy",
       "time": "1 to 3 weeks after the appointment",
       "startBy": "60 days before departure",
-      "note": "The cheaper online e-visa (MAD 770) is open to Nigerians who hold a valid US, UK, Schengen or similar visa or residence permit. Since August 2026 Morocco checks Nigerian passengers closely, so carry printed copies of everything.",
+      "note": "The online e-visa (MAD 770) is open to Nigerians who hold a valid US, UK, Schengen or similar visa or residence permit. Since August 2026 Morocco checks Nigerian passengers closely, so carry printed copies of everything. Pay the embassy through official channels: past reports describe intermediaries asking for extra money.",
       "steps": [
         "Check the embassy's current list and book an appointment (consulat.ma links the embassy pages).",
         "Book refundable hotels or riads for every night and hold a return flight reservation on Royal Air Maroc.",
@@ -684,7 +732,7 @@
       "color": "#7a4a12",
       "where": "Online at evisa.rop.gov.om, filed by an Omani hotel or licensed tour operator as sponsor",
       "fee": "OMR 20 (about USD 52) for 30 days, plus any sponsor handling fee",
-      "time": "Usually a few working days once the sponsor files (estimate)",
+      "time": "Usually 2 to 5 working days once filed; agencies quote 1 to 2 weeks for Nigerian files. The portal takes applications from one month to at least 4 days before arrival",
       "startBy": "30 days before departure",
       "note": "Official sources found do not put Nigeria on the unsponsored e-visa lists, so plan for a sponsor. If the Nigerian traveller already holds a valid US, UK or Schengen visa, check the portal first for an unsponsored option.",
       "steps": [
@@ -707,6 +755,10 @@
         {
           "label": "Visa requirements for Oman (Lonely Planet)",
           "url": "https://www.lonelyplanet.com/articles/visa-requirements-for-oman"
+        },
+        {
+          "label": "Applying for an Oman e-Visa (Prince of Travel)",
+          "url": "https://princeoftravel.com/guides/applying-for-an-oman-e-visa/"
         }
       ]
     },
@@ -716,10 +768,10 @@
       "title": "Jordan visa with prior approval (Nigerian passport)",
       "color": "#5b3a8c",
       "where": "Embassy of Jordan, Abuja (forwards to the Ministry of Interior in Amman)",
-      "fee": "About JOD 40 (about USD 56) single entry; confirm with the embassy",
-      "time": "Several weeks for Interior Ministry approval (estimate 3 to 8 weeks)",
+      "fee": "JOD 40 single entry plus a JOD 2 service fee for prior-approval nationalities (about USD 59 in total); check the amount with the embassy when applying",
+      "time": "Several weeks for Interior Ministry approval (estimate 3 to 8 weeks; no official figure published)",
       "startBy": "75 days before departure",
-      "note": "Nigeria is a restricted nationality: no visa on arrival, no e-visa, and the Jordan Pass does not waive the fee. A residence permit or visa from the US, UK or Schengen does not lift the restriction for Nigerians. Groups of 5 or more through a licensed Jordanian tour operator have had an exemption in the past; ask a tour operator if that still applies.",
+      "note": "Nigeria is a restricted nationality: no visa on arrival, no e-visa, and the Jordan Pass does not waive the fee. A residence permit or visa from the US, UK or Schengen does not lift the restriction for Nigerians. In October 2021 Jordan let tourist groups of 5 or more Nigerians on a preset itinerary through a licensed Jordanian agency enter without prior approval; ask a tour operator whether that still applies.",
       "steps": [
         "Contact the Jordanian Embassy in Abuja for the current form, fee and document list.",
         "Book refundable hotels for every night and hold a return flight reservation.",
@@ -734,12 +786,16 @@
           "url": "https://mfa.gov.jo/embassy/ar/pdf/visa-for-restricted2-arabic.pdf"
         },
         {
-          "label": "Jordan tourist visa and restricted list (Wego)",
+          "label": "Jordan tourist visa and restricted list (Wego, June 2025)",
           "url": "https://blog.wego.com/jordan-tourist-visa/"
         },
         {
           "label": "Nigerian passport rules (EntryBrief)",
           "url": "https://entrybrief.com/ng-passport/jo/"
+        },
+        {
+          "label": "Interior Ministry relaxes visa restrictions for tourist groups (Jordan News, Oct 2021)",
+          "url": "https://www.jordannews.jo/Section-109/News/Interior-Ministry-relaxes-visa-restrictions-for-some-nationalities-to-boost-tourism-9243"
         }
       ]
     },
@@ -749,15 +805,16 @@
       "title": "UAE tourist visa (sponsored)",
       "color": "#b5652a",
       "where": "Through a UAE-licensed travel agent, the hotel or the airline, which files the e-visa with Dubai GDRFA or ICP; no visa on arrival",
-      "fee": "AED 200 to 300 (about $55 to $85) plus VAT and agent fees: about $100 to $250 in all (unconfirmed)",
-      "time": "Usually 3 to 10 working days once filed (unconfirmed)",
+      "fee": "Government fee AED 200 (30 days) or AED 300 (60 days) plus 5% VAT, about $57 to $86 (GDRFA Dubai); agent fees vary, so allow about $100 to $250 in all",
+      "time": "GDRFA's stated target is 48 hours once filed; Nigerian files are often held longer, so allow up to 2 weeks",
       "startBy": "About 5 weeks before the first night",
-      "note": "A July 2025 memo barred Nigerians aged 18 to 45 travelling alone from the tourist category; the UAE envoy said in June 2026 that rules eased, but nothing official spells out the current rule. Ask the agent in writing whether a solo applicant of this age qualifies before paying.",
+      "note": "A July 2025 memo barred Nigerians aged 18 to 45 travelling alone from the tourist category; the UAE ambassador said in June 2026 that rules eased, but nothing official spells out the current rule. Ask the agent in writing whether a solo applicant of this age qualifies before paying.",
       "steps": [
         "Pick a UAE-licensed agent or book with an airline or hotel that sponsors visas; ask in writing about the age and bank-balance rules.",
         "Scan the passport data page (6 months valid) and a white-background photo.",
         "Get 6 months of bank statements; the 2025 memo asked for at least $10,000 closing balance each month for over-45s.",
         "Give a confirmed return ticket and hotel bookings for all 14 nights.",
+        "Buy travel medical insurance valid in the UAE (a GDRFA requirement).",
         "Add an employment letter with approved leave; if the partner pays, add their letter of support and statement.",
         "Pay the visa fee, VAT and agent fee; keep receipts and any deposit terms.",
         "Print the e-visa and carry it with the yellow fever card and bookings."
@@ -766,6 +823,10 @@
         {
           "label": "Dubai GDRFA (official)",
           "url": "https://www.gdrfad.gov.ae/en"
+        },
+        {
+          "label": "GDRFA: single-entry tourist visa fees and time",
+          "url": "https://gdrfad.gov.ae/en/node/13896"
         },
         {
           "label": "2025 memo on Nigerian applicants (Gazette)",
@@ -783,8 +844,8 @@
       "title": "Saudi visit visa (embassy or Tasheer)",
       "color": "#1f6b4a",
       "where": "Saudi embassy in Abuja, consulate general in Lagos, or a Tasheer visa centre (no eVisa for Nigerians)",
-      "fee": "Not published for this route; about $150 to $290 with insurance and service fees (estimate)",
-      "time": "About 1 to 3 weeks (unconfirmed)",
+      "fee": "Not published for this route; about $80 visa fee plus about $21 platform and service fees, insurance and Tasheer charges, so about $150 to $290 in all (estimate)",
+      "time": "About 1 to 3 weeks (secondary sources say 1-2 weeks or 7-15 working days; not published officially)",
       "startBy": "About 6 weeks before the first night",
       "note": "Applicants with a valid US, UK or Schengen visa may be able to use the eVisa instead; do not count on it unless one is already held. Avoid the Hajj period rules: they do not touch January or February.",
       "steps": [
@@ -812,19 +873,19 @@
       "short": "Turkey",
       "title": "Turkey tourist visa (sticker)",
       "color": "#b3262e",
-      "where": "Sefa Visa centres for the Turkish embassy: Churchgate Tower, Abuja, and Cardinal Place, Oniru, Lekki, Lagos",
-      "fee": "About $60 to $250 including service fees; sources disagree, so take the figure Sefa Visa quotes at booking",
-      "time": "About 15 to 21 working days after the appointment (unconfirmed)",
-      "startBy": "About 7 weeks before the first night",
+      "where": "Sefa Visa centres for the Turkish embassy: Churchgate Tower, 473 Constitution Ave, Abuja, and Cardinal Place, Oniru, Lekki, Lagos",
+      "fee": "Not published; Sefa Visa quotes it at the office. An embassy fee sheet is reported at US$250 single entry, plus Sefa's service charge and the travel health insurance sold at the centre. Not refundable.",
+      "time": "7 to 30 business days after the application (Sefa Visa); can be longer in special cases",
+      "startBy": "About 8 weeks before the first night",
       "note": "The e-Visa is not open to Nigerians. Book the appointment early in December: January slots fill with holiday travel.",
       "steps": [
         "Book an appointment with Sefa Visa (Abuja or Lagos) and print the confirmation.",
-        "Fill in the visa application form and add 2 biometric photos.",
+        "Fill in the visa application form and add 2 biometric photos (white background, under 3 months old) and 2 copies of the passport ID page.",
         "Get a return flight reservation and hotel bookings for all 14 nights.",
-        "Get 6 months of stamped bank statements and an employment letter with approved leave.",
-        "If the partner pays, add their letter of support, bank statement and passport copy.",
-        "Buy travel health insurance covering the whole stay.",
-        "Attend for biometrics, pay the fee and service charge, and track the passport."
+        "Get 6 months of bank statements, stamped and signed by the bank and no older than 10 days, and a wet-signed employer letter (under 30 days old) with work ID.",
+        "If the partner pays, add their letter of support, bank statement and passport copy (and a marriage certificate if married).",
+        "Do not buy travel insurance elsewhere: Sefa Visa sells the required travel health insurance at the centre.",
+        "Attend for biometrics, pay the fee, service charge and insurance, and track the passport."
       ],
       "sources": [
         {
@@ -834,6 +895,14 @@
         {
           "label": "Turkish MFA: visa information",
           "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+        },
+        {
+          "label": "Sefa Visa Nigeria: useful information",
+          "url": "https://sefavisa.com/ng/en/information"
+        },
+        {
+          "label": "Sefa Visa Nigeria: tourist visa documents",
+          "url": "https://sefavisa.com/ng/en/visa-types"
         }
       ]
     },
@@ -842,7 +911,7 @@
       "short": "Cyprus",
       "title": "Cyprus national visa",
       "color": "#c07a12",
-      "where": "Through the Cyprus mission responsible for Nigeria; honorary consuls, not an embassy, are listed in Abuja and Lagos (unconfirmed: ask the Cyprus MFA)",
+      "where": "Through the Cyprus mission responsible for Nigeria. Cyprus has no resident embassy in Nigeria (EU delegation list); directories list honorary consuls in Lagos (Apapa) and Abuja, but whether they take visa files is unconfirmed: ask the Cyprus MFA",
       "fee": "About EUR 80 to 90 (about $95 to $105) plus any service fee",
       "time": "2 to 6 weeks reported",
       "startBy": "About 2 months before the first night",
@@ -862,6 +931,10 @@
           "url": "https://www.mfa.gov.cy/"
         },
         {
+          "label": "EU Delegation to Nigeria: EU states without a resident embassy",
+          "url": "https://eeas.europa.eu/delegations/nigeria/consular-protection-eu-citizens-nigeria_en"
+        },
+        {
           "label": "Cyprus entry for Nigerians (EntryBrief)",
           "url": "https://entrybrief.com/ng-passport/cy/"
         }
@@ -870,16 +943,16 @@
     {
       "id": "georgiavisa",
       "short": "Georgia",
-      "title": "Georgia visa (e-visa or embassy abroad)",
+      "title": "Georgia visa (Georgian embassy abroad)",
       "color": "#8e2d4f",
-      "where": "First try evisa.gov.ge; if Nigeria is not offered, a Georgian embassy abroad (none in Nigeria; Cairo or Addis Ababa, unconfirmed)",
-      "fee": "About $20 to $50 (unconfirmed), plus travel to the embassy if no e-visa",
-      "time": "E-visa about 5 to 10 working days; embassy route several weeks (unconfirmed)",
+      "where": "A Georgian embassy abroad: none in Nigeria, and none accredited to it; Georgia's African embassies are in Cairo, Addis Ababa and Pretoria",
+      "fee": "USD 20 consular fee (Georgian Law on Consular Fees), plus courier or travel to the embassy",
+      "time": "Not published for embassy applications; allow several weeks including courier",
       "startBy": "About 11 weeks before the first night",
-      "note": "Sources conflict on whether Nigerians can use the e-visa. A valid US, UK or Schengen visa gives visa-free entry, but do not plan on one unless it is already held.",
+      "note": "Nigeria is not on Georgia's e-visa list. A valid US, UK or Schengen visa gives visa-free entry, but do not plan on one unless it is already held.",
       "steps": [
-        "Open evisa.gov.ge, choose Nigeria and see whether the e-visa form is offered.",
-        "If not, email the Georgian embassy in Cairo or Addis Ababa to ask which mission covers Nigeria and whether postal applications are accepted.",
+        "Open evisa.gov.ge, choose Nigeria and see whether the e-visa form is offered (not expected).",
+        "Email the Georgian embassies in Cairo, Addis Ababa or Pretoria to ask which accepts a Nigerian applicant and whether postal applications are accepted.",
         "Scan the passport (6 months valid) and a photo.",
         "Get a return flight reservation and hotel bookings for all 14 nights.",
         "Buy travel medical insurance with at least GEL 30,000 cover for the whole stay.",
@@ -890,6 +963,14 @@
         {
           "label": "Georgia e-visa portal (official)",
           "url": "https://www.evisa.gov.ge/GeoVisa/"
+        },
+        {
+          "label": "Georgia Law on Consular Fees (visa USD 20)",
+          "url": "https://matsne.gov.ge/en/document/view/1042331"
+        },
+        {
+          "label": "Embassy of Georgia in Ethiopia",
+          "url": "https://ethiopia.mfa.gov.ge/en"
         },
         {
           "label": "Visa policy of Georgia (Wikipedia)",
@@ -903,17 +984,17 @@
       "title": "Armenia visitor visa (invitation)",
       "color": "#2f4f8f",
       "where": "Invitation filed in Armenia by a registered tour operator or hotel; visa issued at an Armenian embassy or consulate abroad (none in Nigeria)",
-      "fee": "Consular fee $39 (single entry, up to 120 days) or $8 (up to 21 days), plus the host's invitation fee (about $30 to $80, estimate)",
-      "time": "Invitation 2 to 4 weeks, then the embassy step (unconfirmed)",
+      "fee": "Consular fee $8 (up to 21 days, covers 14 nights) or $39 (up to 120 days), plus the AMD 5,000 (about $13) state invitation fee and any service charge the host adds (not published)",
+      "time": "Invitation decided within 15 days of filing; the mission's own processing time is not published",
       "startBy": "About 11 to 12 weeks before the first night",
-      "note": "Armenia's MFA lists Nigeria as needing an invitation, so the e-visa is closed. Ask the MFA early which mission takes Nigerian applicants and whether it needs a personal visit.",
+      "note": "Armenia's MFA lists Nigeria as needing an invitation, so the e-visa is closed. Ask the MFA early which mission takes Nigerian applicants, whether it needs a personal visit and how long it takes.",
       "steps": [
         "Email the Armenian MFA consular department to ask which mission serves Nigeria and whether it accepts postal applications.",
         "Book with a registered Armenian tour operator or hotel that issues invitations; send it the passport scan.",
-        "The host files the invitation (consular.e-gov.am) and sends the approval number.",
+        "The host files the invitation (consular.e-gov.am), pays the AMD 5,000 state fee and sends the approval number.",
         "Fill in the visa application, add a photo, return ticket and hotel bookings for all 14 nights.",
         "Get bank statements and an employment letter; if the partner pays, add their letter of support.",
-        "Pay the $39 consular fee and submit at the named mission; collect the visa before buying tickets."
+        "Pay the consular fee ($8 for up to 21 days) and submit at the named mission; collect the visa before buying tickets."
       ],
       "sources": [
         {
@@ -927,6 +1008,10 @@
         {
           "label": "Invitation by a legal entity (official)",
           "url": "https://consular.e-gov.am/en/service/viza_by_legal_entity/info"
+        },
+        {
+          "label": "Migration and Citizenship Service: invitation procedure",
+          "url": "https://migration.mia.gov.am/en/submitting-an-invitation-for-entry-visa-to-the-republic-of-armenia-as-an-individual"
         }
       ]
     },
@@ -937,7 +1022,7 @@
       "color": "#b5651d",
       "where": "BLS International centres in Lagos and Abuja, for the Spanish Consulate General in Lagos or the Embassy in Abuja (by place of residence; Rivers State residents check which district applies)",
       "fee": "EUR 90 (about $105) paid in naira, plus the BLS service charge (about $30-45); not refundable",
-      "time": "15 calendar days after the appointment, up to 45; the wait for a BLS slot comes first (4-10 weeks reported, unconfirmed)",
+      "time": "15 calendar days after the appointment, up to 45; the wait for a BLS slot comes first (not published; slots are reported to open 2-4 weeks ahead and fill fast, 4-10 weeks in all, unconfirmed)",
       "startBy": "About 3 to 4 months before the first night; book the BLS slot as soon as dates are fixed",
       "note": "Apply to Spain because the Canaries are the main (or sole) destination. Proof of residence in the consular district is required. If the route connects in Madrid, the same visa covers it.",
       "steps": [
@@ -1036,11 +1121,11 @@
       "short": "Malta",
       "title": "Schengen visa for Malta",
       "color": "#9c2a3a",
-      "where": "Unconfirmed: a VFS Global Malta desk in Lagos (per visa agents) or Malta's High Commission in Accra via VFS Accra/Kumasi (per Malta's foreign ministry)",
+      "where": "Unconfirmed: a VFS Global Malta desk in Lagos (per visa agents; VFS's Malta page for Nigeria covers long-stay visas, not short-stay) or Malta's High Commission in Accra via VFS Accra/Kumasi (per Malta's foreign ministry)",
       "fee": "EUR 90 (about $105) plus a VFS service charge (about $30-50); a trip to Accra would add flights",
       "time": "About 15 calendar days after the appointment, up to 45; the slot wait comes first",
       "startBy": "About 4 months before the first night; confirm the filing point first",
-      "note": "Write to Malta's Central Visa Unit (Identita) or the High Commission in Accra and get the filing point in writing before booking anything. Apply to Malta because it is the main destination.",
+      "note": "Write to Malta's Central Visa Unit (Identita, visa.identita@gov.mt) or the High Commission in Accra and get the filing point in writing before booking anything. Apply to Malta because it is the main destination.",
       "steps": [
         "Email Identita's Central Visa Unit or the Maltese High Commission in Accra to confirm where a Nigerian resident files.",
         "Book the VFS appointment at that centre and pay the service charge with an international card.",
@@ -1059,6 +1144,14 @@
         {
           "label": "Malta foreign ministry: general visa questions",
           "url": "https://missions.foreign.gov.mt/?p=18752"
+        },
+        {
+          "label": "Identita: applying for a visa (residence-jurisdiction rule)",
+          "url": "https://identita.gov.mt/central-visa-unit-visa-application-applying-for-a-visa/"
+        },
+        {
+          "label": "VFS Global: Malta national (long-stay) visas, Nigeria",
+          "url": "https://www.vfsglobal.com/one-pager/malta-extended-services/nigeria/english/"
         }
       ]
     },
@@ -1098,7 +1191,7 @@
       "short": "UK",
       "title": "UK Standard Visitor visa",
       "color": "#5a2d6e",
-      "where": "Online at GOV.UK, then biometrics at a VFS Global UK visa centre (Lagos Ikeja, Abuja; Port Harcourt reported, confirm on the VFS site)",
+      "where": "Online at GOV.UK, then biometrics at a VFS Global UK visa centre (Lagos Ikeja or Victoria Island, Abuja) or the VFS Premium Application Centre at Hotel Presidential, Port Harcourt (open since May 2025, about 4 days a week; check the VFS price list for any premium-centre charge)",
       "fee": "GBP 135 (about $180) since 8 April 2026; priority service extra",
       "time": "About 3 weeks after the biometrics appointment; priority about 5 working days",
       "startBy": "About 2 months before the first night (applications open 3 months before travel)",
@@ -1134,7 +1227,7 @@
       "title": "India regular tourist visa for a Nigerian passport",
       "color": "#c2410c",
       "where": "High Commission of India, Abuja, or Consulate General of India, Lagos (online form first on indianvisaonline.gov.in)",
-      "fee": "About US$252 including surcharges (reported; paid in naira at the bank counter on the premises), confirm with the mission",
+      "fee": "US$585 plus US$3 welfare fund, paid in naira at the bank counter on the premises (909,048 naira cash on the Lagos consulate's chart at N1,546/$); not refundable even if refused",
       "time": "Not fixed: at the mission's discretion; allow 3 to 6 weeks",
       "startBy": "60 days before departure",
       "note": "Nigeria is not on India's e-Visa list as of 2026, so the online e-Tourist Visa the US traveller uses is not available. Do not buy non-refundable flights until the visa is in the passport.",
@@ -1143,7 +1236,7 @@
         "Fill the regular visa form (not e-Visa) on indianvisaonline.gov.in and print it with the photo.",
         "Gather bank statements (6 months), employment or business letter, hotel bookings, return flight reservation and a cover letter.",
         "Book or confirm the submission slot with the High Commission in Abuja or the Consulate in Lagos (check the mission site for the current outsourcing centre).",
-        "Pay the fee in naira at the bank counter on the premises and submit the file; keep the receipt.",
+        "Pay the fee (US$585 + $3, in naira) at the bank counter on the premises and submit the file; keep the receipt.",
         "Carry the yellow fever certificate: India asks for it from travellers arriving from Nigeria.",
         "Collect the passport, check the visa dates and entries, then book the flights."
       ],
@@ -1155,6 +1248,10 @@
         {
           "label": "High Commission of India, Abuja",
           "url": "https://hciabuja.gov.in/"
+        },
+        {
+          "label": "Consulate General of India Lagos: service fees chart (revised 1 Mar 2025)",
+          "url": "https://www.cgilagos.gov.in/pdf/CGI%20LAGOS%20-%20SERVICE%20FEES%20CHART%20-%20(REVISED%201-MAR-25).pdf"
         },
         {
           "label": "Legit.ng: Nigeria not on India's 2026 e-Visa list",
@@ -1169,7 +1266,7 @@
       "color": "#9f1239",
       "where": "A Nepalese embassy abroad by courier: the Embassy of Nepal in Cairo is reported to cover Nigeria (confirm first by email)",
       "fee": "About US$30 (15 days) or US$50 (30 days) government fee, plus international courier both ways",
-      "time": "Unconfirmed: allow 3 to 5 weeks including courier",
+      "time": "In person, Cairo takes applications 10:00-13:00 (Sunday-Thursday) and hands visas back from 12:30 the same working day. Its page does not mention courier applications, so by courier allow 3 to 5 weeks (estimate) and confirm by email first.",
       "startBy": "60 days before departure",
       "note": "Nigeria is on Nepal's official list of nationalities that cannot get a visa on arrival. Accreditation of the Cairo embassy to Nigeria comes from secondary sources; ask the embassy which mission handles Nigerian applicants before sending a passport.",
       "steps": [
@@ -1188,6 +1285,10 @@
         {
           "label": "Embassy of Nepal, Cairo",
           "url": "https://eg.nepalembassy.gov.np/"
+        },
+        {
+          "label": "Embassy of Nepal, Cairo: visa services",
+          "url": "https://eg.nepalembassy.gov.np/pages/visa-services/"
         },
         {
           "label": "Legit.ng: Nepal's no-visa-on-arrival list",
@@ -1233,9 +1334,9 @@
       "short": "Laos advance visa",
       "title": "Laos tourist visa in advance for a Nigerian passport",
       "color": "#7c3aed",
-      "where": "A Lao embassy abroad that accepts postal applications from non-residents, or a visa approval letter arranged through a licensed Lao tour company (unconfirmed for Nigerians)",
-      "fee": "About US$40-60 government fee (estimate), plus courier or tour-company charges",
-      "time": "Unconfirmed: allow 4 to 8 weeks",
+      "where": "A Lao embassy abroad that accepts postal applications from non-residents, or a visa approval arranged through a licensed Lao tour company (both unconfirmed for Nigerians)",
+      "fee": "About US$40 government fee at Lao missions, varying by mission (estimate), plus courier or tour-company charges",
+      "time": "Not published for this route: allow 4 to 8 weeks",
       "startBy": "75 days before departure",
       "note": "Nigeria is listed as ineligible for both the Lao e-Visa and visa on arrival. There is no Lao embassy in Nigeria or elsewhere in Africa, so ask first: which mission or agency will actually take the case.",
       "steps": [
@@ -1266,14 +1367,14 @@
       "short": "Brunei visit visa",
       "title": "Brunei visit visa for a Nigerian passport",
       "color": "#a16207",
-      "where": "A Brunei embassy or high commission abroad that accepts Nigerian residents (London is often cited), or a sponsor in Brunei filing at the Immigration Department's visa section in Bandar Seri Begawan",
-      "fee": "About B$20 (US$15) single entry (reported), plus courier or sponsor costs",
+      "where": "A Brunei embassy or high commission abroad that accepts Nigerian residents (London is often cited), or a sponsor in Brunei filing at the Immigration Department's Visa, Visit and Diplomatic Division (Level 2, Immigration HQ, Jalan Menteri Besar, Bandar Seri Begawan)",
+      "fee": "About B$20 (US$15) single entry (reported by secondary sources; not published by Brunei Immigration), plus courier or sponsor costs",
       "time": "Reported 2 to 6 weeks",
       "startBy": "60 days before departure",
-      "note": "Brunei has no mission in Nigeria and no e-Visa for Nigerians. Which mission will accept the file is not confirmed: ask in writing before sending a passport.",
+      "note": "Brunei has no mission in Nigeria and no e-Visa for Nigerians. Brunei Immigration takes visit visa forms at its Visa, Visit and Diplomatic Division, but no official page says which mission abroad accepts a Nigerian's file: ask in writing (info@immigration.gov.bn) before sending a passport.",
       "steps": [
-        "Email the Brunei Immigration Department and the Brunei High Commission in London to ask which office accepts a Nigerian tourist's application.",
-        "Prepare passport (6+ months valid), photos, bank statements, employment letter, hotel bookings and return flight reservation.",
+        "Email the Brunei Immigration Department (info@immigration.gov.bn) and the Brunei High Commission in London to ask which office accepts a Nigerian tourist's application.",
+        "Download the visit visa form from immigration.gov.bn and prepare passport (6+ months valid), photos, bank statements, employment letter, hotel bookings and return flight reservation.",
         "If a sponsor in Brunei (hotel, tour company or resident) is the route, send them copies so they can file at the Immigration visa section.",
         "Pay the visa fee as instructed and submit; send any passport by tracked courier.",
         "Once the visa is issued, book flights via Dubai (Royal Brunei) so transit stays airside.",
@@ -1283,6 +1384,10 @@
         {
           "label": "Brunei Immigration and National Registration",
           "url": "https://www.immigration.gov.bn/"
+        },
+        {
+          "label": "Brunei Immigration: visit and diplomatic visas",
+          "url": "https://www.immigration.gov.bn/visa-lawatan-diplomatik/"
         },
         {
           "label": "Brunei Ministry of Foreign Affairs",
@@ -1296,10 +1401,10 @@
       "title": "South Korea C-3-9 tourist visa (Nigerian passport)",
       "color": "#b3123a",
       "where": "Korea Visa Application Center (VFS Global), Sterling Bank Plaza, Central Business District, Abuja, for the Embassy of the Republic of Korea",
-      "fee": "About NGN 60,000 single-entry visa fee (about $40) plus about NGN 39,759 VFS service fee (about $27); naira amounts follow the embassy rate and can change",
+      "fee": "NGN 60,000 single-entry visa fee per the embassy (about $44; the VFS page lists NGN 36,000) plus NGN 39,759 VFS service fee (about $29); naira amounts follow the embassy rate and can change",
       "time": "About 2 to 3 weeks after submission",
       "startBy": "About 6 to 7 weeks before the first night (mid-December for a late-January trip)",
-      "note": "The embassy warns that a private tour without an inviter in Korea is harder to justify, so a detailed itinerary and solid bank history matter. Fees are an estimate converted at about NGN 1,500 per dollar.",
+      "note": "The embassy warns that a private tour without an inviter in Korea is harder to justify, so a detailed itinerary and solid bank history matter. Dollar figures use the official rate of about NGN 1,370 per dollar (CBN, 30 November 2026). The embassy and VFS publish different visa fees (NGN 60,000 vs NGN 36,000); the higher one is budgeted here.",
       "steps": [
         "Check the passport is valid at least 6 months beyond the return date, with blank pages.",
         "Book (refundable) round-trip flights via Addis Ababa and hotels for all 14 nights.",
@@ -1318,6 +1423,10 @@
         {
           "label": "Korea e-Arrival Card",
           "url": "https://www.e-arrivalcard.go.kr"
+        },
+        {
+          "label": "Embassy of Korea in Nigeria: visa fees",
+          "url": "https://overseas.mofa.go.kr/ng-en/wpge/m_9859/contents.do"
         }
       ]
     },
@@ -1361,10 +1470,10 @@
       "title": "China tourist (L) visa (Nigerian passport)",
       "color": "#b8441a",
       "where": "Chinese Visa Application Service Center, Churchgate Plaza, Constitution Avenue, Abuja, or the Lagos centre (moved in March 2026: check the address)",
-      "fee": "NGN 10,500 single entry (reduced schedule to 31 Dec 2026) plus about NGN 74,500 service fee; about $55 to $65 total (estimate at NGN 1,500 per dollar)",
+      "fee": "NGN 10,500 single entry (reduced schedule to 31 Dec 2026; NGN 14,000 if not renewed) plus NGN 74,500 service fee; about $60 to $65 total at late-2026 rates of NGN 1,370 to 1,460 per dollar",
       "time": "Usually about 4 to 7 working days after submission",
       "startBy": "About 5 weeks before the first night",
-      "note": "If the fee discount is not renewed for 2027 the visa fee rises somewhat; the service fee is the bigger part either way. Mainland China and Hong Kong need separate visas.",
+      "note": "If the fee discount is not renewed for 2027 the visa fee rises by NGN 3,500; the service fee is the bigger part either way and changes with the exchange rate. Mainland China and Hong Kong need separate visas.",
       "steps": [
         "Check the passport is valid at least 6 months with two blank pages.",
         "Book (refundable) round-trip flights via Addis Ababa and hotels for every night in China.",
@@ -1382,6 +1491,10 @@
         {
           "label": "China Visa Application Service Center",
           "url": "https://www.visaforchina.cn"
+        },
+        {
+          "label": "China visa fees in Nigeria (Travel China Guide, Jan 2026)",
+          "url": "https://www.travelchinaguide.com/embassy/nigeria.htm"
         }
       ]
     },
@@ -1392,7 +1505,7 @@
       "color": "#0f7a4a",
       "where": "In person at the Embassy of Mexico in Abuja, after booking on the SRE appointment system (citas.sre.gob.mx). No courier, mail or agent filing.",
       "fee": "USD 54 equivalent, paid in naira into the embassy bank account; non-refundable.",
-      "time": "Appointments for each month open on the last working day of the month before; the decision follows the interview (allow 2 to 4 weeks overall, unconfirmed).",
+      "time": "Appointments for each month open on the last working day of the month before; the embassy says processing may take up to ten working days, and it may ask for more documents after the interview, which adds time.",
       "startBy": "About 75 days before departure: book on the next appointment release (end of December 2026 for a February 2027 trip).",
       "note": "Not needed if the traveller already holds a valid US, Canadian, UK, Japanese or Schengen visa stamped in the passport. A Mexican visa is also required to change planes in Mexico, so Mexico must be the final stop.",
       "steps": [
@@ -1408,6 +1521,10 @@
         {
           "label": "Embassy of Mexico in Nigeria: visa appointments",
           "url": "https://embamex.sre.gob.mx/nigeria/en/visas3"
+        },
+        {
+          "label": "Embassy of Mexico in Nigeria: Mexican visa requirements",
+          "url": "https://embamex.sre.gob.mx/nigeria/index.php/en/55-mexican-visa"
         },
         {
           "label": "Visa policy of Mexico (Wikipedia)",
@@ -1454,10 +1571,10 @@
       "title": "Panamanian tourist visa for the Nigerian passport (via the embassy in Morocco or Egypt)",
       "color": "#8a3b12",
       "where": "Panama's 2026 classification list names its embassies in Rabat (Morocco) or Cairo (Egypt) for Nigerian applicants; there is no Panamanian mission in Nigeria.",
-      "fee": "Not published for Nigerians; estimate USD 50 to 100, plus the cost of reaching Rabat or Cairo if a visit is required.",
+      "fee": "SNM processing fee B/.50 (USD 50); embassy charges are not published, so allow USD 50 to 100, plus the cost of reaching Rabat or Cairo if a visit is required.",
       "time": "Several weeks: the embassy forwards the file to the National Migration Service (SNM) in Panama for approval.",
       "startBy": "About 100 days before departure; for a February 2027 trip that is already tight.",
-      "note": "Not needed with a valid multiple-entry UK, EU, Canadian, Australian, Japanese, Korean or Singapore visa or residence permit used before (30 days). Sources conflict on US visas. Airside transit at Tocumen is normally visa-free.",
+      "note": "Not needed with a valid, previously used multiple-entry visa from the US, UK, an EU state, Canada, Australia, Japan, Korea or Singapore (6+ months left), or a US green card: entry for up to 30 days under Executive Decree 196 of 2024. Airside transit at Tocumen is normally visa-free.",
       "steps": [
         "Email the Panamanian embassy in Rabat or Cairo to confirm how a Nigerian resident files and whether a visit is needed.",
         "If a visit is needed, arrange the Moroccan or Egyptian visa first.",
@@ -1470,6 +1587,14 @@
         {
           "label": "Panama passport classification list (2026, PDF)",
           "url": "https://www.sprfmo.int/assets/Meetings/01-COMM/14th-Commission-2026/CLASIFICACION-_PASAPORTE-ORDINARIOS_V.A..pdf"
+        },
+        {
+          "label": "Gaceta Oficial 30149-D: Executive Decree 196 of 28 Oct 2024 (PDF)",
+          "url": "https://www.gacetaoficial.gob.pa/pdfTemp/30149_D/GacetaNo_30149d_20241028.pdf"
+        },
+        {
+          "label": "BAL: Panama visa exemption policy expanded (Nov 2024)",
+          "url": "https://www.bal.com/immigration-news/panama-visa-exemption-policy-expanded/"
         },
         {
           "label": "Visa policy of Panama (Wikipedia)",
@@ -1519,16 +1644,16 @@
       "short": "Dominican visa",
       "title": "Dominican Republic tourist visa for the Nigerian passport (via the embassy in Cairo)",
       "color": "#2b4c9b",
-      "where": "The Dominican embassy in Cairo, which is accredited to Nigeria; there is no Dominican mission in Nigeria. Ask first whether postal filing is accepted.",
-      "fee": "Not published for Nigerians; estimate USD 60 to 130 (single-entry TS visa).",
-      "time": "Several weeks including posting documents to and from Cairo (estimate).",
+      "where": "The consular section of the Dominican embassy in Cairo, which serves Nigeria; there is no Dominican mission in Nigeria. MIREX lists in-person and email filing: ask Cairo which applies.",
+      "fee": "US$100 for a single-entry tourist visa (TS, 60 days), per the MIREX consular fee table (multiple-entry TM: US$150); courier costs to and from Cairo are extra.",
+      "time": "10 to 20 working days (MIREX), plus courier time to and from Cairo.",
       "startBy": "About 100 days before departure; for a February 2027 trip that is already tight.",
       "note": "Not needed if the traveller holds a valid US, Canadian, UK or Schengen visa or residence: then up to 30 days without a Dominican visa.",
       "steps": [
-        "Email the Dominican embassy in Cairo to confirm filing method, fee and payment.",
+        "Email the Dominican embassy in Cairo (consularegipto@mirex.gob.do) to confirm filing method and payment.",
         "Get a Nigeria Police character certificate.",
         "Gather bank statements, an employment or business letter, hotel bookings and a return ticket via Istanbul and Panama.",
-        "Fill in the MIREX visa form, attach photo and copies and pay the fee.",
+        "Fill in the MIREX visa form, attach photo and copies and pay the US$100 fee.",
         "Send or take the file to Cairo and track it; collect the visa.",
         "Fill in the e-Ticket form before check-in and carry the bookings and funds proof."
       ],
@@ -1538,12 +1663,16 @@
           "url": "https://www.godominicanrepublic.com/travel/entry-requirements"
         },
         {
-          "label": "MIREX",
-          "url": "https://mirex.gob.do/"
+          "label": "MIREX: visas (requirements, 10-20 working days)",
+          "url": "https://servicios360.mirex.gob.do/visas/"
         },
         {
-          "label": "Dominican missions abroad (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_the_Dominican_Republic"
+          "label": "MIREX: consular fees (TS US$100)",
+          "url": "https://servicios360.mirex.gob.do/tasas-consulares/"
+        },
+        {
+          "label": "Dominican embassy in Egypt (consular area includes Nigeria)",
+          "url": "https://egy.mirex.gob.do/"
         }
       ]
     },
@@ -1553,7 +1682,7 @@
       "title": "Jamaican visitor visa for the Nigerian passport",
       "color": "#1f7a3a",
       "where": "High Commission of Jamaica, 128 Aliyu Modibbo Street, Guzape, Abuja (consular walk-in Tue-Thu 9:00-12:00), or the Jamaican consulate in Lagos",
-      "fee": "Not published for Nigeria; estimate USD 30-100 (confirm by email: consular-jhcnig@mfaft.gov.jm)",
+      "fee": "Not published for Nigeria; budget about USD 100-115 (Jamaican guidance lists US$100 for an entry visa; the Washington embassy adds a US$15 consular fee). Confirm by email: consular-jhcnig@mfaft.gov.jm",
       "time": "3 business days, or 2-3 weeks if referred to Kingston",
       "startBy": "60 days before departure (Air Peace dates first)",
       "note": "No waiver for Nigerians holding US/UK/Schengen visas. The trip also needs a confirmed Air Peace seat to Barbados and an interCaribbean seat to Kingston; Barbados itself needs no visa.",
@@ -1571,6 +1700,14 @@
           "url": "https://mfaft.gov.jm/site/jamaicas-high-commission-in-nigeria-relocates/"
         },
         {
+          "label": "Embassy of Jamaica, Washington: entry requirements and consular fee",
+          "url": "https://www.embwashington.mfaft.gov.jm/visitor_to_jamaica"
+        },
+        {
+          "label": "UWI Mona: Jamaican entry visa cost",
+          "url": "https://www.mona.uwi.edu/iso/living-in-jamaica/immigration"
+        },
+        {
           "label": "Visa policy of Jamaica (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Jamaica"
         },
@@ -1586,7 +1723,7 @@
       "title": "Antigua and Barbuda Electronic Entry Visa for the Nigerian passport",
       "color": "#a8306a",
       "where": "Online: evisa.immigration.gov.ag (official portal)",
-      "fee": "About USD 100 single entry (secondary sources; confirm on the portal)",
+      "fee": "About USD 100 single entry (secondary sources agree; the official price list is posted as an image on immigration.gov.ag, so check it on the portal before paying)",
       "time": "Not published; allow 2-4 weeks",
       "startBy": "45 days before departure",
       "note": "Since the 27 May 2026 Cabinet decision no waivers are given to travellers from Africa, even with a US/UK/Canada/Schengen visa. A 45-day travel history is checked against Ebola outbreak areas.",
@@ -1604,6 +1741,10 @@
           "url": "https://evisa.immigration.gov.ag/"
         },
         {
+          "label": "Antigua and Barbuda Immigration: visa fees",
+          "url": "https://immigration.gov.ag/fees/visa-fees/"
+        },
+        {
           "label": "Waivers suspended for Africa (Visas News)",
           "url": "https://visasnews.com/en/antigua-and-barbuda-suspends-visa-waivers-for-travelers-from-africa-amid-heightened-health-vigilance/"
         },
@@ -1618,14 +1759,14 @@
       "short": "St Lucia visa",
       "title": "St Lucia non-immigrant visa for the Nigerian passport",
       "color": "#1e6aa8",
-      "where": "Immigration Department, Royal Saint Lucia Police Force (Castries); no St Lucian mission in Nigeria, so confirm whether email submission is accepted",
+      "where": "Immigration Department, Royal Saint Lucia Police Force (Castries; immigration@rslpf.com, +1 758 456-4055); no St Lucian mission in Nigeria, so confirm with them whether email submission is accepted",
       "fee": "EC$125 (about USD 46) single entry; EC$190 multiple entry",
       "time": "About 5 working days; submit at least 2 weeks before travel",
       "startBy": "30 days before departure",
       "note": "No confirmed waiver for holders of US/UK/Schengen visas. The trip also needs an Air Peace seat to Barbados plus a Barbados-St Lucia hop.",
       "steps": [
         "Confirm Air Peace Lagos-Barbados dates and book a Barbados-St Lucia seat (interCaribbean or LIAT20).",
-        "Download the non-immigrant visa form from govt.lc and contact St Lucia Immigration to confirm how to submit from Nigeria.",
+        "Download the non-immigrant visa form from govt.lc and email St Lucia Immigration (immigration@rslpf.com) to confirm how to submit from Nigeria.",
         "Attach passport copy (6+ months), 2 certified passport photos, return tickets, hotel bookings and bank statements.",
         "Pay EC$125 as instructed by Immigration and keep the receipt.",
         "Wait about 5 working days for the approval and print it.",
@@ -1651,8 +1792,8 @@
       "short": "Grenada visa",
       "title": "Grenada visa for the Nigerian passport (until the waiver starts)",
       "color": "#b5452a",
-      "where": "A Grenadian mission (for example the High Commission in London, by post) or as directed by Grenada Immigration; just an honorary consul in Nigeria",
-      "fee": "About USD 100 single entry, up to GBP 200 + GBP 30 processing via London (sources disagree); USD 0 if the waiver is in force",
+      "where": "A Grenadian mission (for example the High Commission in London, by appointment, with a courier for applicants outside the UK) or as directed by Grenada Immigration; just an honorary consul in Nigeria",
+      "fee": "GBP 200 single entry (GBP 375 multiple) plus GBP 30 processing at the London High Commission, about US$300 in all, cashless; USD 0 if the waiver is in force",
       "time": "Apply at least 6 weeks before departure",
       "startBy": "60 days before departure",
       "note": "Check first whether the visa waiver announced in 2026 has been gazetted and added to IATA Timatic; if yes, no visa is needed but bring funds, hotel and return tickets.",
@@ -1660,7 +1801,7 @@
         "Ask Grenada's honorary consul in Nigeria and Grenada Immigration whether the Nigerian waiver is in force, and ask Air Peace whether Timatic shows it.",
         "If a visa is still needed, get the form and instruction sheet from the Grenada High Commission and confirm it accepts Nigerian applicants by post.",
         "Prepare passport (6+ months), photos, bank statements, employer letter, hotel bookings and return tickets.",
-        "Pay the fee as instructed and send the application at least 6 weeks ahead.",
+        "Pay the GBP 200 + GBP 30 fee by card or bank transfer as instructed and send the application at least 6 weeks ahead.",
         "Book Air Peace Lagos-Barbados and a Barbados-Grenada seat once the visa or waiver is confirmed.",
         "Carry the yellow fever card and printed bookings for the Barbados and Grenada immigration desks."
       ],
@@ -1668,6 +1809,14 @@
         {
           "label": "Grenada High Commission London consular services",
           "url": "https://grenada-highcommission.co.uk/consular-services/"
+        },
+        {
+          "label": "Grenada High Commission London: passport and visa fees",
+          "url": "https://grenada-highcommission.co.uk/wp-content/uploads/2026/08/Passport-and-Visa-Fees-2024-3.pdf"
+        },
+        {
+          "label": "Grenada visa requirements list (Nigeria: Prior to Arrival)",
+          "url": "https://grenada-highcommission.co.uk/wp-content/uploads/2024/02/COUNTRIES-THAT-REQUIRE-VISA-TO-ENTER-GRENADA.pdf"
         },
         {
           "label": "Grenada visa waiver status (Nomad Lawyer, Oct 2026)",
@@ -1684,8 +1833,8 @@
       "short": "Peru visa",
       "title": "Peruvian tourist visa (and the transit visa) for the Nigerian passport",
       "color": "#6f3fa0",
-      "where": "Consular section of the Embassy of Peru in Accra, Ghana (no Peruvian consulate in Nigeria), after registering in e-SAMI; transit visa from Brazil (Abuja/Lagos) or Colombia (online)",
-      "fee": "About USD 30 for Peru, plus about USD 40-130 for the Brazilian or Colombian transit visa (estimate)",
+      "where": "Consular section of the Embassy of Peru in Accra, Ghana (no Peruvian consulate in Nigeria), after registering in e-SAMI; transit visa from the Brazilian Consulate-General in Lagos (it handles visas for all of Nigeria) or from Colombia (online)",
+      "fee": "About USD 30 for Peru, plus about USD 40-130 for the Brazilian or Colombian transit visa (estimate; third-party sites quote about USD 48 for a Brazilian visit visa and about USD 50 for Colombian visas)",
       "time": "Peru: set by the consul, interview possible; allow 4-6 weeks. Transit visa: 2-4 weeks",
       "startBy": "90 days before departure",
       "note": "No waiver for Nigerians holding US/UK/Schengen visas. Choose the routing first: Ethiopian via Sao Paulo needs a Brazilian visa; Turkish via Bogota needs a Colombian transit visa; Europe needs a Schengen airport transit visa.",
@@ -1694,7 +1843,7 @@
         "Register in e-SAMI and complete the tourist visa application.",
         "Gather passport (6+ months), photos, bank statements, employer letter, hotel bookings, return ticket and yellow fever card.",
         "Travel to Accra (ECOWAS, no visa) if the consul asks for an in-person visit, and pay about USD 30.",
-        "Apply for the connecting visa: Brazilian visa at the Brazilian embassy in Abuja for the Sao Paulo route, or a Colombian transit visa online for the Bogota route.",
+        "Apply for the connecting visa: Brazilian visit visa at the Brazilian Consulate-General in Lagos for the Sao Paulo route, or a Colombian transit visa online for the Bogota route.",
         "Book the long-haul ticket on one booking through to Lima after both visas are issued."
       ],
       "sources": [
@@ -1707,8 +1856,8 @@
           "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-08/brazil-restrict-entry-immigrants-without-visas"
         },
         {
-          "label": "Embassy of Brazil in Abuja",
-          "url": "https://www.gov.br/mre/pt-br/embaixada-abuja"
+          "label": "Consulate-General of Brazil in Lagos: visit visa",
+          "url": "https://www.gov.br/mre/pt-br/consulado-lagos/applying-for-visit-visa-vivis/visita-visit"
         },
         {
           "label": "Colombia visas (Cancilleria)",
@@ -1722,7 +1871,7 @@
       "title": "Brazil visit visa (VIVIS) for the Nigerian passport",
       "color": "#138a3e",
       "where": "Consulate-General of Brazil, 257 Kofo Abayomi Street, Victoria Island, Lagos (covers all of Nigeria)",
-      "fee": "Unconfirmed: about USD 40 to 110 (check the consulate's fee table); the US partner pays USD 80.90 for the e-Visa",
+      "fee": "About USD 80 (80 reais-ouro on Brazil's consular fee table from 1 June 2026; confirm the amount when booking, as reciprocity can raise it); the US partner pays USD 80.90 for the e-Visa",
       "time": "2 to 6 weeks after the appointment",
       "startBy": "Early December 2026 for a January trip; by mid-December for February",
       "note": "Nigeria is not on Brazil's African e-visa list (Sept 2026), so ignore any site selling a Brazil e-visa to Nigerians.",
@@ -1743,6 +1892,10 @@
         {
           "label": "Nigeria left out of Brazil's African e-visa (Gazette, Sept 2026)",
           "url": "https://gazettengr.com/?p=502523"
+        },
+        {
+          "label": "Brazil visa for Nigerian passport holders (fee table summary, Nov 2026)",
+          "url": "https://www.visa-requirements.io/visa-requirements/brazil/from/nigerian-passport-holders/"
         }
       ]
     },
