@@ -7,7 +7,7 @@ Input: one or more JSON files, each an array of entries in the shape described i
   python tools/add_destinations.py research/*.json            add new places (Top 50 row + trip entry + visa pack)
   python tools/add_destinations.py research/*.json --refresh  also REPLACE places that already exist (re-research)
 
-A new place goes into data/top-50.json at top50.rank (1-based; default: the end), and into winter-2027.json with
+A new place goes into data/ranking.json at top50.rank (1-based; default: the end), and into winter-2027.json with
 more = winter-2027.html#<id> (its generated profile). Each merged entry gets checked = today for visa, costs and events (override with a "checked" object in the
 batch, e.g. only {"visa": "..."} when only visas were re-checked). On --refresh an existing entry is replaced field by field;
 its "more" link and profile css are kept. Afterwards run: python tools/build_pages.py; python tools/make_gif.py;
@@ -59,7 +59,7 @@ def main(argv):
     files = [Path(a) for a in argv if not a.startswith('--')]
     if not files: print(__doc__); return 2
     trip = json.loads((R / 'winter-2027.json').read_text(encoding='utf-8'))
-    top = json.loads((R / 'top-50.json').read_text(encoding='utf-8'))
+    top = json.loads((R / 'ranking.json').read_text(encoding='utf-8'))
     vp = json.loads((R / 'visa-pack.json').read_text(encoding='utf-8'))
     dests = {d['id']: d for d in trip['destinations']}
     places = {p['name']: p for p in top['places']}
@@ -125,10 +125,10 @@ def main(argv):
             else: vp['packs'].insert(max(0, len(vp['packs']) - 1), pack)  # before the generic "easy" pack
             packs[pack['id']] = pack
     (R / 'winter-2027.json').write_text(json.dumps(trip, indent=2, ensure_ascii=False) + '\n', encoding='utf-8', newline='\n')
-    (R / 'top-50.json').write_text(json.dumps(top, indent=1, ensure_ascii=False) + '\n', encoding='utf-8', newline='\n')
+    (R / 'ranking.json').write_text(json.dumps(top, indent=1, ensure_ascii=False) + '\n', encoding='utf-8', newline='\n')
     (R / 'visa-pack.json').write_text(json.dumps(vp, indent=2, ensure_ascii=False) + '\n', encoding='utf-8', newline='\n')
     print(f'written: {len(trip["destinations"])} destinations, {len(top["places"])} ranked, {len(vp["packs"])} visa packs')
-    print('next: python tools/build_pages.py && python tools/make_gif.py && python tools/check_site.py')
+    print('next: python tools/rank.py && python tools/build_pages.py && python tools/make_gif.py && python tools/check_site.py')
     return 0
 
 

@@ -17,14 +17,16 @@ Trip research and comparisons, published at **https://wernercd.github.io/TravelP
 | File | Holds | Read by |
 |---|---|---|
 | `site/data/winter-2027.json` | every costed destination: fares, hotel and daily ranges, extras, visas (`entry.us` / `entry.ng`), season, route, events, flags, chart note, optional `profile` | planner, paperwork, when, at-a-glance (in the browser) and `tools/build_pages.py`, `tools/make_gif.py` |
-| `site/data/top-50.json` | the realism ranking (file order = rank): name, region, verdict, why, source and `plan`, the id of its entry in `winter-2027.json` (every place is fully costed) | `top50.js` |
+| `site/data/ranking.json` | the realism ranking (file order = rank): name, region, why, source, `plan` (the id of its entry in `winter-2027.json`), an optional `adjust` {points, why} for a judgement call, and the `verdict`, `score` and `parts` that `tools/rank.py` computes | `top50.js` |
 | `site/data/visa-pack.json` | Nigerian document checklists | `visapack.js` |
 
 Pages hold layout and prose only. Numbers inside prose are markers that `tools/build_pages.py` fills from the JSON:
 `<!--fig:japan.total-->...<!--/fig-->` (keys `total`, `flightUS`, `flightNG`, `extras`, `visa`, `package`, `hotel14`, `daily14`, `hotelN`, `dailyN`), `<!--fig:count-->` (how many costed destinations), `<!--gen:chart-->` (the chart image and its alt text) and `<!--gen:profiles-->` (a profile card for every destination, in Top 50 order; `profile` holds why, extrasWhat, route, notes and sources) and `<!--gen:links-->` (official visa sites). Since 2026-11-29 no destination has a hand-written section: every place, including the original thirteen, is a generated card, and check_site fails unless there is one card and one links row per destination.
 
 **To change data:** edit the JSON, then run `python tools/build_pages.py` and `python tools/make_gif.py`. `check_site.py` (run by CI) fails if any page or the chart is out of date, or if a cost figure is typed by hand in a comparison table or route.
-**To add or re-research destinations:** research them in the shape `tools/research-brief.md` describes (one JSON array per batch), then `python tools/add_destinations.py batch.json --dry` to validate and without `--dry` to merge: it writes the `winter-2027.json` entry (with a `profile`, so a detail card is generated), the `top-50.json` row (at `top50.rank`) and any Nigerian visa pack. `--refresh` replaces places that already exist. Then run `build_pages.py`, `make_gif.py` and `check_site.py`. The `travel-planner` Claude skill walks through refresh, suggest and add.
+**To add or re-research destinations:** research them in the shape `tools/research-brief.md` describes (one JSON array per batch), then `python tools/add_destinations.py batch.json --dry` to validate and without `--dry` to merge: it writes the `winter-2027.json` entry (with a `profile`, so a detail card is generated), the `ranking.json` row (at `top50.rank`) and any Nigerian visa pack. `--refresh` replaces places that already exist. Then run `build_pages.py`, `make_gif.py` and `check_site.py`. The `travel-planner` Claude skill walks through refresh, suggest and add.
+
+**Ranking:** `python tools/rank.py` scores every place out of 100 from the trip data (Nigerian paperwork 35, US paperwork 10, getting there 20, weather 15, cost 10, variety 10, plus a judgement `adjust` of up to 15 either way) and sets the verdict: Strong = no embassy visa for either passport, weather 3+ of 5, no adjust of -10 or worse and a score of 65+. Run it after any data change; `check_site.py` fails if the order is out of date. To move a place, change its data or give it an `adjust` with a reason; never reorder the file by hand.
 
 **Freshness:** every destination has `checked: {visa, costs, events}` (the date each part was last researched) and the trip file has `staleAfter` (days: visa 30, costs 45, events 60). `site/fresh.js` works out the age in the browser, so the planner, paperwork, when, at-a-glance, Top 50 and profile cards show "Checked <date>" or an amber **Stale** warning on their own as time passes. `python tools/stale_report.py` lists stale parts (`--soon N` looks ahead, `--ids` for a refresh batch); `check_site.py` warns about them without failing and fails on missing or future dates. `add_destinations.py` stamps today on merged entries.
 
@@ -49,6 +51,7 @@ site/            the published site (GitHub Pages serves this folder)
   404.html
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
+  rank.py              orders ranking.json by the realism score and sets each verdict (--check, --show)
   add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
   claims.py            verifies data-claim spans and bans unchecked ranking words (used by check_site.py)
   check_links.py       fetches every external link once and lists the ones that fail (on demand)

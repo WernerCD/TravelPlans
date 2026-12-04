@@ -74,7 +74,7 @@ def check(site, dests, figures):
             if why: errors.append(f"{page.name}: {why}")
         for m in RANK.finditer(page_text(html)):
             errors.append(f"{page.name}: unchecked ranking claim '{m.group(0)}' (wrap it in a data-claim span or reword; see tools/claims.py)")
-    for name in ("winter-2027.json", "top-50.json", "visa-pack.json"):
+    for name in ("winter-2027.json", "ranking.json", "visa-pack.json"):
         s = (site / "data" / name).read_text(encoding="utf-8")
         for m in RANK.finditer(s):
             errors.append(f"data/{name}: ranking claim '{s[max(0, m.start() - 40):m.end() + 10].strip()}' can't be checked in data: reword it")

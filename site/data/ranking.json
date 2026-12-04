@@ -1,0 +1,1922 @@
+{
+ "checked": "29 November 2026",
+ "note": "Order is the realism rank for a US + Nigerian passport couple, Jan/Feb 2027. Places with \"plan\" take their visas, season and total from winter-2027.json; the rest are screened (totals are rough estimates: both flights, mid-range hotel, daily costs, 14 nights).",
+ "places": [
+  {
+   "name": "Senegal",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "senegal",
+   "score": 88.1,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 16,
+    "weather": 12,
+    "cost": 9.1,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "No visa for either passport and direct flights from Lagos",
+   "source": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+  },
+  {
+   "name": "Benin",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "benin",
+   "score": 88.0,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 16,
+    "weather": 12,
+    "cost": 10.0,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Vodun Days in the window, cheap, NG visa-free and reachable by road; US e-visa EUR 50",
+   "source": "https://evisa.bj/"
+  },
+  {
+   "name": "The Gambia",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "thegambia",
+   "score": 86.8,
+   "parts": {
+    "ng": 35,
+    "us": 9,
+    "travel": 12,
+    "weather": 15,
+    "cost": 9.8,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Best Jan/Feb beach weather and NG visa-free; US visa rule conflicts (plan $100+ cash), indirect flights",
+   "source": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
+  },
+  {
+   "name": "Togo",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "togo",
+   "score": 86.0,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 16,
+    "weather": 12,
+    "cost": 10.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Cheap and close for NG (visa-free, short hop); fewer sights for 2 weeks, US e-visa needed",
+   "source": "https://voyage.gouv.tg/"
+  },
+  {
+   "name": "Ghana",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "ghana",
+   "score": 86.0,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 16,
+    "weather": 12,
+    "cost": 10.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "No visa for the Nigerian passport and a 1-hour flight from Lagos; the US e-Visa costs US$260",
+   "source": "https://evisa.immigration.gov.gh"
+  },
+  {
+   "name": "Côte d'Ivoire",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "cotedivoire",
+   "score": 83.3,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 12,
+    "weather": 12,
+    "cost": 9.3,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Nigerian visa-free under ECOWAS, US e-visa EUR 73; catch is Abidjan prices and a yellow fever card for both",
+   "source": "https://snedai.com/e-visa/"
+  },
+  {
+   "name": "Rwanda",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "rwanda",
+   "score": 82.6,
+   "parts": {
+    "ng": 32,
+    "us": 9,
+    "travel": 16,
+    "weather": 12,
+    "cost": 5.6,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Visa on arrival for both (free for the Nigerian) and direct flights from Lagos; gorilla permits are costly",
+   "source": "https://support.irembo.gov.rw/en/support/solutions/articles/47001269408-rwandan-visas-on-arrival"
+  },
+  {
+   "name": "Sierra Leone",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "sierraleone",
+   "score": 82.0,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 8,
+    "weather": 15,
+    "cost": 9.0,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Superb Jan/Feb beaches, NG visa-free with Air Peace direct; long US routing and pricey Freetown",
+   "source": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements"
+  },
+  {
+   "name": "Kenya",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "kenya",
+   "score": 80.2,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 12,
+    "weather": 12,
+    "cost": 6.2,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "No eTA for Nigerians, nonstop from Lagos, dry-season safari plus the coast",
+   "source": "https://www.etakenya.go.ke/"
+  },
+  {
+   "name": "Cape Verde",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "capeverde",
+   "score": 79.6,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 8,
+    "weather": 12,
+    "cost": 8.6,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "ECOWAS keeps the Nigerian passport visa-free; islands, dry winter, Mindelo Carnival",
+   "source": "https://www.ease.gov.cv/"
+  },
+  {
+   "name": "Maldives",
+   "region": "Indian Ocean",
+   "verdict": "Strong",
+   "plan": "maldives",
+   "score": 78.5,
+   "parts": {
+    "ng": 32,
+    "us": 9,
+    "travel": 12,
+    "weather": 15,
+    "cost": 6.5,
+    "variety": 4,
+    "adjust": 0
+   },
+   "why": "Free visa on arrival for both passports; expensive and beach-only",
+   "source": "https://imuga.immigration.gov.mv/"
+  },
+  {
+   "name": "Cameroon (Kribi)",
+   "region": "Central Africa",
+   "verdict": "Strong",
+   "plan": "cameroonkribi",
+   "score": 77.8,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 12,
+    "weather": 12,
+    "cost": 9.8,
+    "variety": 6,
+    "adjust": -4
+   },
+   "adjust": {
+    "points": -4,
+    "why": "armed conflict in the Northwest, Southwest and Far North"
+   },
+   "why": "Nigerian enters free and the flight is short; US needs a pricey e-visa and conflict regions must be avoided",
+   "source": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+  },
+  {
+   "name": "Guinea",
+   "region": "West Africa",
+   "verdict": "Strong",
+   "plan": "guinea",
+   "score": 76.4,
+   "parts": {
+    "ng": 35,
+    "us": 7,
+    "travel": 8,
+    "weather": 12,
+    "cost": 8.4,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Visa-free for the Nigerian (ECOWAS); US $100 online e-visa; rough roads and thin tourism",
+   "source": "https://www.paf.gov.gn/visa"
+  },
+  {
+   "name": "Ethiopia",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "ethiopia",
+   "score": 74.8,
+   "parts": {
+    "ng": 24,
+    "us": 7,
+    "travel": 16,
+    "weather": 15,
+    "cost": 8.8,
+    "variety": 8,
+    "adjust": -4
+   },
+   "adjust": {
+    "points": -4,
+    "why": "armed conflict in Amhara (Lalibela, Gondar)"
+   },
+   "why": "Same e-Visa for both and one airline from both cities; Amhara security is the catch",
+   "source": "https://www.evisa.gov.et/"
+  },
+  {
+   "name": "Seychelles",
+   "region": "Indian Ocean",
+   "verdict": "Strong",
+   "plan": "seychelles",
+   "score": 72.8,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 12,
+    "weather": 9,
+    "cost": 5.8,
+    "variety": 6,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "Nigerian travel authorisations get extra screening since 2023"
+   },
+   "why": "No visa for either passport, but costly, wet in Jan/Feb, and Nigerian TAs get extra screening",
+   "source": "https://seychelles.govtas.com/"
+  },
+  {
+   "name": "Thailand",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "plan": "thailand",
+   "score": 72.3,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 9.3,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Best weather of the year, huge variety, low costs; the Nigerian e-visa needs NDLEA and police clearances first",
+   "source": "https://abuja.thaiembassy.org/th/content/thailand-e-visa-application-requirements"
+  },
+  {
+   "name": "Palau",
+   "region": "Pacific",
+   "verdict": "Strong",
+   "plan": "palau",
+   "score": 71.3,
+   "parts": {
+    "ng": 32,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 4.3,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Easy entry for both and peak dive season; very long, expensive trip for both",
+   "source": "https://www.palautravel.pw"
+  },
+  {
+   "name": "Djibouti",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "djibouti",
+   "score": 70.9,
+   "parts": {
+    "ng": 24,
+    "us": 7,
+    "travel": 12,
+    "weather": 15,
+    "cost": 6.9,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Easy e-Visa for both and whale-shark season; pricey and little to fill 14 nights",
+   "source": "https://www.evisa.gouv.dj/"
+  },
+  {
+   "name": "Vietnam",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "plan": "vietnam",
+   "score": 70.3,
+   "parts": {
+    "ng": 24,
+    "us": 7,
+    "travel": 8,
+    "weather": 12,
+    "cost": 9.3,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Same $25 e-visa for both passports; avoid the Tet week around 6 Feb",
+   "source": "https://evisa.gov.vn/"
+  },
+  {
+   "name": "Qatar",
+   "region": "Middle East",
+   "verdict": "Strong",
+   "plan": "qatar",
+   "score": 70.0,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 16,
+    "weather": 15,
+    "cost": 8.0,
+    "variety": 4,
+    "adjust": -3
+   },
+   "adjust": {
+    "points": -3,
+    "why": "reports of Nigerian visa refusals"
+   },
+   "why": "Direct Qatar Airways from Lagos/Abuja and perfect weather; NG visa needs prebooked hotel, approval uncertain",
+   "source": "https://www.visitqatar.com/intl-en/practical-info/visas"
+  },
+  {
+   "name": "Malaysia",
+   "region": "Southeast Asia",
+   "verdict": "Strong",
+   "plan": "malaysia",
+   "score": 69.5,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 12,
+    "cost": 9.5,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Low total; Nigerian eVisa online, no visa for the US passport",
+   "source": "https://malaysiavisa.imi.gov.my/evisa/evisa.jsp"
+  },
+  {
+   "name": "Uganda",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "uganda",
+   "score": 69.3,
+   "parts": {
+    "ng": 24,
+    "us": 7,
+    "travel": 12,
+    "weather": 12,
+    "cost": 4.3,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Same $50 e-Visa for both; gorillas are the draw and the main cost",
+   "source": "https://visas.immigration.go.ug/"
+  },
+  {
+   "name": "Tanzania and Zanzibar",
+   "region": "East Africa",
+   "verdict": "Strong",
+   "plan": "tanzania",
+   "score": 69.1,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 12,
+    "weather": 15,
+    "cost": 5.1,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Safari plus a beach week in the best season; e-visa for both, one of the pricier choices",
+   "source": "https://visa.immigration.go.tz/"
+  },
+  {
+   "name": "Mauritius",
+   "region": "Indian Ocean",
+   "verdict": "Possible",
+   "plan": "mauritius",
+   "score": 76.0,
+   "parts": {
+    "ng": 32,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 8.0,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "No visa to file for either passport; the catch is the 14-day Nigerian limit and cyclone season",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Mauritius"
+  },
+  {
+   "name": "Fiji",
+   "region": "Pacific",
+   "verdict": "Possible",
+   "plan": "fiji",
+   "score": 73.0,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 8,
+    "weather": 6,
+    "cost": 6.0,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Visa-free for both; wet cyclone season and a very long NG route",
+   "source": "https://www.foreignaffairs.gov.fj/fiji-high-commission-new-zealand/visa-permits-waivers/"
+  },
+  {
+   "name": "Liberia",
+   "region": "West Africa",
+   "verdict": "Possible",
+   "plan": "liberia",
+   "score": 71.4,
+   "parts": {
+    "ng": 35,
+    "us": 2,
+    "travel": 8,
+    "weather": 12,
+    "cost": 8.4,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "NG visa-free, good surf; US likely needs a $160+ embassy visa, costly hotels, rough roads",
+   "source": "https://visaonarrival.lis.gov.lr/"
+  },
+  {
+   "name": "Guinea-Bissau (Bijagós)",
+   "region": "West Africa",
+   "verdict": "Possible",
+   "plan": "guineabissau",
+   "score": 69.9,
+   "parts": {
+    "ng": 35,
+    "us": 9,
+    "travel": 8,
+    "weather": 15,
+    "cost": 6.9,
+    "variety": 6,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "military rule since the November 2025 coup; US advisory Level 3"
+   },
+   "why": "Free for the Nigerian, cash visa on arrival for the US, great dry-season islands; coup politics is the catch",
+   "source": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements"
+  },
+  {
+   "name": "Egypt",
+   "region": "North Africa",
+   "verdict": "Possible",
+   "plan": "egypt",
+   "score": 68.9,
+   "parts": {
+    "ng": 10,
+    "us": 9,
+    "travel": 16,
+    "weather": 15,
+    "cost": 8.9,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Perfect winter weather and a nonstop from Lagos, but an embassy visa for the Nigerian passport",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt"
+  },
+  {
+   "name": "Comoros",
+   "region": "Indian Ocean",
+   "verdict": "Possible",
+   "plan": "comoros",
+   "score": 67.5,
+   "parts": {
+    "ng": 32,
+    "us": 9,
+    "travel": 8,
+    "weather": 6,
+    "cost": 8.5,
+    "variety": 4,
+    "adjust": 0
+   },
+   "why": "Visa on arrival for both passports, but wet cyclone season, Ramadan and long connections",
+   "source": "https://www.gov.uk/foreign-travel-advice/comoros/entry-requirements"
+  },
+  {
+   "name": "Samoa",
+   "region": "Pacific",
+   "verdict": "Possible",
+   "plan": "samoa",
+   "score": 67.4,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 4,
+    "weather": 6,
+    "cost": 6.4,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "No visa for either passport; wet cyclone season and a three-stop Nigerian route",
+   "source": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements"
+  },
+  {
+   "name": "Barbados",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "barbados",
+   "score": 67.3,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 12,
+    "weather": 15,
+    "cost": 6.3,
+    "variety": 4,
+    "adjust": -15
+   },
+   "adjust": {
+    "points": -15,
+    "why": "Air Peace flies from Lagos monthly at best, with no visa-free backup route"
+   },
+   "why": "No visa for either passport, but the only practical flight from Nigeria is monthly at best",
+   "source": "https://www.travelform.gov.bb/"
+  },
+  {
+   "name": "Colombia",
+   "region": "South America",
+   "verdict": "Possible",
+   "plan": "colombia",
+   "score": 66.2,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 12,
+    "weather": 15,
+    "cost": 9.2,
+    "variety": 10,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "discretionary, document-heavy Nigerian visa; refusals happen"
+   },
+   "why": "Superb dry-season variety and value; the Nigerian visa is discretionary and paperwork-heavy",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3969_2026.htm"
+  },
+  {
+   "name": "Turkey",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "turkey",
+   "score": 65.8,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 20,
+    "weather": 6,
+    "cost": 9.8,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Nonstop from Lagos and lots to see, but a Nigerian sticker visa and cold weather",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+  },
+  {
+   "name": "St Kitts and Nevis",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "stkittsandnevis",
+   "score": 65.5,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 6.5,
+    "variety": 6,
+    "adjust": -15
+   },
+   "adjust": {
+    "points": -15,
+    "why": "the Nigerian route connects in London: a UK transit visa"
+   },
+   "why": "Visa-free with an eTA for both and perfect weather; small, pricey and NG routes via London",
+   "source": "https://www.knatravelform.kn"
+  },
+  {
+   "name": "Timor-Leste",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "timorleste",
+   "score": 64.8,
+   "parts": {
+    "ng": 32,
+    "us": 9,
+    "travel": 4,
+    "weather": 6,
+    "cost": 7.8,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Visa on arrival for both passports; long trip with many connections, and wet season",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_East_Timor"
+  },
+  {
+   "name": "South Africa",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "southafrica",
+   "score": 64.2,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 15,
+    "cost": 8.2,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Summer weather and huge variety, but the Nigerian visa needs a VFS application and weeks of lead time",
+   "source": "https://visa.vfsglobal.com/one-pager/southafrica/nigeria/english/"
+  },
+  {
+   "name": "New Zealand",
+   "region": "Pacific",
+   "verdict": "Possible",
+   "plan": "newzealand",
+   "score": 64.2,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 5.2,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Peak summer weather; Nigerian online visa NZD 441 with funds test, long flights",
+   "source": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/visitor-visa"
+  },
+  {
+   "name": "Albania",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "albania",
+   "score": 64.0,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 10.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Low cost and one stop via Istanbul; NG e-visa slow and poorly documented, wet winter",
+   "source": "https://punetejashtme.gov.al/en/?p=553"
+  },
+  {
+   "name": "Bahrain",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "bahrain",
+   "score": 63.6,
+   "parts": {
+    "ng": 20,
+    "us": 9,
+    "travel": 12,
+    "weather": 15,
+    "cost": 8.6,
+    "variety": 2,
+    "adjust": -3
+   },
+   "adjust": {
+    "points": -3,
+    "why": "uneven Nigerian eVisa approvals reported"
+   },
+   "why": "Nigerians can use the online eVisa and the weather is ideal; very small for 14 nights",
+   "source": "https://www.evisa.gov.bh/"
+  },
+  {
+   "name": "Saudi Arabia",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "saudiarabia",
+   "score": 63.5,
+   "parts": {
+    "ng": 10,
+    "us": 7,
+    "travel": 16,
+    "weather": 15,
+    "cost": 7.5,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Dry, mild season and AlUla, but both pay for visas and the Nigerian one needs the embassy",
+   "source": "https://visa.visitsaudi.com/"
+  },
+  {
+   "name": "Oman",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "oman",
+   "score": 63.2,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 12,
+    "weather": 15,
+    "cost": 8.2,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Dry 25 C weather and safe road trips, but the Nigerian e-visa usually needs a sponsor",
+   "source": "https://evisa.rop.gov.om/"
+  },
+  {
+   "name": "Singapore",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "singapore",
+   "score": 63.1,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 16,
+    "weather": 12,
+    "cost": 7.1,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Easy one-stop flights and a great city; NG visa needs an agent or SG contact, filed late",
+   "source": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/nigeria"
+  },
+  {
+   "name": "United Arab Emirates",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "unitedarabemirates",
+   "score": 63.0,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 20,
+    "weather": 15,
+    "cost": 8.0,
+    "variety": 8,
+    "adjust": -8
+   },
+   "adjust": {
+    "points": -8,
+    "why": "tourist visas for solo Nigerians aged 18 to 45 were barred in 2025; easing unconfirmed"
+   },
+   "why": "Nonstop from Lagos and warm, but the Nigerian visa goes through an agent, with possible age rules",
+   "source": "https://www.gdrfad.gov.ae/en"
+  },
+  {
+   "name": "Mexico",
+   "region": "North America",
+   "verdict": "Possible",
+   "plan": "mexico",
+   "score": 62.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 12,
+    "cost": 9.1,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Low US cost and huge variety; Nigerian needs an Abuja embassy visa with interview, routing via Istanbul works",
+   "source": "https://embamex.sre.gob.mx/nigeria/en/visas3"
+  },
+  {
+   "name": "Australia",
+   "region": "Pacific",
+   "verdict": "Possible",
+   "plan": "australia",
+   "score": 61.8,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 8,
+    "weather": 12,
+    "cost": 4.8,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Summer and the Australian Open; Nigerian online visa 600 is discretionary and slow",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+  },
+  {
+   "name": "Malawi",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "malawi",
+   "score": 61.7,
+   "parts": {
+    "ng": 20,
+    "us": 9,
+    "travel": 12,
+    "weather": 6,
+    "cost": 8.7,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "No embassy visit: US visa on arrival, Nigerian e-Visa; rainy season and long flights are the catch",
+   "source": "https://evisa.gov.mw/"
+  },
+  {
+   "name": "Dominica",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "dominica",
+   "score": 60.7,
+   "parts": {
+    "ng": 35,
+    "us": 10,
+    "travel": 4,
+    "weather": 12,
+    "cost": 6.7,
+    "variety": 8,
+    "adjust": -15
+   },
+   "adjust": {
+    "points": -15,
+    "why": "the Nigerian route connects in London: a UK transit visa, then a small plane"
+   },
+   "why": "Visa-free for both and wild nature; small-plane access and NG transit visas are the catch",
+   "source": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+  },
+  {
+   "name": "Angola",
+   "region": "Central Africa",
+   "verdict": "Possible",
+   "plan": "angola",
+   "score": 60.6,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 6.6,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "US visa-free, NG e-visa and direct from Lagos; pricey and rainy",
+   "source": "https://evisa.ao"
+  },
+  {
+   "name": "Madagascar",
+   "region": "Indian Ocean",
+   "verdict": "Possible",
+   "plan": "madagascar",
+   "score": 60.4,
+   "parts": {
+    "ng": 24,
+    "us": 7,
+    "travel": 8,
+    "weather": 6,
+    "cost": 7.4,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Easy e-Visa for both, but Jan/Feb is cyclone season and the west is closed",
+   "source": "https://www.evisamada-mg.com/"
+  },
+  {
+   "name": "Morocco",
+   "region": "North Africa",
+   "verdict": "Possible",
+   "plan": "morocco",
+   "score": 60.0,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 9,
+    "cost": 10.0,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Direct flights from Lagos and huge variety, but the Nigerian embassy visa and new checks add risk",
+   "source": "https://entrybrief.com/ng-passport/ma/"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "region": "Central Africa",
+   "verdict": "Possible",
+   "plan": "equatorialguinea",
+   "score": 60.0,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 8,
+    "weather": 12,
+    "cost": 7.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Same e-visa for both and turtle season, but costly, few tourist services and heavy police control",
+   "source": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements"
+  },
+  {
+   "name": "Mauritania",
+   "region": "North Africa",
+   "verdict": "Possible",
+   "plan": "mauritania",
+   "score": 59.7,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 8,
+    "weather": 15,
+    "cost": 8.7,
+    "variety": 6,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "US advisory Level 3; Ramadan from about 8 February"
+   },
+   "why": "Same simple e-visa for both and perfect desert weather; security advisory and Ramadan in February are the catch",
+   "source": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+  },
+  {
+   "name": "Zambia (Victoria Falls)",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "zambia",
+   "score": 59.2,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 6,
+    "cost": 7.2,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Easy visas (US free, NG e-visa) but rainy season closes many safari camps",
+   "source": "https://www.zambiaimmigration.gov.zm"
+  },
+  {
+   "name": "France",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "france",
+   "score": 59.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 20,
+    "weather": 6,
+    "cost": 8.1,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Direct flights and the Nice Carnival, but a hard Nigerian Schengen visa",
+   "source": "https://france-visas.gouv.fr/en/nigeria"
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "region": "Central Africa",
+   "verdict": "Possible",
+   "plan": "saotomeandprincipe",
+   "score": 59.0,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 12,
+    "cost": 8.0,
+    "variety": 6,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "US advisory Level 3 and a 15-day US limit with no slack"
+   },
+   "why": "Easy paperwork for both, but the US 15-day cap is tight, flights are sparse and US advisory is Level 3",
+   "source": "https://www.smf.st/evisa/index.php"
+  },
+  {
+   "name": "India",
+   "region": "South Asia",
+   "verdict": "Possible",
+   "plan": "india",
+   "score": 58.7,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 12,
+    "weather": 15,
+    "cost": 9.7,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Superb dry season and low costs; Nigerian traveller needs a regular embassy visa (no e-Visa)",
+   "source": "https://indianvisaonline.gov.in/evisa/tvoa.html"
+  },
+  {
+   "name": "Philippines",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "philippines",
+   "score": 58.1,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 9.1,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Palawan beaches, festivals and low costs in the dry season, but an embassy visa for the Nigerian passport (start by mid-December)",
+   "source": "https://evisa.gov.ph/page/policy"
+  },
+  {
+   "name": "Sri Lanka",
+   "region": "South Asia",
+   "verdict": "Possible",
+   "plan": "srilanka",
+   "score": 57.5,
+   "parts": {
+    "ng": 10,
+    "us": 7,
+    "travel": 8,
+    "weather": 15,
+    "cost": 9.5,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Great value and weather, but the Nigerian passport needs a sponsor in Sri Lanka",
+   "source": "https://www.eta.gov.lk/slvisa/"
+  },
+  {
+   "name": "Zimbabwe",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "zimbabwe",
+   "score": 57.5,
+   "parts": {
+    "ng": 20,
+    "us": 9,
+    "travel": 8,
+    "weather": 6,
+    "cost": 6.5,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Great variety; US on arrival, NG online e-visa; wet-season weather is the catch",
+   "source": "https://www.evisa.gov.zw/faq.html"
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "trinidadandtobago",
+   "score": 57.3,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 6.3,
+    "variety": 8,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "the Nigerian route connects in London: a UK transit visa"
+   },
+   "why": "Carnival 8-9 Feb is a perfect fit; NG e-visa plus awkward transit routing and peak prices",
+   "source": "https://homelandsecurity.gov.tt/divisions/immigrationdivision/evisa-online/"
+  },
+  {
+   "name": "Kazakhstan",
+   "region": "Central Asia",
+   "verdict": "Possible",
+   "plan": "kazakhstan",
+   "score": 56.5,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 3,
+    "cost": 9.5,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Cheap, US visa-free, NG e-visa via tour-operator invitation; harsh winter cold",
+   "source": "https://www.gov.kz/org/mfa-busan/press/news/details/1143480?lang=en"
+  },
+  {
+   "name": "Tunisia",
+   "region": "North Africa",
+   "verdict": "Possible",
+   "plan": "tunisia",
+   "score": 56.0,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 10.0,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Low costs and rich history, but an embassy visa for the Nigerian traveller and cool, wet weather",
+   "source": "https://entrybrief.com/ng-passport/tn/"
+  },
+  {
+   "name": "South Korea",
+   "region": "East Asia",
+   "verdict": "Possible",
+   "plan": "southkorea",
+   "score": 56.0,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 8.0,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "US traveller needs nothing but a free arrival card; Nigerian embassy visa at VFS Abuja and a cold winter",
+   "source": "https://www.vfsglobal.com/one-pager/korea/nigeria/english/"
+  },
+  {
+   "name": "United Kingdom",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "unitedkingdom",
+   "score": 55.6,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 20,
+    "weather": 3,
+    "cost": 7.6,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Direct flights from Lagos and a 3-week visa, but cold, costly and refusals common",
+   "source": "https://www.gov.uk/standard-visitor"
+  },
+  {
+   "name": "Argentina",
+   "region": "South America",
+   "verdict": "Possible",
+   "plan": "argentina",
+   "score": 55.5,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 7.5,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Patagonia summer; Nigerian embassy visa in Abuja (USD 150) and two-stop flights",
+   "source": "https://enige.cancilleria.gob.ar/en"
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "antiguaandbarbuda",
+   "score": 55.3,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 6.3,
+    "variety": 6,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "the Nigerian route needs the monthly Air Peace flight plus an island hop"
+   },
+   "why": "On the Air Peace route from Lagos, but flights are rare and the Nigerian eVisa tightened in 2026",
+   "source": "https://visasnews.com/en/antigua-and-barbuda-suspends-visa-waivers-for-travelers-from-africa-amid-heightened-health-vigilance/"
+  },
+  {
+   "name": "Italy",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "italy",
+   "score": 54.8,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 6,
+    "cost": 7.8,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Venice Carnival and art everywhere, but the Schengen visa needs about three months",
+   "source": "https://conslagos.esteri.it/en/?p=3749"
+  },
+  {
+   "name": "Botswana",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "botswana",
+   "score": 54.7,
+   "parts": {
+    "ng": 20,
+    "us": 10,
+    "travel": 8,
+    "weather": 9,
+    "cost": 1.7,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Superb wildlife and easy visas, but safari prices dominate and it is the stormy season",
+   "source": "https://www.lonelyplanet.com/articles/visa-requirements-for-botswana"
+  },
+  {
+   "name": "Canary Islands (Spain)",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "canaryislands",
+   "score": 54.4,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 8.4,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Warm winter beaches in Europe, but the Nigerian Schengen visa has long slot waits",
+   "source": "https://www.exteriores.gob.es/Consulados/lagos/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+  },
+  {
+   "name": "Brazil",
+   "region": "South America",
+   "verdict": "Possible",
+   "plan": "brazil",
+   "score": 54.0,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 12,
+    "weather": 12,
+    "cost": 8.0,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "One-stop from Lagos via Addis; Nigerian paper visa in Lagos, US e-Visa",
+   "source": "https://www.gov.br/mre/pt-br/consulado-lagos"
+  },
+  {
+   "name": "Nepal",
+   "region": "South Asia",
+   "verdict": "Possible",
+   "plan": "nepal",
+   "score": 53.4,
+   "parts": {
+    "ng": 5,
+    "us": 9,
+    "travel": 8,
+    "weather": 12,
+    "cost": 9.4,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Clear dry season and low costs; Nigerian visa must come from a mission abroad (none in Nigeria)",
+   "source": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa"
+  },
+  {
+   "name": "Portugal",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "portugal",
+   "score": 53.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 9,
+    "cost": 9.1,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Mild, good-value Europe, but the Nigerian Schengen visa via VFS needs months",
+   "source": "https://www.vfsglobal.com/one-pager/portugal/nigeria/english/"
+  },
+  {
+   "name": "Hong Kong",
+   "region": "East Asia",
+   "verdict": "Possible",
+   "plan": "hongkong",
+   "score": 52.8,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 12,
+    "cost": 7.8,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "US visa-free 90 days; Nigerian e-Visa from ImmD, about 4 weeks, discretionary",
+   "source": "https://www.immd.gov.hk/eng/services/visas/visit_transit.html"
+  },
+  {
+   "name": "Cambodia",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "cambodia",
+   "score": 52.7,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 8,
+    "weather": 15,
+    "cost": 9.7,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Great value and weather, but Nigeria is on Cambodia's advance-visa-only list",
+   "source": "https://www.tourismcambodia.com/tripplanner/essential-information/visa-passport.htm"
+  },
+  {
+   "name": "China",
+   "region": "East Asia",
+   "verdict": "Possible",
+   "plan": "china",
+   "score": 52.0,
+   "parts": {
+    "ng": 10,
+    "us": 2,
+    "travel": 12,
+    "weather": 9,
+    "cost": 9.0,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Both need visas, but the Nigerian one is low-cost and quick; avoid New Year rush",
+   "source": "https://lagos.china-consulate.gov.cn/eng/qz/202512/t20251227_11788679.htm"
+  },
+  {
+   "name": "Dominican Republic",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "dominicanrepublic",
+   "score": 51.8,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 15,
+    "cost": 8.8,
+    "variety": 6,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "no Dominican mission in Nigeria (Cairo)"
+   },
+   "why": "Easy and low-cost for the US side; Nigerian visa goes through the Cairo embassy, routing via Istanbul and Panama",
+   "source": "https://www.godominicanrepublic.com/travel/entry-requirements"
+  },
+  {
+   "name": "Jordan",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "jordan",
+   "score": 51.4,
+   "parts": {
+    "ng": 5,
+    "us": 9,
+    "travel": 12,
+    "weather": 6,
+    "cost": 9.4,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Petra and Wadi Rum, but Nigeria is a restricted nationality and the highlands are cold",
+   "source": "https://blog.wego.com/jordan-tourist-visa/"
+  },
+  {
+   "name": "Cyprus",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "cyprus",
+   "score": 51.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 9,
+    "cost": 9.1,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Mild island sun and easy driving, but a Nigerian visa with no full embassy in Nigeria",
+   "source": "https://www.mfa.gov.cy/"
+  },
+  {
+   "name": "Gabon",
+   "region": "Central Africa",
+   "verdict": "Possible",
+   "plan": "gabon",
+   "score": 50.9,
+   "parts": {
+    "ng": 20,
+    "us": 2,
+    "travel": 8,
+    "weather": 9,
+    "cost": 3.9,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Superb wildlife, easy e-visa for the Nigerian, but US visas suspended since Jan 2026: only if that lifts",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Gabon"
+  },
+  {
+   "name": "Panama",
+   "region": "Central America",
+   "verdict": "Possible",
+   "plan": "panama",
+   "score": 50.7,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 12,
+    "cost": 8.7,
+    "variety": 8,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "no Panamanian mission in Nigeria (Rabat or Cairo)"
+   },
+   "why": "One-connection flights for both, dry season; Nigerian visa must go through Panama's embassy in Morocco or Egypt",
+   "source": "https://www.sprfmo.int/assets/Meetings/01-COMM/14th-Commission-2026/CLASIFICACION-_PASAPORTE-ORDINARIOS_V.A..pdf"
+  },
+  {
+   "name": "Costa Rica",
+   "region": "Central America",
+   "verdict": "Possible",
+   "plan": "costarica",
+   "score": 50.6,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 15,
+    "cost": 7.6,
+    "variety": 10,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "no Costa Rican mission in Nigeria (apply via Nairobi)"
+   },
+   "why": "Great dry-season nature trip, but the Nigerian visa must be filed outside Nigeria and transit rules are strict",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Costa_Rica"
+  },
+  {
+   "name": "Germany",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "germany",
+   "score": 50.3,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 3,
+    "cost": 8.3,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Costs less than Italy, but the Schengen waiting list makes Jan/Feb doubtful",
+   "source": "https://nigeria.diplo.de/ng-en/service/visastart"
+  },
+  {
+   "name": "Greece",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "greece",
+   "score": 50.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 9.1,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Ancient sites with no crowds, but a wet winter and a hard Nigerian Schengen visa",
+   "source": "https://www.mfa.gr/missionsabroad/en/nigeria-en/visas"
+  },
+  {
+   "name": "Bhutan",
+   "region": "South Asia",
+   "verdict": "Possible",
+   "plan": "bhutan",
+   "score": 49.9,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 4,
+    "weather": 9,
+    "cost": 1.9,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Same easy e-visa for both, but the nightly SDF and two-hop flights make it the costliest",
+   "source": "https://bhutan.travel/visa"
+  },
+  {
+   "name": "Japan",
+   "region": "East Asia",
+   "verdict": "Possible",
+   "plan": "japan",
+   "score": 49.8,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 4,
+    "weather": 9,
+    "cost": 6.8,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Most to do and winter suits it; the Nigerian embassy visa takes about 2 to 3 weeks, which is workable",
+   "source": "https://www.ng.emb-japan.go.jp/itpr_en/00_000092.html"
+  },
+  {
+   "name": "Namibia",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "namibia",
+   "score": 49.5,
+   "parts": {
+    "ng": 10,
+    "us": 7,
+    "travel": 8,
+    "weather": 9,
+    "cost": 5.5,
+    "variety": 10,
+    "adjust": 0
+   },
+   "why": "Top-tier road trip, but both need visas and the Nigerian one is via the Abuja embassy",
+   "source": "https://cibtvisas.com/blog/nambia-new-online-visa-application"
+  },
+  {
+   "name": "Lesotho",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "lesotho",
+   "score": 48.0,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 8,
+    "weather": 9,
+    "cost": 8.0,
+    "variety": 6,
+    "adjust": -3
+   },
+   "adjust": {
+    "points": -3,
+    "why": "the e-visa portal shows as suspended; confirm with the High Commission"
+   },
+   "why": "US no visa; Nigerian Lesotho visa by email with portal suspended, plus Johannesburg transit",
+   "source": "https://www.homeaffairs.gov.ls/immigration"
+  },
+  {
+   "name": "Laos",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "laos",
+   "score": 47.7,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 8,
+    "weather": 15,
+    "cost": 9.7,
+    "variety": 8,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "no Lao mission in Nigeria"
+   },
+   "why": "Dry season and low costs; Nigerian visa needs a Lao mission abroad (none in Africa)",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Laos"
+  },
+  {
+   "name": "Mozambique",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "mozambique",
+   "score": 47.7,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 8,
+    "weather": 6,
+    "cost": 7.7,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Cheap beaches, but cyclone season and an embassy-only Nigerian visa",
+   "source": "https://evisa.gov.mz"
+  },
+  {
+   "name": "Georgia",
+   "region": "Caucasus",
+   "verdict": "Possible",
+   "plan": "georgia",
+   "score": 47.0,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 16,
+    "weather": 6,
+    "cost": 10.0,
+    "variety": 8,
+    "adjust": -8
+   },
+   "adjust": {
+    "points": -8,
+    "why": "no Georgian mission in Nigeria: the visa is filed abroad"
+   },
+   "why": "Low daily costs and ski season, but the Nigerian visa has no embassy in Nigeria",
+   "source": "https://www.evisa.gov.ge/GeoVisa/"
+  },
+  {
+   "name": "Malta",
+   "region": "Europe",
+   "verdict": "Possible",
+   "plan": "malta",
+   "score": 47.0,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 9,
+    "cost": 9.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Mild, compact and historic, but the Nigerian Schengen visa route is unclear",
+   "source": "https://identita.gov.mt/central-visa-unit/"
+  },
+  {
+   "name": "Eswatini",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "eswatini",
+   "score": 46.0,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 9,
+    "cost": 8.0,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "Nigerian visa from a mission with an invitation letter, plus a Johannesburg connection",
+   "source": "https://www.legit.ng/people/1719614-eswatini-releases-list-of-african-countries-citizens-enter-visit-visa-free/"
+  },
+  {
+   "name": "St Lucia",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "stlucia",
+   "score": 43.6,
+   "parts": {
+    "ng": 10,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 6.6,
+    "variety": 8,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "the Nigerian route needs the monthly Air Peace flight to Barbados plus an island hop"
+   },
+   "why": "Low-cost, quick Nigerian visa and great scenery, but Lagos is linked just by Air Peace via Barbados",
+   "source": "https://www.govt.lc/services/apply-for-saint-lucia-non-immigrant-visa"
+  },
+  {
+   "name": "Jamaica",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "jamaica",
+   "score": 41.7,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 7.7,
+    "variety": 10,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "the Nigerian route needs the monthly Air Peace flight to Barbados plus an island hop"
+   },
+   "why": "Low US fares and a dry season, but an embassy visa and an Air Peace + Barbados chain for Nigeria",
+   "source": "https://mfaft.gov.jm/site/jamaicas-high-commission-in-nigeria-relocates/"
+  },
+  {
+   "name": "Brunei",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "brunei",
+   "score": 39.7,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 8,
+    "weather": 9,
+    "cost": 8.7,
+    "variety": 4,
+    "adjust": -5
+   },
+   "adjust": {
+    "points": -5,
+    "why": "no Bruneian mission in Nigeria"
+   },
+   "why": "Visa-free for the US passport; Nigerian visa must come from a Brunei mission abroad or sponsor",
+   "source": "https://www.immigration.gov.bn/"
+  },
+  {
+   "name": "Indonesia (Bali)",
+   "region": "Southeast Asia",
+   "verdict": "Possible",
+   "plan": "indonesia",
+   "score": 39.7,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 12,
+    "weather": 6,
+    "cost": 7.7,
+    "variety": 10,
+    "adjust": -8
+   },
+   "adjust": {
+    "points": -8,
+    "why": "calling visa: a sponsor, clearance in Jakarta and frequent refusals"
+   },
+   "why": "Easy for the US passport, but Nigeria is on the calling-visa list and Jan/Feb is wet season",
+   "source": "https://flado.id/?p=1341"
+  },
+  {
+   "name": "Armenia",
+   "region": "Caucasus",
+   "verdict": "Possible",
+   "plan": "armenia",
+   "score": 38.0,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 3,
+    "cost": 10.0,
+    "variety": 6,
+    "adjust": -8
+   },
+   "adjust": {
+    "points": -8,
+    "why": "invitation-only for Nigerians and no Armenian mission in Nigeria"
+   },
+   "why": "Low daily costs and old monasteries, but cold and a Nigerian visa needing an invitation",
+   "source": "https://www.mfa.am/en/invitation_only"
+  },
+  {
+   "name": "Peru",
+   "region": "South America",
+   "verdict": "Possible",
+   "plan": "peru",
+   "score": 37.7,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 4,
+    "weather": 9,
+    "cost": 7.7,
+    "variety": 10,
+    "adjust": -8
+   },
+   "adjust": {
+    "points": -8,
+    "why": "no visa-free route for the Nigerian: Sao Paulo and Bogota need transit visas"
+   },
+   "why": "Huge variety and low daily costs, but Nigeria needs a visa from Accra plus a transit visa",
+   "source": "https://www.gob.pe/36240-solicitar-visa-de-turista-para-ingresar-al-peru"
+  },
+  {
+   "name": "Grenada",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "grenada",
+   "score": 37.1,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 4,
+    "weather": 15,
+    "cost": 7.1,
+    "variety": 6,
+    "adjust": -10
+   },
+   "adjust": {
+    "points": -10,
+    "why": "the Nigerian route needs the monthly Air Peace flight to Barbados plus an island hop"
+   },
+   "why": "Nigerian visa waiver approved but not yet in force; route from Lagos is Air Peace via Barbados",
+   "source": "https://www.nomadlawyer.org/grenada-approves-visa-free-access-nigerian-passport-holders-2026"
+  },
+  {
+   "name": "Cuba",
+   "region": "Caribbean",
+   "verdict": "Possible",
+   "plan": "cuba",
+   "score": 36.3,
+   "parts": {
+    "ng": 5,
+    "us": 7,
+    "travel": 4,
+    "weather": 15,
+    "cost": 9.3,
+    "variety": 8,
+    "adjust": -12
+   },
+   "adjust": {
+    "points": -12,
+    "why": "UK advises against all but essential travel; US travel needs an OFAC category"
+   },
+   "why": "Cuban embassy in Abuja exists, but the 2026-27 fuel and power crisis and US OFAC rules make it a hard trip",
+   "source": "https://en.wikipedia.org/wiki/Visa_policy_of_Cuba"
+  }
+ ]
+}

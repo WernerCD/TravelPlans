@@ -217,6 +217,8 @@ table.glance .chip { margin-right: 6px; }
 table.t5 .t5-rank { color: var(--muted); font-variant-numeric: tabular-nums; width: 2.5em; }
 .t5-region { display: block; font-size: .75rem; font-weight: 400; color: var(--muted); white-space: normal; }
 .t5-why { display: block; font-size: .8rem; color: var(--muted); margin-top: 2px; }
+table.t5 .t5-score { font-weight: 700; font-variant-numeric: tabular-nums; width: 3em; cursor: help; }
+.t5-adj { display: block; font-size: .8rem; color: var(--warn, var(--muted)); margin-top: 2px; }
 
 /* Change log */
 .change-day { display: grid; gap: 8px; }

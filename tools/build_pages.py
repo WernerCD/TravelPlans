@@ -5,7 +5,7 @@ The JSON is the only place a number, count or destination profile is written. Th
 
   <!--fig:japan.total-->$6,500 to $9,900<!--/fig-->   a figure; keys: total, flightUS, flightNG, extras, visa,
                                                       package, hotel14, daily14 (14 nights), hotelN, dailyN (per night/day)
-  <!--fig:count-->fourteen<!--/fig-->                 how many costed destinations (Count = capitalised)
+  <!--fig:count-->fourteen<!--/fig-->                 how many costed destinations (Count = capitalised, num = digits)
   <!--gen:chart-->...<!--/gen-->                      the cost-chart <img> with alt text listing every total
   <!--gen:profiles-->...<!--/gen-->                   a profile card for each destination with a "profile" object
   <!--gen:links-->...<!--/gen-->                      official visa sites for every destination (entry.*.link)
@@ -74,6 +74,8 @@ def fig_text(key, doc, F):
     if key in ("count", "Count"):
         w = words(n)
         return w.capitalize() if key == "Count" else w
+    if key == "num":  # the same count in digits, e.g. "Top 100"
+        return str(n)
     did, part = key.split(".", 1)
     if did not in F:
         raise KeyError(f"no destination '{did}'")
@@ -126,9 +128,9 @@ def checked_text(d):
 
 def profiles(doc, F):
     out = []
-    # Cards follow the Top 50 realism rank (data/top-50.json order), so the profiles read like the ranking
+    # Cards follow the Top 50 realism rank (data/ranking.json order), so the profiles read like the ranking
     try:
-        order = [p.get("plan") for p in json.loads((SITE / "data" / "top-50.json").read_text(encoding="utf-8"))["places"]]
+        order = [p.get("plan") for p in json.loads((SITE / "data" / "ranking.json").read_text(encoding="utf-8"))["places"]]
     except (OSError, ValueError, KeyError):
         order = []
     rank = {i: n for n, i in enumerate(order)}

@@ -80,6 +80,11 @@ def check_numbers():
     with contextlib.redirect_stdout(out):
         rc = build_pages.main(check=True)
     if rc: errors.extend(l for l in out.getvalue().splitlines() if l)
+    import rank  # the ranking order, verdicts and scores are computed from the data (tools/rank.py)
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        rc = rank.main(["--check"])
+    if rc: errors.extend(l for l in out.getvalue().splitlines() if l)
     seen = 0
     for page in sorted(SITE.glob("*.html")):
         html = page.read_text(encoding="utf-8")
@@ -135,7 +140,7 @@ else:
     errors.append("data/visa-pack.json: missing")
 
 # --- Top 50: ranked shortlist; every place sourced, plan ids exist, every costed destination listed ----------
-t5 = SITE / "data" / "top-50.json"
+t5 = SITE / "data" / "ranking.json"
 if t5.exists():
     places = json.loads(t5.read_text(encoding="utf-8")).get("places", [])
     _dests = json.loads((SITE / "data" / "winter-2027.json").read_text(encoding="utf-8"))["destinations"]
@@ -147,26 +152,26 @@ if t5.exists():
         if not (SITE / page).exists() or (frag and f'id="{frag}"' not in (SITE / page).read_text(encoding="utf-8")):
             errors.append(f"winter-2027.json: {d['id']} more link {d.get('more')} has no target")
     names = [p.get("name") for p in places]
-    if len(places) < 40: errors.append(f"top-50.json: only {len(places)} places (aim is about 50)")
-    if len(set(names)) != len(names): errors.append("top-50.json: duplicate place name")
+    if len(places) < 40: errors.append(f"ranking.json: only {len(places)} places (aim is about 50)")
+    if len(set(names)) != len(names): errors.append("ranking.json: duplicate place name")
     planned = set()
     for p in places:
         n = p.get("name", "?")
         for k in ("name", "region", "verdict", "why", "source"):
-            if not p.get(k): errors.append(f"top-50.json: {n} has no {k}")
-        if p.get("verdict") not in ("Strong", "Possible"): errors.append(f"top-50.json: {n} verdict must be Strong or Possible")
-        if not str(p.get("source", "")).startswith("https://"): errors.append(f"top-50.json: {n} source is not an https link")
+            if not p.get(k): errors.append(f"ranking.json: {n} has no {k}")
+        if p.get("verdict") not in ("Strong", "Possible"): errors.append(f"ranking.json: {n} verdict must be Strong or Possible")
+        if not str(p.get("source", "")).startswith("https://"): errors.append(f"ranking.json: {n} source is not an https link")
         # Every ranked place is fully costed in the trip data (since 2026-11-29), so the planner covers all of them
-        if not p.get("plan"): errors.append(f"top-50.json: {n} has no plan id (add it to winter-2027.json first)")
-        elif p["plan"] not in trip_ids: errors.append(f"top-50.json: {n} plan '{p['plan']}' is not in winter-2027.json")
+        if not p.get("plan"): errors.append(f"ranking.json: {n} has no plan id (add it to winter-2027.json first)")
+        elif p["plan"] not in trip_ids: errors.append(f"ranking.json: {n} plan '{p['plan']}' is not in winter-2027.json")
         else:
             planned.add(p["plan"])
-            if trip_region.get(p["plan"]) != p.get("region"): errors.append(f"top-50.json: {n} region differs from winter-2027.json")
+            if trip_region.get(p["plan"]) != p.get("region"): errors.append(f"ranking.json: {n} region differs from winter-2027.json")
         for k in ("us", "ng", "ngKind", "weather", "total"):
-            if k in p: errors.append(f"top-50.json: {n} still has screened field '{k}' (the trip data is the source now)")
-    for i in sorted(trip_ids - planned): errors.append(f"top-50.json: costed destination {i} is missing from the ranking")
+            if k in p: errors.append(f"ranking.json: {n} still has screened field '{k}' (the trip data is the source now)")
+    for i in sorted(trip_ids - planned): errors.append(f"ranking.json: costed destination {i} is missing from the ranking")
 else:
-    errors.append("data/top-50.json: missing")
+    errors.append("data/ranking.json: missing")
 
 # --- Offline: every file sw.js precaches must exist, and every page must link the manifest ------------------
 sw = (SITE / "sw.js").read_text(encoding="utf-8") if (SITE / "sw.js").exists() else ""
@@ -210,17 +215,17 @@ try:
     _F = {d["id"]: build_pages.figures(d) for d in _dests}
     errors.extend(claims.check(SITE, _dests, _F))
     _by = {d["id"]: d for d in _dests}
-    _places = json.loads((SITE / "data" / "top-50.json").read_text(encoding="utf-8"))["places"]
+    _places = json.loads((SITE / "data" / "ranking.json").read_text(encoding="utf-8"))["places"]
     seen_possible = None
     for rank, pl in enumerate(_places, 1):
         d = _by.get(pl.get("plan"))
         if not d: continue
         heavy = [p for p in ("us", "ng") if d["entry"][p]["kind"] == "consulate"]
         if pl.get("verdict") == "Strong" and heavy:
-            errors.append(f"top-50.json: {pl['name']} is Strong but needs an embassy visa ({'/'.join(heavy)}): make it Possible")
+            errors.append(f"ranking.json: {pl['name']} is Strong but needs an embassy visa ({'/'.join(heavy)}): make it Possible")
         if pl.get("verdict") == "Possible" and not seen_possible: seen_possible = pl["name"]
         if pl.get("verdict") == "Strong" and seen_possible:
-            errors.append(f"top-50.json: Strong {pl['name']} (#{rank}) ranks below Possible {seen_possible}: Strong places come first")
+            errors.append(f"ranking.json: Strong {pl['name']} (#{rank}) ranks below Possible {seen_possible}: Strong places come first")
     _cols = {}
     for d in _dests: _cols.setdefault(d["color"].lower(), []).append(d["id"])
     for c, ids in _cols.items():

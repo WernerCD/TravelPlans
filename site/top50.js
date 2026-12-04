@@ -1,5 +1,5 @@
-/* TravelPlans Top 50 v1: the ranked shortlist of realistic destinations for this couple, from data/top-50.json.
-   Order in the file is the realism rank. A place with "plan": "<id>" is fully costed in data/<trip>.json: its
+/* TravelPlans ranking v2: every costed destination, ranked for this couple, from data/ranking.json.
+   Order in the file is the realism rank, and verdict, score and its parts are computed by tools/rank.py. A place with "plan": "<id>" is fully costed in data/<trip>.json: its
    visa summaries, season and total come from there (same arithmetic as the planner), so nothing is typed twice.
    The rest carry their own screened rules and an estimated total. Filter by verdict, region and Nigerian visa type. */
 (function () {
@@ -25,7 +25,7 @@
     var byId = {};
     trip.destinations.forEach(function (d) { byId[d.id] = d; });
     return top.places.map(function (p, i) {
-      var r = { rank: i + 1, name: p.name, region: p.region, verdict: p.verdict, why: p.why, source: p.source };
+      var r = { rank: i + 1, name: p.name, region: p.region, verdict: p.verdict, why: p.why, source: p.source, score: p.score, parts: p.parts, adjust: p.adjust };
       var d = p.plan && byId[p.plan];
       if (d) {
         r.d = d; r.color = d.color; r.link = d.more; r.us = d.entry.us.short; r.ng = d.entry.ng.short; r.kind = d.entry.ng.kind;
@@ -49,13 +49,14 @@
     list.sort(function (a, b) {
       if (sort === 'cost') return a.total[0] - b.total[0] || a.rank - b.rank;
       if (sort === 'name') return a.name.localeCompare(b.name);
+      if (sort === 'score') return (b.score || 0) - (a.score || 0) || a.rank - b.rank;
       return a.rank - b.rank;
     });
     var table = document.getElementById('t5Table');
     table.textContent = '';
-    table.appendChild(el('caption', 'sr', 'Top 50 destinations ranked by how realistic they are for a US and a Nigerian passport'));
+    table.appendChild(el('caption', 'sr', 'Destinations ranked by a realism score for a US and a Nigerian passport'));
     var hr = el('tr');
-    var COLS = ['#', 'Destination', 'Nigerian passport', 'US passport', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'];
+    var COLS = ['#', 'Score', 'Destination', 'Nigerian passport', 'US passport', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'];
     COLS.forEach(function (c) {
       var th = el('th', null, c); th.scope = 'col'; hr.appendChild(th);
     });
@@ -64,6 +65,9 @@
     pager.slice(list).items.forEach(function (r) {
       var tr = el('tr');
       tr.appendChild(cell(String(r.rank), 't5-rank'));
+      var sc = cell(r.score != null ? String(Math.round(r.score)) : '', 't5-score');
+      if (r.parts) sc.title = 'Nigerian paperwork ' + r.parts.ng + '/35, US ' + r.parts.us + '/10, getting there ' + r.parts.travel + '/20, weather ' + r.parts.weather + '/15, cost ' + r.parts.cost + '/10, variety ' + r.parts.variety + '/10' + (r.parts.adjust ? ', judgement ' + r.parts.adjust : '');
+      tr.appendChild(sc);
       var th = el('th'); th.scope = 'row';
       if (r.color) th.style.setProperty('--dest', r.color);
       var name = r.link ? el('a', null, r.name) : el('span', null, r.name);
@@ -82,6 +86,7 @@
       var v = el('td');
       v.appendChild(el('span', 'chip ' + (r.verdict === 'Strong' ? 'g' : 'w'), r.verdict));
       v.appendChild(el('span', 't5-why', r.why + ' '));
+      if (r.adjust) v.appendChild(el('span', 't5-adj', 'Judgement ' + r.adjust.points + ': ' + r.adjust.why + '. '));
       if (r.source) { var a = el('a', null, 'Source'); a.href = r.source; a.rel = 'noopener'; v.appendChild(a); }
       tr.appendChild(v);
       [].forEach.call(tr.children, function (c, i) { if (c.tagName === 'TD') c.setAttribute('data-label', COLS[i]); }); // phone layout labels
@@ -93,7 +98,7 @@
 
   Promise.all([
     fetch('data/' + TRIP + '.json?v=dev').then(function (r) { return r.json(); }),
-    fetch('data/top-50.json?v=dev').then(function (r) { return r.json(); })
+    fetch('data/ranking.json?v=dev').then(function (r) { return r.json(); })
   ]).then(function (res) {
     trip = res[0]; top = res[1];
     var regions = [];
@@ -110,6 +115,6 @@
     root.hidden = false;
     render();
   }).catch(function () {
-    document.getElementById('t5Fallback').textContent = 'The Top 50 list could not load. The tables above cover the fully costed destinations.';
+    document.getElementById('t5Fallback').textContent = 'The ranking could not load. The tables above cover the fully costed destinations.';
   });
 })();

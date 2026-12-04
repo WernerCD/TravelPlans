@@ -17,7 +17,7 @@ for x in d['destinations']:
     for p in ('us', 'ng'):
         if x['entry'][p].get('link'): add(x['entry'][p]['link'], f'{x["id"]}.entry.{p}')
     for s in (x.get('profile') or {}).get('sources', []): add(s['url'], f'{x["id"]}.profile')
-for p in json.load(open(R + 'data/top-50.json', encoding='utf-8'))['places']: add(p['source'], f'top50.{p["name"]}')
+for p in json.load(open(R + 'data/ranking.json', encoding='utf-8'))['places']: add(p['source'], f'top50.{p["name"]}')
 for pk in json.load(open(R + 'data/visa-pack.json', encoding='utf-8'))['packs']:
     for s in pk.get('sources', []): add(s['url'], f'pack.{pk["id"]}')
 for f in glob.glob(R + '*.html'):
