@@ -28,6 +28,8 @@ Pages hold layout and prose only. Numbers inside prose are markers that `tools/b
 
 **Ranking:** `python tools/rank.py` scores every place out of 100 from the trip data (Nigerian paperwork 35, US paperwork 10, getting there 20, weather 15, cost 10, variety 10, plus a judgement `adjust` of up to 15 either way) and sets the verdict: Strong = no embassy visa for either passport, weather 3+ of 5, no adjust of -10 or worse and a score of 65+. Run it after any data change; `check_site.py` fails if the order is out of date. To move a place, change its data or give it an `adjust` with a reason; never reorder the file by hand.
 
+**Data cross-checks:** `python tools/validate_data.py` (run by `check_site.py`) fails when fields contradict each other: a visa pack's start date outside the place's Paperwork deadline, an entry `kind` its summary contradicts, fees in the summaries above the visa range, event dates outside Jan/Feb 2027 or on 2026's Lunar New Year / Ramadan / Carnival dates, and a two-week route whose stops don't all give nights adding up to 14.
+
 **Freshness:** every destination has `checked: {visa, costs, events}` (the date each part was last researched) and the trip file has `staleAfter` (days: visa 30, costs 45, events 60). `site/fresh.js` works out the age in the browser, so the planner, paperwork, when, at-a-glance, Top 50 and profile cards show "Checked <date>" or an amber **Stale** warning on their own as time passes. `python tools/stale_report.py` lists stale parts (`--soon N` looks ahead, `--ids` for a refresh batch); `check_site.py` warns about them without failing and fails on missing or future dates. `add_destinations.py` stamps today on merged entries.
 
 **Checked claims:** a ranking word typed by hand ("the cheapest", "the only place", "shortest flight", "top pick") fails the deploy unless it sits in `<span class="claim" data-claim="rule:id[:scope]">`, which `tools/claims.py` re-checks against the data on every build (rules: cheapest, priciest, nearest, cheaper, novisa, onlynovisa; scope = ids or a region). The JSON may not hold ranking words at all. `check_site.py` also fails when a Strong verdict needs an embassy visa, a Possible place ranks above a Strong one, two destinations share a colour, an event kind is unknown, or a visa-pack fee is above its destination's visa range. `<!--gen:links-->` writes the official visa sites for all destinations. `python tools/check_links.py` checks every external link on demand.
@@ -51,6 +53,7 @@ site/            the published site (GitHub Pages serves this folder)
   404.html
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
+  validate_data.py     cross-checks fields that must agree (packs vs deadlines, kinds vs summaries, routes, dates)
   rank.py              orders ranking.json by the realism score and sets each verdict (--check, --show)
   add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
   claims.py            verifies data-claim spans and bans unchecked ranking words (used by check_site.py)

@@ -85,6 +85,11 @@ def check_numbers():
     with contextlib.redirect_stdout(out):
         rc = rank.main(["--check"])
     if rc: errors.extend(l for l in out.getvalue().splitlines() if l)
+    import validate_data  # fields that must agree with each other: pack vs deadline, kind vs summary, routes, dates
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        rc = validate_data.main()
+    if rc: errors.extend(l for l in out.getvalue().splitlines() if l)
     seen = 0
     for page in sorted(SITE.glob("*.html")):
         html = page.read_text(encoding="utf-8")

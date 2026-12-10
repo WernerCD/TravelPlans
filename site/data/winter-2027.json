@@ -822,7 +822,7 @@
         "route": [
           "Fly to Nairobi: Kenya Airways nonstop from Lagos; St. Louis two stops.",
           "Masai Mara safari, 5 nights.",
-          "Diani Beach on the coast.",
+          "Diani Beach on the coast, 9 nights.",
           "Lamu island (old Swahili town, dhow trips), 3 nights instead of more Diani (suggested)"
         ],
         "notes": [
@@ -1419,7 +1419,7 @@
         "why": "The big-game safari of a lifetime plus a beach week on Zanzibar, in the right season for both, with an online visa for both passports. The catch is cost: the safari price depends heavily on lodge level and group size.",
         "extrasWhat": "The Arusha to Zanzibar flight (about $300 to $450) and Tanzania's compulsory insurance ($44 each, which also covers Zanzibar).",
         "route": [
-          "Fly into Kilimanjaro and go to Arusha.",
+          "Fly into Kilimanjaro and go to Arusha, 1 night.",
           "Lodge safari, 5 nights: Tarangire, the Serengeti and Ngorongoro Crater.",
           "Fly from Arusha to Zanzibar: Stone Town, 2 nights.",
           "East-coast beach on Zanzibar, 6 nights; fly home from Zanzibar."
@@ -1577,7 +1577,7 @@
         "extrasWhat": "Domestic flights, the Abu Simbel trip and site tickets.",
         "route": [
           "Cairo and Giza, 4 nights.",
-          "Fly to Aswan, with the trip to Abu Simbel.",
+          "Fly to Aswan, 1 night, with the trip to Abu Simbel.",
           "Nile cruise from Aswan to Luxor, 4 nights.",
           "Luxor, 2 nights.",
           "The Red Sea (Hurghada), 3 nights."
@@ -1837,7 +1837,7 @@
           "need": "9(a) tourist visa, lodged online on the Philippine e-Visa portal (open to applicants in Nigeria since 2025; about $65 single entry for 3 months, 7 to 12 working days) or through the Philippine Embassy in Abuja (appointments online, no walk-ins): police certificate authenticated by the Ministry of Foreign Affairs, 6 months of bank statements, employment certificate; longer if referred to Manila. Nigerians are not on the Philippines' 30-day visa-free list.",
           "link": "https://evisa.gov.ph/",
           "pack": "philippines",
-          "short": "e-Visa (about $65) or embassy visa; police certificate needed"
+          "short": "Full visa (9a), online (about $65) or at the embassy; police certificate"
         }
       },
       "season": "Cool dry season: Palawan, Boracay and Cebu at their best",
@@ -7017,10 +7017,6 @@
           {
             "label": "Government of Lesotho: entry visa fees",
             "url": "https://www.gov.ls/?p=19974"
-          },
-          {
-            "label": "Lesotho High Commission Ottawa: visa requirements (same fees)",
-            "url": "https://lesothoottawa.ca/?p=447"
           }
         ]
       }
@@ -9315,7 +9311,7 @@
           },
           {
             "label": "High Commission of India Abuja: visa instructions",
-            "url": "https://hciabuja.gov.in/pages/MTA4"
+            "url": "https://www.hciabuja.gov.in/page/visa-instructions/"
           }
         ]
       }
@@ -11050,7 +11046,7 @@
           "days": 60,
           "pack": "jamaicavisa",
           "need": "A Jamaican visitor visa is required in advance; there is no e-visa and no visa on arrival, and Jamaica's substitute-visa rule (holders of US/UK/Canada/Schengen visas) does not cover Nigerians. Apply at the Jamaican High Commission, 128 Aliyu Modibbo Street, Guzape, Abuja (in-person consular hours Tue-Thu 9:00-12:00), or through the consulate in Lagos opened in 2026, which facilitates visa applications. The ministry says to allow at least 3 business days, or 2-3 weeks if the file is referred to Kingston. Fee not published for Nigeria: Jamaican guidance quotes US$100 for an entry visa and the Washington embassy adds a US$15 consular fee, so budget about USD 100-115 and confirm by email. Bring bank statements, hotel booking, return ticket and yellow fever card. Allow for the Barbados connection: Barbados is visa-free for Nigerians, but entry is at the officer's discretion.",
-          "link": "https://mfaft.gov.jm/site/jamaicas-high-commission-in-nigeria-relocates/",
+          "link": "https://mfaft.gov.jm/missions-overseas",
           "short": "Embassy visa (Abuja/Lagos), about $100-115 to confirm; route via Barbados"
         }
       },
@@ -11069,8 +11065,8 @@
         ],
         "sources": [
           {
-            "label": "Jamaica High Commission in Nigeria relocates (MFAFT)",
-            "url": "https://mfaft.gov.jm/site/jamaicas-high-commission-in-nigeria-relocates/"
+            "label": "Jamaica's missions overseas, incl. the Abuja High Commission (MFAFT)",
+            "url": "https://mfaft.gov.jm/missions-overseas"
           },
           {
             "label": "Jamaica consulate in Lagos opens (Jamaica Observer)",
