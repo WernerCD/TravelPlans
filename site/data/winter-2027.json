@@ -2,6 +2,11 @@
   "trip": "winter-2027",
   "researched": "2026-11-26",
   "note": "All money in USD for both travellers combined. Ranges are [low, high]. Flights are round trips. hotel and daily are per night/day; package covers packageNights of lodging and food. Scores are 1 (worst) to 5 (best) for January/February. leadDays = days before departure the slower passport's paperwork should start.",
+  "window": {
+    "firstNight": "2027-01-02",
+    "lastFirstNight": "2027-02-14",
+    "note": "The trip is 14 nights in January or February 2027: the first night can be 2 January at the earliest and 14 February at the latest (home by 28 February). site/today.js and tools/projection.py use it to work out what is still possible from today."
+  },
   "staleAfter": {
     "visa": 30,
     "costs": 45,
@@ -166,7 +171,7 @@
       "name": "Barbados",
       "region": "Caribbean",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -299,7 +304,7 @@
       "name": "Japan",
       "region": "East Asia",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -612,7 +617,7 @@
       "name": "Vietnam",
       "region": "Southeast Asia",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -744,7 +749,7 @@
       "name": "Kenya",
       "region": "East Africa",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -788,28 +793,29 @@
         "travel": 3,
         "variety": 4
       },
-      "leadDays": 7,
-      "leadWhy": "Kenya eTA ($30) and compulsory travel health insurance (from Oct 2026) for the US passport; the Nigerian passport needs no eTA",
+      "leadDays": 14,
+      "leadWhy": "Kenya eTA ($30) with the compulsory Kenyan travel health insurance for the US passport: the authorities say apply at least 2 weeks ahead. The Nigerian passport needs no eTA but must buy the same insurance on eCitizen before flying.",
       "events": [],
       "flags": [
         "Safari is most of the cost",
-        "Compulsory travel insurance since Oct 2026 (about $50 each, in the total)"
+        "Compulsory travel insurance since Oct 2026 (about $50 each, in the total)",
+        "Ebola cases confirmed in Kenya (UK FCDO advice, 6 Nov 2026): border screening and quarantine for people at risk; check current advice before booking"
       ],
       "entry": {
         "us": {
           "kind": "online",
-          "days": 7,
-          "need": "Kenya eTA, $30, plus compulsory travel health insurance (since Oct 2026).",
+          "days": 14,
+          "need": "Kenya eTA, $30, with the compulsory Kenyan travel health insurance (since 5 Oct 2026) bought in the same application; foreign policies are not accepted. Apply at least 2 weeks before departure.",
           "link": "https://www.etakenya.go.ke/",
           "short": "Online eTA, $30, plus travel insurance"
         },
         "ng": {
           "kind": "none",
           "days": 0,
-          "need": "No eTA since July 2025. Check whether the new insurance rule applies before flying.",
+          "need": "No eTA since July 2025, but the compulsory Kenyan government travel health insurance (since 5 Oct 2026) applies: buy it on the eCitizen insurance portal before flying. Foreign policies are not accepted. Carry the yellow fever card.",
           "link": "https://www.etakenya.go.ke/",
           "pack": "easy",
-          "short": "No visa since 2025"
+          "short": "No visa; Kenyan travel insurance needed (eCitizen)"
         }
       },
       "season": "Dry season, ideal for safari",
@@ -849,6 +855,10 @@
           {
             "label": "Rwanda visas on arrival",
             "url": "https://support.irembo.gov.rw/en/support/solutions/articles/47001269408-rwandan-visas-on-arrival"
+          },
+          {
+            "label": "UK FCDO: Kenya entry requirements (insurance, Ebola screening)",
+            "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
           }
         ]
       }
@@ -960,7 +970,7 @@
       "name": "Senegal",
       "region": "West Africa",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -1070,7 +1080,7 @@
       "name": "Cape Verde",
       "region": "West Africa",
       "checked": {
-        "visa": "2026-11-27",
+        "visa": "2026-12-14",
         "costs": "2026-11-26",
         "events": "2026-11-26"
       },
@@ -1131,7 +1141,7 @@
         "ng": {
           "kind": "online",
           "days": 10,
-          "need": "Visa-free (ECOWAS), same EASE registration and airport tax at least 5 days before arrival.",
+          "need": "Visa-free (ECOWAS), same EASE registration and airport tax at least 5 days before arrival. One Nigerian news report says Nigerians lost this; other sources still list visa-free entry, so confirm Nigeria is on the EASE country list before booking.",
           "link": "https://www.ease.gov.cv/",
           "pack": "easy",
           "short": "No visa (ECOWAS); EASE tax online"

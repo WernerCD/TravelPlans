@@ -218,6 +218,10 @@ table.t5 .t5-rank { color: var(--muted); font-variant-numeric: tabular-nums; wid
 .t5-region { display: block; font-size: .75rem; font-weight: 400; color: var(--muted); white-space: normal; }
 .t5-why { display: block; font-size: .8rem; color: var(--muted); margin-top: 2px; }
 table.t5 .t5-score { font-weight: 700; font-variant-numeric: tabular-nums; width: 3em; cursor: help; }
+.t5-today h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.t5-today ul { margin: .3rem 0 .5rem; padding-left: 1.2rem; }
+.t5-today p { margin: .3rem 0; }
+table.t5 .t5-start { white-space: nowrap; }
 .t5-adj { display: block; font-size: .8rem; color: var(--warn, var(--muted)); margin-top: 2px; }
 
 /* Change log */

@@ -114,8 +114,32 @@ def check_chart():
     if not st.exists() or st.read_text(encoding="utf-8").strip() != build_pages.chart_stamp(build_pages.load()):
         errors.append("winter-trip-costs.gif is out of date with the trip JSON: run python tools/make_gif.py")
 
+def check_projection():
+    """site/today.js (browser) and tools/projection.py must agree, for a few fixed days. Needs node (CI has it)."""
+    import shutil, subprocess, datetime as dt, projection
+    node = shutil.which("node")
+    if not node: print("check_site: node not found, skipped the today.js / projection.py comparison"); return
+    trip = json.loads((SITE / "data" / "winter-2027.json").read_text(encoding="utf-8"))
+    if "window" not in trip: errors.append("winter-2027.json: needs window {firstNight, lastFirstNight} for today.js"); return
+    days = ["2026-12-14", "2027-01-05", "2027-02-14", "2027-03-01"]
+    js = ("const T=require(process.argv[1]),fs=require('fs'),trip=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));"
+          "for(const day of process.argv.slice(3)){const p=day.split('-');const t=Date.UTC(+p[0],+p[1]-1,+p[2]);"
+          "for(const d of trip.destinations)console.log(day+' '+JSON.stringify(T.status(d,trip,t)));}")
+    out = subprocess.run([node, "-e", js, str(SITE / "today.js"), str(SITE / "data" / "winter-2027.json"), *days],
+                         capture_output=True, text=True, timeout=60)
+    if out.returncode: errors.append(f"today.js failed under node: {out.stderr.strip()[:200]}"); return
+    got = {}
+    for line in out.stdout.splitlines():
+        day, rec = line.split(" ", 1); r = json.loads(rec); got[(day, r["id"])] = r
+    for day in days:
+        for r in projection.project(trip, dt.date.fromisoformat(day)):
+            j = got.get((day, r["id"]))
+            if j != r: errors.append(f"projection {day} {r['id']}: today.js says {j}, projection.py says {r}"); return
+
 try: check_chart()
 except Exception as e: errors.append(f"chart check crashed ({e})")
+try: check_projection()
+except Exception as e: errors.append(f"projection check crashed ({e})")
 numbers_checked = 0
 try: numbers_checked = check_numbers()
 except Exception as e: errors.append(f"number check crashed ({e})")

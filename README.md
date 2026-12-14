@@ -28,6 +28,8 @@ Pages hold layout and prose only. Numbers inside prose are markers that `tools/b
 
 **Ranking:** `python tools/rank.py` scores every place out of 100 from the trip data (Nigerian paperwork 35, US paperwork 10, getting there 20, weather 15, cost 10, variety 10, plus a judgement `adjust` of up to 15 either way) and sets the verdict: Strong = no embassy visa for either passport, weather 3+ of 5, no adjust of -10 or worse and a score of 65+. Run it after any data change; `check_site.py` fails if the order is out of date. To move a place, change its data or give it an `adjust` with a reason; never reorder the file by hand.
 
+**Projection from today:** `site/today.js` (browser) and `tools/projection.py` (`--today YYYY-MM-DD`, `--json`) work out from a date which places are still possible within the trip `window` {firstNight, lastFirstNight} in `winter-2027.json`: earliest safe first night = today + `leadDays`, and paperwork closes on lastFirstNight - `leadDays`. The ranking shows it as an Earliest start column and a summary; `check_site.py` runs today.js under node and fails if it disagrees with projection.py.
+
 **Data cross-checks:** `python tools/validate_data.py` (run by `check_site.py`) fails when fields contradict each other: a visa pack's start date outside the place's Paperwork deadline, an entry `kind` its summary contradicts, fees in the summaries above the visa range, event dates outside Jan/Feb 2027 or on 2026's Lunar New Year / Ramadan / Carnival dates, and a two-week route whose stops don't all give nights adding up to 14.
 
 **Freshness:** every destination has `checked: {visa, costs, events}` (the date each part was last researched) and the trip file has `staleAfter` (days: visa 30, costs 45, events 60). `site/fresh.js` works out the age in the browser, so the planner, paperwork, when, at-a-glance, Top 50 and profile cards show "Checked <date>" or an amber **Stale** warning on their own as time passes. `python tools/stale_report.py` lists stale parts (`--soon N` looks ahead, `--ids` for a refresh batch); `check_site.py` warns about them without failing and fails on missing or future dates. `add_destinations.py` stamps today on merged entries.
@@ -54,6 +56,7 @@ site/            the published site (GitHub Pages serves this folder)
   styles.css, theme.js, version.js, icon.svg, og.png, winter-trip-costs.gif
 tools/
   validate_data.py     cross-checks fields that must agree (packs vs deadlines, kinds vs summaries, routes, dates)
+  projection.py        what is still possible from a date (twin of site/today.js; --today, --json)
   rank.py              orders ranking.json by the realism score and sets each verdict (--check, --show)
   add_destinations.py  validates and merges researched destinations into the three JSON files (--dry, --refresh)
   claims.py            verifies data-claim spans and bans unchecked ranking words (used by check_site.py)

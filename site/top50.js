@@ -1,7 +1,9 @@
-/* TravelPlans ranking v2: every costed destination, ranked for this couple, from data/ranking.json.
+/* TravelPlans ranking v3: every costed destination, ranked for this couple, from data/ranking.json.
    Order in the file is the realism rank, and verdict, score and its parts are computed by tools/rank.py. A place with "plan": "<id>" is fully costed in data/<trip>.json: its
    visa summaries, season and total come from there (same arithmetic as the planner), so nothing is typed twice.
-   The rest carry their own screened rules and an estimated total. Filter by verdict, region and Nigerian visa type. */
+   The rest carry their own screened rules and an estimated total. Filter by verdict, region and Nigerian visa type.
+   v3 (2026-12-14): an "Earliest start" column and a projection summary from today's date (today.js), with a filter
+   that hides places whose paperwork can no longer be done in time. */
 (function () {
   var root = document.getElementById('top50');
   if (!root) return;
@@ -29,7 +31,7 @@
       var d = p.plan && byId[p.plan];
       if (d) {
         r.d = d; r.color = d.color; r.link = d.more; r.us = d.entry.us.short; r.ng = d.entry.ng.short; r.kind = d.entry.ng.kind;
-        r.weather = d.season; r.total = total(d); r.costed = true;
+        r.weather = d.season; r.total = total(d); r.costed = true; r.st = TravelToday.status(d, trip);
         if (/^No visa/.test(r.ng)) r.kind = 'none';
       } else {
         r.us = p.us; r.ng = p.ng; r.kind = p.ngKind; r.weather = p.weather; r.total = p.total; r.costed = false;
@@ -42,13 +44,16 @@
   function render() {
     var verdict = document.getElementById('t5Verdict').value, region = document.getElementById('t5Region').value;
     var sort = document.getElementById('t5Sort').value, noEmbassy = document.getElementById('t5NoEmbassy').checked;
-    var list = merge().filter(function (r) {
+    var possible = document.getElementById('t5Possible').checked, all = merge();
+    summary(all);
+    var list = all.filter(function (r) {
       return (verdict === 'all' || r.verdict === verdict) && (region === 'all' || r.region === region) &&
-        (!noEmbassy || r.kind !== 'consulate');
+        (!noEmbassy || r.kind !== 'consulate') && (!possible || !r.st || r.st.code !== 'late');
     });
     list.sort(function (a, b) {
       if (sort === 'cost') return a.total[0] - b.total[0] || a.rank - b.rank;
       if (sort === 'name') return a.name.localeCompare(b.name);
+      if (sort === 'earliest') return ((a.st && a.st.code === 'late') - (b.st && b.st.code === 'late')) || (a.st ? a.st.earliest : 'z').localeCompare(b.st ? b.st.earliest : 'z') || a.rank - b.rank;
       if (sort === 'score') return (b.score || 0) - (a.score || 0) || a.rank - b.rank;
       return a.rank - b.rank;
     });
@@ -56,7 +61,7 @@
     table.textContent = '';
     table.appendChild(el('caption', 'sr', 'Destinations ranked by a realism score for a US and a Nigerian passport'));
     var hr = el('tr');
-    var COLS = ['#', 'Score', 'Destination', 'Nigerian passport', 'US passport', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'];
+    var COLS = ['#', 'Score', 'Destination', 'Nigerian passport', 'US passport', 'Earliest start', 'Jan / Feb', 'Rough total for 2 (estimate)', 'Verdict'];
     COLS.forEach(function (c) {
       var th = el('th', null, c); th.scope = 'col'; hr.appendChild(th);
     });
@@ -81,6 +86,7 @@
       ng.appendChild(chip); ng.appendChild(document.createTextNode(r.ng));
       tr.appendChild(ng);
       tr.appendChild(cell(r.us));
+      var es = el('td', 't5-start'); if (r.st) es.appendChild(TravelToday.chip(r.st)); tr.appendChild(es);
       tr.appendChild(cell(r.weather));
       var t = el('td'); t.appendChild(el('b', null, money(r.total))); tr.appendChild(t);
       var v = el('td');
@@ -96,6 +102,38 @@
     document.getElementById('t5Count').textContent = list.length + ' of ' + top.places.length + ' match.';
   }
 
+  // "Projection from today": counts, what closes in the next two weeks (in rank order), what is already too late
+  function summary(all) {
+    var box = document.getElementById('t5Today'); if (!box) return;
+    var rows = all.filter(function (r) { return r.st; }), n = { open: 0, later: 0, late: 0 }, strong = 0;
+    rows.forEach(function (r) { n[r.st.code]++; if (r.st.code !== 'late' && r.verdict === 'Strong') strong++; });
+    var soon = rows.filter(function (r) { return r.st.code !== 'late' && r.st.daysToClose <= 14; });
+    var byDay = {};
+    soon.forEach(function (r) { (byDay[r.st.closes] = byDay[r.st.closes] || []).push(r.name); });
+    box.textContent = '';
+    box.appendChild(el('h3', null, 'Projection from today, ' + TravelToday.fmt(TravelToday.todayIso(), true)));
+    var p = el('p');
+    p.appendChild(el('b', null, (n.open + n.later) + ' of ' + rows.length + ' places are still possible'));
+    p.appendChild(document.createTextNode(': ' + n.open + ' for any first night from ' + TravelToday.fmt(trip.window.firstNight) + ', ' + n.later +
+      ' only from a later date, as the paperwork needs time. ' + strong + ' of them are Strong. ' + n.late + ' are too late for a first night by ' +
+      TravelToday.fmt(trip.window.lastFirstNight) + '.'));
+    box.appendChild(p);
+    var days = Object.keys(byDay).sort();
+    if (days.length) {
+      var ul = el('ul');
+      days.forEach(function (k) {
+        var li = el('li'), d = Math.round((Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8)) - Date.parse(TravelToday.todayIso())) / 86400000);
+        li.appendChild(el('b', null, 'Start paperwork by ' + TravelToday.fmt(k) + (d === 0 ? ' (today)' : ' (' + d + ' day' + (d === 1 ? '' : 's') + ')') + ': '));
+        li.appendChild(document.createTextNode(byDay[k].join(', ') + '.'));
+        ul.appendChild(li);
+      });
+      box.appendChild(el('p', 'small', 'Closing in the next two weeks, in rank order:'));
+      box.appendChild(ul);
+    }
+    box.appendChild(el('p', 'small', 'Worked out from today\'s date and each place\'s paperwork time, so it moves on its own. Fares are not projected: Expedia\'s 2026 booking data found international fares no dearer 2 to 6 weeks out than months ahead, so the researched ranges stand.'));
+    box.hidden = false;
+  }
+
   Promise.all([
     fetch('data/' + TRIP + '.json?v=dev').then(function (r) { return r.json(); }),
     fetch('data/ranking.json?v=dev').then(function (r) { return r.json(); })
@@ -107,7 +145,7 @@
     regions.sort().forEach(function (g) { var o = el('option', null, g); o.value = g; sel.appendChild(o); });
     TravelFresh.limits(trip);
     pager = TravelPager(document.getElementById('t5Pager'), render, 'places');
-    ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy'].forEach(function (id) {
+    ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy', 't5Possible'].forEach(function (id) {
       document.getElementById(id).addEventListener('change', function () { pager.first(); render(); });
     });
     document.getElementById('t5Checked').textContent = top.checked;
