@@ -1,15 +1,63 @@
-/* TravelPlans ranking v3: every costed destination, ranked for this couple, from data/ranking.json.
+/* TravelPlans ranking v4: every costed destination, ranked for this couple, from data/ranking.json.
    Order in the file is the realism rank, and verdict, score and its parts are computed by tools/rank.py. A place with "plan": "<id>" is fully costed in data/<trip>.json: its
    visa summaries, season and total come from there (same arithmetic as the planner), so nothing is typed twice.
    The rest carry their own screened rules and an estimated total. Filter by verdict, region and Nigerian visa type.
    v3 (2026-12-14): an "Earliest start" column and a projection summary from today's date (today.js), with a filter
-   that hides places whose paperwork can no longer be done in time. */
+   that hides places whose paperwork can no longer be done in time.
+   v4 (2026-12-16): include/exclude filter chips (filters.js) replace the verdict/region menus and the two checkboxes;
+   the set-up is kept in ?f= (shareable) and localStorage travel.rankfilters. Default: exclude Too late. */
 (function () {
   var root = document.getElementById('top50');
   if (!root) return;
   var TRIP = root.dataset.trip, NIGHTS = 14;
   var KIND = { none: ['g', '✓', 'No visa'], arrival: ['g', '✓', 'On arrival'], online: ['w', '⚠', 'Online'], consulate: ['b', '✕', 'Embassy visa'] };
-  var trip = null, top = null, pager = null;
+  var trip = null, top = null, pager = null, groups = null, state = null;
+  var DEFAULT = { when: { late: -1 } }, STORE = 'travel.rankfilters';
+  var VISA = [['none', 'No visa'], ['arrival', 'On arrival'], ['online', 'Online'], ['consulate', 'Embassy visa']];
+
+  // The tags a row carries in each filter group (filters.js matches them against the chip state)
+  function tags(r) {
+    var d = r.d, t = { ng: [r.kind], verdict: [r.verdict], region: [r.region], extra: [] };
+    if (d) {
+      t.us = [/^No visa/.test(d.entry.us.short) ? 'none' : d.entry.us.kind];
+      var w = d.scores.weather; t.weather = [w >= 4 ? 'good' : w === 3 ? 'fair' : 'poor'];
+      if (/yellow fever/i.test(d.entry.ng.need + ' ' + d.entry.ng.short + ' ' + d.entry.us.need)) t.extra.push('yf');
+      if ((d.events || []).some(function (e) { return e.kind === 'good'; })) t.extra.push('events');
+      if (TravelFresh.stale(d).length) t.extra.push('stale');
+    }
+    if (r.st) t.when = [r.st.code === 'late' ? 'late' : r.st.daysToClose <= 14 ? 'soon' : r.st.code];
+    var mid = (r.total[0] + r.total[1]) / 2; t.cost = [mid < 6000 ? 'low' : mid <= 10000 ? 'mid' : 'high'];
+    return t;
+  }
+  function buildGroups(rows) {
+    var regions = [];
+    rows.forEach(function (r) { if (regions.indexOf(r.region) < 0) regions.push(r.region); });
+    return [
+      { key: 'ng', label: 'Nigerian passport', short: 'Nigerian', opts: VISA },
+      { key: 'us', label: 'US passport', short: 'US', opts: VISA },
+      { key: 'when', label: 'From today', opts: [['open', 'Any date'], ['later', 'Later start'], ['soon', 'Closing in 2 weeks'], ['late', 'Too late']] },
+      { key: 'verdict', label: 'Verdict', opts: [['Strong', 'Strong'], ['Possible', 'Possible']] },
+      { key: 'weather', label: 'Jan / Feb weather', short: 'weather', opts: [['good', 'Good (4-5)'], ['fair', 'Fair (3)'], ['poor', 'Poor (1-2)']] },
+      { key: 'cost', label: 'Rough total for 2', opts: [['low', 'Under $6,000'], ['mid', '$6,000 to $10,000'], ['high', 'Over $10,000']] },
+      { key: 'extra', label: 'Other', opts: [['yf', 'Yellow fever card'], ['events', 'Festival in Jan/Feb'], ['stale', 'Data to re-check']] },
+      { key: 'region', label: 'Regions', collapse: true, opts: regions.sort().map(function (g) { return [g, g]; }) }
+    ];
+  }
+  function initialState() {
+    var q = new URLSearchParams(location.search).get('f');
+    if (q != null) return TravelFilters.decode(q);
+    try { var s = localStorage.getItem(STORE); if (s != null) return TravelFilters.decode(s); } catch (e) {}
+    return JSON.parse(JSON.stringify(DEFAULT));
+  }
+  function setState(s) {
+    state = s;
+    var enc = TravelFilters.encode(s);
+    try { localStorage.setItem(STORE, enc); } catch (e) {}
+    var u = new URL(location.href);
+    if (enc) u.searchParams.set('f', enc); else u.searchParams.delete('f');
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+    pager.first(); render();
+  }
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function round(v) { return v < 1000 ? Math.round(v / 10) * 10 : Math.round(v / 100) * 100; }
@@ -42,14 +90,14 @@
 
   function cell(text, cls) { var td = el('td', cls); td.textContent = text; return td; }
   function render() {
-    var verdict = document.getElementById('t5Verdict').value, region = document.getElementById('t5Region').value;
-    var sort = document.getElementById('t5Sort').value, noEmbassy = document.getElementById('t5NoEmbassy').checked;
-    var possible = document.getElementById('t5Possible').checked, all = merge();
+    var sort = document.getElementById('t5Sort').value, all = merge();
     summary(all);
-    var list = all.filter(function (r) {
-      return (verdict === 'all' || r.verdict === verdict) && (region === 'all' || r.region === region) &&
-        (!noEmbassy || r.kind !== 'consulate') && (!possible || !r.st || r.st.code !== 'late');
-    });
+    var counts = {};
+    all.forEach(function (r) { r.tags = tags(r); Object.keys(r.tags).forEach(function (g) { r.tags[g].forEach(function (t) { counts[g + ':' + t] = (counts[g + ':' + t] || 0) + 1; }); }); });
+    var focus = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.key;
+    TravelFilters.ui(document.getElementById('t5Filters'), groups, state, setState, counts);
+    if (focus) { var again = document.querySelector('#t5Filters [data-key="' + focus.replace(/"/g, '\\"') + '"]'); if (again) again.focus(); }
+    var list = all.filter(function (r) { return TravelFilters.match(r.tags, state); });
     list.sort(function (a, b) {
       if (sort === 'cost') return a.total[0] - b.total[0] || a.rank - b.rank;
       if (sort === 'name') return a.name.localeCompare(b.name);
@@ -99,7 +147,10 @@
       tb.appendChild(tr);
     });
     table.appendChild(tb);
-    document.getElementById('t5Count').textContent = list.length + ' of ' + top.places.length + ' match.';
+    var desc = TravelFilters.describe(state, groups);
+    document.getElementById('t5Count').textContent = list.length + ' of ' + top.places.length + ' shown' + (desc ? ', ' + desc : '') + '.';
+    document.getElementById('t5Reset').hidden = TravelFilters.encode(state) === TravelFilters.encode(DEFAULT);
+    document.getElementById('t5Clear').hidden = !TravelFilters.encode(state);
   }
 
   // "Projection from today": counts, what closes in the next two weeks (in rank order), what is already too late
@@ -139,15 +190,12 @@
     fetch('data/ranking.json?v=dev').then(function (r) { return r.json(); })
   ]).then(function (res) {
     trip = res[0]; top = res[1];
-    var regions = [];
-    top.places.forEach(function (p) { if (regions.indexOf(p.region) < 0) regions.push(p.region); });
-    var sel = document.getElementById('t5Region');
-    regions.sort().forEach(function (g) { var o = el('option', null, g); o.value = g; sel.appendChild(o); });
     TravelFresh.limits(trip);
     pager = TravelPager(document.getElementById('t5Pager'), render, 'places');
-    ['t5Verdict', 't5Region', 't5Sort', 't5NoEmbassy', 't5Possible'].forEach(function (id) {
-      document.getElementById(id).addEventListener('change', function () { pager.first(); render(); });
-    });
+    groups = buildGroups(top.places); state = initialState();
+    document.getElementById('t5Sort').addEventListener('change', function () { pager.first(); render(); });
+    document.getElementById('t5Reset').addEventListener('click', function () { setState(JSON.parse(JSON.stringify(DEFAULT))); });
+    document.getElementById('t5Clear').addEventListener('click', function () { setState({}); });
     document.getElementById('t5Checked').textContent = top.checked;
     document.getElementById('t5Fallback').hidden = true;
     root.hidden = false;

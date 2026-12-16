@@ -1645,6 +1645,24 @@
    "source": "https://www.homeaffairs.gov.ls/immigration"
   },
   {
+   "name": "Canada",
+   "region": "North America",
+   "verdict": "Possible",
+   "plan": "canada",
+   "score": 47.8,
+   "parts": {
+    "ng": 5,
+    "us": 10,
+    "travel": 12,
+    "weather": 6,
+    "cost": 6.8,
+    "variety": 8,
+    "adjust": 0
+   },
+   "why": "Excellent winter festivals and easy for the US traveller, but the Nigerian visitor visa takes about 4 months: too late this winter, suits a later trip.",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html"
+  },
+  {
    "name": "Laos",
    "region": "Southeast Asia",
    "verdict": "Possible",

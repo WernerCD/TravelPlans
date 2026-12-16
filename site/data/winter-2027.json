@@ -12269,6 +12269,127 @@
           }
         ]
       }
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "region": "North America",
+      "checked": {
+        "visa": "2026-12-16",
+        "costs": "2026-12-16",
+        "events": "2026-12-16"
+      },
+      "more": "winter-2027.html#canada",
+      "color": "#7a1f5c",
+      "flightUS": [
+        250,
+        520
+      ],
+      "flightNG": [
+        1300,
+        2200
+      ],
+      "hotel": [
+        110,
+        200
+      ],
+      "daily": [
+        170,
+        260
+      ],
+      "extras": [
+        500,
+        1000
+      ],
+      "package": null,
+      "visa": [
+        140,
+        200
+      ],
+      "scores": {
+        "weather": 2,
+        "visa": 1,
+        "travel": 3,
+        "variety": 4
+      },
+      "leadDays": 120,
+      "leadWhy": "IRCC visitor visa processing for Nigeria was reported at about 103 days in October 2026 and rising through the year, plus biometrics booking at VFS Lagos/Abuja and document prep.",
+      "events": [
+        {
+          "from": "2027-01-29",
+          "to": "2027-02-15",
+          "kind": "good",
+          "text": "Winterlude, Ottawa (Rideau Canal skating, ice sculptures; ice not guaranteed)"
+        },
+        {
+          "from": "2027-02-05",
+          "to": "2027-02-14",
+          "kind": "good",
+          "text": "Quebec Winter Carnival, Quebec City (official dates; some sites list other dates)"
+        }
+      ],
+      "flags": [
+        "Nigerian visitor visa takes about 3-4 months: too late for this winter",
+        "Deep winter: -10 to -25 C common in Ottawa and Quebec City",
+        "Biometrics at VFS Lagos or Abuja needed (travel from Port Harcourt)",
+        "Rideau Canal skating depends on ice conditions"
+      ],
+      "entry": {
+        "us": {
+          "kind": "none",
+          "days": 0,
+          "need": "US citizens need no visa or eTA to visit Canada by air or land. Carry a valid US passport; stays of up to 6 months are normally allowed.",
+          "link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+          "short": "No visa, no eTA; US passport only"
+        },
+        "ng": {
+          "kind": "consulate",
+          "days": 120,
+          "pack": "canadavisa",
+          "need": "Nigerian citizens need a Canadian visitor visa (TRV), applied for online through an IRCC account with biometrics at a VFS centre in Lagos or Abuja. Fees are CAD 100 visitor visa plus CAD 85 biometrics (about USD 135), plus a VFS service charge. IRCC's estimate for Nigeria rose through 2026 to about 103 days in October (Nairametrics; check the live IRCC tool), so start 4 months ahead. Show funds, the US traveller's invitation or itinerary, ties to Nigeria, and travel insurance is recommended. Stay length is set by the officer, usually up to 6 months. With a valid Canadian visa, an airport transit visa for Schengen hubs is normally waived.",
+          "link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html",
+          "short": "Visitor visa (TRV) online + biometrics; about 100+ days"
+        }
+      },
+      "season": "Deep winter: about -5 to -20 C with snow in Ottawa, Quebec City and Montreal; Toronto a little milder.",
+      "route": "STL to Toronto or Montreal about 2-3 h (often via Chicago or direct); PHC via Lagos/Abuja then Ethiopian (Addis), Qatar (Doha), Turkish (Istanbul) or Emirates (Dubai) to Toronto or Montreal, no UK layover.",
+      "chartNote": "Visa takes ~4 months: later trip",
+      "profile": {
+        "why": "A classic winter trip: Winterlude in Ottawa, Quebec Winter Carnival, Niagara in winter and Montreal. The catch is the Nigerian visitor visa, which takes about 3-4 months, so it is too late for this winter and suits a later trip.",
+        "extrasWhat": "Via Rail train tickets between cities, Niagara and winter activity tickets, ski or sleigh outings, airport transfers.",
+        "route": [
+          "Toronto, 3 nights: CN Tower, museums, Niagara Falls day trip in winter.",
+          "Ottawa, 3 nights: Winterlude, Rideau Canal skating, museums.",
+          "Quebec City, 4 nights: Winter Carnival, Old Quebec, Montmorency Falls.",
+          "Montreal, 4 nights: Old Montreal, underground city, Mont-Royal, optional ski day at Mont-Tremblant (about 1.5 h)."
+        ],
+        "sources": [
+          {
+            "label": "IRCC visit Canada (visa rules)",
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html"
+          },
+          {
+            "label": "IRCC processing times",
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+          },
+          {
+            "label": "Nairametrics: 103 days (Oct 2026)",
+            "url": "https://nairametrics.com/2026/10/20/canada-visitor-visa-processing-time-for-nigerians-rises-to-103-days/"
+          },
+          {
+            "label": "Travel.gc.ca: US citizens entry",
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html"
+          },
+          {
+            "label": "Quebec Winter Carnival",
+            "url": "https://carnaval.qc.ca/en/"
+          },
+          {
+            "label": "Winterlude (Canada.ca)",
+            "url": "https://www.canada.ca/winterlude"
+          }
+        ]
+      }
     }
   ]
 }

@@ -136,8 +136,43 @@ def check_projection():
             j = got.get((day, r["id"]))
             if j != r: errors.append(f"projection {day} {r['id']}: today.js says {j}, projection.py says {r}"); return
 
+def check_filters():
+    """site/filters.js include/exclude rules, tested under node: include = alternatives within a group, exclude removes,
+    groups AND together, the chip cycle and the ?f= round trip."""
+    import shutil, subprocess
+    node = shutil.which("node")
+    if not node: print("check_site: node not found, skipped the filters.js tests"); return
+    js = r"""
+const F=require(process.argv[1]); let bad=[];
+const ok=(c,m)=>{ if(!c) bad.push(m); };
+const ghana={ng:['none'],when:['open'],region:['West Africa'],extra:['yf','events']};
+const japan={ng:['consulate'],when:['soon'],region:['East Asia'],extra:[]};
+const italy={ng:['consulate'],when:['late'],region:['Europe'],extra:['events']};
+const D={when:{late:-1}};
+ok(F.match(ghana,D)&&F.match(japan,D)&&!F.match(italy,D),'default hides too late only');
+ok(F.match(ghana,{})&&F.match(italy,{}),'empty state shows all');
+const inc={ng:{none:1,arrival:1}};
+ok(F.match(ghana,inc)&&!F.match(japan,inc),'include no visa / on arrival');
+ok(!F.match(ghana,{extra:{yf:-1}})&&F.match(japan,{extra:{yf:-1}}),'exclude a multi tag');
+ok(F.match(ghana,{ng:{none:1},when:{late:-1}})&&!F.match(italy,{ng:{none:1},when:{late:-1}}),'groups AND');
+ok(!F.match(japan,{ng:{consulate:1},when:{soon:-1}}),'include and exclude across groups');
+ok(F.match(italy,{extra:{events:1}})&&!F.match(japan,{extra:{events:1}}),'include a multi tag');
+ok(!F.match({ng:[]},{ng:{none:1}}),'a row without the tag fails an include');
+let s={}; s=F.cycle(s,'ng','none'); ok(s.ng.none===1,'cycle 1 include');
+s=F.cycle(s,'ng','none'); ok(s.ng.none===-1,'cycle 2 exclude'); s=F.cycle(s,'ng','none'); ok(!s.ng,'cycle 3 clear');
+const st={ng:{none:1},when:{late:-1},region:{'Middle East':-1}};
+ok(F.encode(F.decode(F.encode(st)))===F.encode(st)&&JSON.stringify(F.decode(F.encode(st)).region)==='{"Middle East":-1}','round trip');
+ok(JSON.stringify(F.decode('junk,+ng:none,x'))==='{"ng":{"none":1}}','bad tokens ignored');
+console.log(bad.join('\n'));
+"""
+    out = subprocess.run([node, "-e", js, str(SITE / "filters.js")], capture_output=True, text=True, timeout=60)
+    if out.returncode: errors.append(f"filters.js failed under node: {out.stderr.strip()[:200]}"); return
+    errors.extend(f"filters.js: {l}" for l in out.stdout.splitlines() if l.strip())
+
 try: check_chart()
 except Exception as e: errors.append(f"chart check crashed ({e})")
+try: check_filters()
+except Exception as e: errors.append(f"filters check crashed ({e})")
 try: check_projection()
 except Exception as e: errors.append(f"projection check crashed ({e})")
 numbers_checked = 0

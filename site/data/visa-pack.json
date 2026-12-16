@@ -1994,6 +1994,44 @@
       ]
     },
     {
+      "id": "canadavisa",
+      "short": "Canada visitor visa",
+      "title": "Canada visitor visa (TRV) for Nigerian citizens",
+      "color": "#7a1f5c",
+      "where": "Online with IRCC (IRCC secure account); biometrics at a VFS Global centre in Lagos or Abuja",
+      "fee": "CAD 100 visa + CAD 85 biometrics (about USD 135) plus VFS service fee",
+      "time": "About 103 days reported for Nigeria in Oct 2026 (IRCC estimate, rising), plus the biometrics appointment",
+      "startBy": "At least 120 days before departure",
+      "note": "Too late for a Jan/Feb 2027 trip started now; suits a later trip. Check the IRCC processing-times tool for the live figure.",
+      "steps": [
+        "Create an IRCC secure account and check the visitor visa document checklist for Nigeria.",
+        "Gather a valid passport (6+ months), photo, bank statements for 4-6 months, proof of employment or business, and ties to Nigeria.",
+        "Get an invitation letter and copy of the US traveller's passport and itinerary, plus a day-by-day travel plan and hotel bookings (refundable).",
+        "Complete the online application, pay CAD 100 and the CAD 85 biometrics fee.",
+        "Book and attend the biometrics appointment at VFS Lagos or Abuja within 30 days of the instruction letter.",
+        "Wait for the decision; then submit the passport via VFS if requested (or receive the e-visa where applicable).",
+        "Once approved, book flights that avoid the UK (Ethiopian via Addis, Qatar via Doha, Turkish via Istanbul, Emirates via Dubai)."
+      ],
+      "sources": [
+        {
+          "label": "IRCC visit Canada",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html"
+        },
+        {
+          "label": "IRCC processing times",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+        },
+        {
+          "label": "VFS Global Canada Nigeria",
+          "url": "https://visa.vfsglobal.com/nga/en/can"
+        },
+        {
+          "label": "CIC News processing update Dec 2026",
+          "url": "https://www.cicnews.com/2026/12/temporary-residence-applicants-see-shorter-wait-times-ircc-data-shows-1283148.html"
+        }
+      ]
+    },
+    {
       "id": "easy",
       "short": "Easy ones",
       "title": "Senegal, Cape Verde, Kenya, Vietnam, Barbados",
