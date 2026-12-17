@@ -28,7 +28,9 @@ def rng(x, k, n, probs):
 
 
 def check(x, n, probs):
-    for k in ('flightUS', 'flightNG', 'hotel', 'daily', 'extras', 'visa'): rng(x, k, n, probs)
+    for k in ('flightUS', 'flightNG', 'hotel', 'daily', 'extras', 'visa'):
+        if k == 'flightNG' and x.get(k) is None: continue  # priced elsewhere on purpose (Barbados; build_pages handles None)
+        rng(x, k, n, probs)
     if x.get('package'):
         pk = x['package']
         if not (0 < pk.get('nights', 0) < 14 and pk.get('what')): probs.append(f'{n}: bad package')
@@ -63,6 +65,7 @@ def main(argv):
     vp = json.loads((R / 'visa-pack.json').read_text(encoding='utf-8'))
     dests = {d['id']: d for d in trip['destinations']}
     places = {p['name']: p for p in top['places']}
+    by_plan = {p['plan']: p for p in top['places'] if p.get('plan')}  # match ranking rows by id first: names differ ('Tanzania and Zanzibar')
     packs = {p['id']: p for p in vp['packs']}
     probs, todo = [], []
     for f in files:
@@ -70,7 +73,7 @@ def main(argv):
             n = x.get('name', '?')
             x['id'] = re.sub(r'[^a-z]', '', str(x.get('id', '')).lower())
             t5, pack = x.pop('top50', None) or {}, x.pop('visaPack', None)
-            place = places.get(n)
+            place = by_plan.get(x.get('id')) or places.get(n)
             old = dests.get(x['id']) or (dests.get(place.get('plan')) if place and place.get('plan') else None)
             if old and not refresh: probs.append(f'{n}: already costed (use --refresh to replace)'); continue
             if old and old['id'] != x['id']: probs.append(f'{n}: id {x["id"]} differs from existing {old["id"]}'); continue
@@ -113,8 +116,9 @@ def main(argv):
         row = place or {'name': d['name']}
         for k in ('us', 'ng', 'ngKind', 'weather', 'total'): row.pop(k, None)  # retired screened fields
         row.update({'region': d['region'], 'plan': d['id']})
-        if t5: row.update({k: t5[k] for k in ('verdict', 'why', 'source')})
-        ordered = {k: row[k] for k in ('name', 'region', 'verdict', 'plan', 'why', 'source') if k in row}
+        if t5: row.update({k: t5[k] for k in ('verdict', 'why', 'source', 'adjust') if t5.get(k)})
+        # keep every ranking field (adjust, score, parts): dropping adjust silently promoted 10 places on 2026-12-17
+        ordered = {k: row[k] for k in ('name', 'region', 'verdict', 'plan', 'why', 'source', 'adjust', 'score', 'parts') if k in row}
         if place:
             top['places'][top['places'].index(place)] = ordered
         else:

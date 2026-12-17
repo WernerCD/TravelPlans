@@ -229,6 +229,7 @@ if t5.exists():
         if not p.get("plan"): errors.append(f"ranking.json: {n} has no plan id (add it to winter-2027.json first)")
         elif p["plan"] not in trip_ids: errors.append(f"ranking.json: {n} plan '{p['plan']}' is not in winter-2027.json")
         else:
+            if p["plan"] in planned: errors.append(f"ranking.json: {n} repeats plan '{p['plan']}' (two ranking rows for one place)")
             planned.add(p["plan"])
             if trip_region.get(p["plan"]) != p.get("region"): errors.append(f"ranking.json: {n} region differs from winter-2027.json")
         for k in ("us", "ng", "ngKind", "weather", "total"):

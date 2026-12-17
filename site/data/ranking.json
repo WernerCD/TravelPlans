@@ -257,7 +257,7 @@
    },
    "adjust": {
     "points": -4,
-    "why": "armed conflict in Amhara (Lalibela, Gondar)"
+    "why": "FCDO advises against all travel to Amhara and Tigray; US Level 3"
    },
    "why": "Same e-Visa for both and one airline from both cities; Amhara security is the catch",
    "source": "https://www.evisa.gov.et/"
@@ -741,24 +741,6 @@
    "source": "https://www.evisa.gov.bh/"
   },
   {
-   "name": "Saudi Arabia",
-   "region": "Middle East",
-   "verdict": "Possible",
-   "plan": "saudiarabia",
-   "score": 63.5,
-   "parts": {
-    "ng": 10,
-    "us": 7,
-    "travel": 16,
-    "weather": 15,
-    "cost": 7.5,
-    "variety": 8,
-    "adjust": 0
-   },
-   "why": "Dry, mild season and AlUla, but both pay for visas and the Nigerian one needs the embassy",
-   "source": "https://visa.visitsaudi.com/"
-  },
-  {
    "name": "Oman",
    "region": "Middle East",
    "verdict": "Possible",
@@ -811,7 +793,7 @@
    },
    "adjust": {
     "points": -8,
-    "why": "tourist visas for solo Nigerians aged 18 to 45 were barred in 2025; easing unconfirmed"
+    "why": "tourist visas for solo Nigerians aged 18 to 45 were barred in 2025; easing unconfirmed; regional conflict risk to flights"
    },
    "why": "Nonstop from Lagos and warm, but the Nigerian visa goes through an agent, with possible age rules",
    "source": "https://www.gdrfad.gov.ae/en"
@@ -851,24 +833,6 @@
    },
    "why": "Summer and the Australian Open; Nigerian online visa 600 is discretionary and slow",
    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
-  },
-  {
-   "name": "Malawi",
-   "region": "Southern Africa",
-   "verdict": "Possible",
-   "plan": "malawi",
-   "score": 61.7,
-   "parts": {
-    "ng": 20,
-    "us": 9,
-    "travel": 12,
-    "weather": 6,
-    "cost": 8.7,
-    "variety": 6,
-    "adjust": 0
-   },
-   "why": "No embassy visit: US visa on arrival, Nigerian e-Visa; rainy season and long flights are the catch",
-   "source": "https://evisa.gov.mw/"
   },
   {
    "name": "Dominica",
@@ -985,6 +949,24 @@
    },
    "why": "Same simple e-visa for both and perfect desert weather; security advisory and Ramadan in February are the catch",
    "source": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+  },
+  {
+   "name": "Malawi",
+   "region": "Southern Africa",
+   "verdict": "Possible",
+   "plan": "malawi",
+   "score": 59.7,
+   "parts": {
+    "ng": 20,
+    "us": 7,
+    "travel": 12,
+    "weather": 6,
+    "cost": 8.7,
+    "variety": 6,
+    "adjust": 0
+   },
+   "why": "No embassy visit: US visa on arrival, Nigerian e-Visa; rainy season and long flights are the catch",
+   "source": "https://evisa.gov.mw/"
   },
   {
    "name": "Zambia (Victoria Falls)",
@@ -1759,6 +1741,28 @@
    },
    "why": "Nigerian visa from a mission with an invitation letter, plus a Johannesburg connection",
    "source": "https://www.legit.ng/people/1719614-eswatini-releases-list-of-african-countries-citizens-enter-visit-visa-free/"
+  },
+  {
+   "name": "Saudi Arabia",
+   "region": "Middle East",
+   "verdict": "Possible",
+   "plan": "saudiarabia",
+   "score": 44.5,
+   "parts": {
+    "ng": 10,
+    "us": 7,
+    "travel": 12,
+    "weather": 15,
+    "cost": 7.5,
+    "variety": 8,
+    "adjust": -15
+   },
+   "adjust": {
+    "points": -15,
+    "why": "UK FCDO advises against all but essential travel (Dec 2026); Houthi missile and drone attacks"
+   },
+   "why": "Both pay for visas, the Nigerian needs the embassy, and the UK FCDO advises against all but essential travel (missile strikes on airports)",
+   "source": "https://visa.visitsaudi.com/"
   },
   {
    "name": "St Lucia",
